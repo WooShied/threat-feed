@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "date": "2026-11-21",
- "generated": "2026-11-21T20:30:08+00:00",
+ "date": "2026-11-22",
+ "generated": "2026-11-22T20:43:05+00:00",
  "catalogVersion": "2026.11.20",
  "total": 1790,
  "ransomware": 361,
@@ -36,7 +36,7 @@
    "added": "2026-11-20",
    "due": "2026-11-23",
    "ransomware": false,
-   "epss": 0.02985
+   "epss": 0.03526
   },
   {
    "cve": "CVE-2025-42884",
@@ -56,7 +56,7 @@
    "added": "2026-11-18",
    "due": "2026-11-21",
    "ransomware": false,
-   "epss": 0.33395
+   "epss": 0.34335
   }
  ],
  "movers": [
@@ -68,52 +68,52 @@
    "added": "2026-11-09",
    "due": "2026-11-12",
    "ransomware": false,
-   "epss": 0.8768,
-   "delta": 0.6878
+   "epss": 0.95538,
+   "delta": 0.07858
   },
   {
-   "cve": "CVE-2026-116606",
-   "vendor": "Barracuda Networks",
-   "product": "Barracuda Email Security Gateway (ESG)",
-   "name": "Barracuda Networks Email Security Gateway (ESG) Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "cve": "CVE-2026-125350",
+   "vendor": "Google",
+   "product": "Chromium",
+   "name": "Google Chromium Use-After-Free Vulnerability",
    "added": "2026-11-10",
-   "due": "2026-11-13",
+   "due": "2026-11-24",
    "ransomware": false,
-   "epss": 0.7452,
-   "delta": 0.63573
+   "epss": 0.068,
+   "delta": 0.0491
   },
   {
-   "cve": "CVE-2026-111560",
-   "vendor": "Barracuda Networks",
-   "product": "Multiple Products",
-   "name": "Barracuda Networks Multiple Products OS Command Injection Vulnerability",
-   "added": "2026-11-10",
-   "due": "2026-11-13",
+   "cve": "CVE-2023-49105",
+   "vendor": "ownCloud",
+   "product": "ownCloud",
+   "name": "ownCloud Improper Authentication Vulnerability",
+   "added": "2026-08-27",
+   "due": "2026-08-30",
    "ransomware": false,
-   "epss": 0.63769,
-   "delta": 0.54687
+   "epss": 0.46828,
+   "delta": 0.03638
   },
   {
-   "cve": "CVE-2024-21410",
-   "vendor": "Microsoft",
-   "product": "Exchange Server",
-   "name": "Microsoft Exchange Server Privilege Escalation Vulnerability",
-   "added": "2024-02-15",
-   "due": "2024-03-07",
+   "cve": "CVE-2025-43300",
+   "vendor": "Apple",
+   "product": "iOS, iPadOS, and macOS",
+   "name": "Apple iOS, iPadOS, and macOS Out-of-Bounds Write Vulnerability",
+   "added": "2025-08-21",
+   "due": "2025-09-11",
    "ransomware": false,
-   "epss": 0.60833,
-   "delta": 0.48172
+   "epss": 0.65624,
+   "delta": 0.02449
   },
   {
-   "cve": "CVE-2016-3976",
-   "vendor": "SAP",
-   "product": "NetWeaver",
-   "name": "SAP NetWeaver Directory Traversal Vulnerability",
-   "added": "2021-11-03",
-   "due": "2022-05-03",
+   "cve": "CVE-2026-102764",
+   "vendor": "BeyondTrust",
+   "product": "Remote Support",
+   "name": "BeyondTrust Remote Support Authentication Bypass by Spoofing Vulnerability",
+   "added": "2026-10-16",
+   "due": "2026-10-19",
    "ransomware": false,
-   "epss": 0.8746,
-   "delta": 0.39928
+   "epss": 0.57903,
+   "delta": 0.02264
   }
  ],
  "top": [
@@ -170,36 +170,6 @@
  ],
  "due": [
   {
-   "cve": "CVE-2026-90817",
-   "vendor": "Vanderbilt University",
-   "product": "Research Electronic Data Capture (REDCap)",
-   "name": "Vanderbilt University Research Electronic Data Capture (REDCap) Code Injection Vulnerability",
-   "added": "2026-11-18",
-   "due": "2026-11-21",
-   "ransomware": false,
-   "epss": 0.33395
-  },
-  {
-   "cve": "CVE-2026-90436",
-   "vendor": "Apache",
-   "product": "Axis",
-   "name": "Apache Axis Unsafe Reflection Vulnerability",
-   "added": "2026-11-18",
-   "due": "2026-11-21",
-   "ransomware": false,
-   "epss": 0.03813
-  },
-  {
-   "cve": "CVE-2024-10441",
-   "vendor": "Synology",
-   "product": "DiskStation Manager (DSM)",
-   "name": "Synology DiskStation Manager (DSM) Improper Encoding or Escaping of Output Vulnerability",
-   "added": "2026-11-18",
-   "due": "2026-11-21",
-   "ransomware": false,
-   "epss": 0.03129
-  },
-  {
    "cve": "CVE-2026-76466",
    "vendor": "Cisco",
    "product": "Expressway Series",
@@ -218,13 +188,39 @@
    "due": "2026-11-23",
    "ransomware": false,
    "epss": 0.05459
+  },
+  {
+   "cve": "CVE-2026-123890",
+   "vendor": "Broadcom",
+   "product": "VMware vCenter",
+   "name": "VMWare vCenter Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "added": "2026-11-20",
+   "due": "2026-11-23",
+   "ransomware": false,
+   "epss": 0.03526
+  },
+  {
+   "cve": "CVE-2025-42884",
+   "vendor": "SAP",
+   "product": "NetWeaver",
+   "name": "SAP NetWeaver Improper Neutralization of Special Elements in Data Query Logic Vulnerability",
+   "added": "2026-11-20",
+   "due": "2026-11-23",
+   "ransomware": false,
+   "epss": 0.00714
+  },
+  {
+   "cve": "CVE-2026-20320",
+   "vendor": "Cisco",
+   "product": "BroadWorks",
+   "name": "Cisco BroadWorks Improper Restriction of XML External Entity Reference Vulnerability",
+   "added": "2026-11-10",
+   "due": "2026-11-24",
+   "ransomware": false,
+   "epss": 0.01682
   }
  ],
  "history": [
-  {
-   "date": "2026-10-23",
-   "count": 2
-  },
   {
    "date": "2026-10-24",
    "count": 0
@@ -340,6 +336,10 @@
   {
    "date": "2026-11-21",
    "count": 0
+  },
+  {
+   "date": "2026-11-22",
+   "count": 0
   }
  ],
  "notes": [
@@ -348,6 +348,6 @@
    "text": "Ivanti Connect Secure keeps landing in KEV: three entries since October, all on internet-facing VPNs."
   }
  ],
- "digestUrl": "https://github.com/WooShied/threat-feed/blob/main/digests/2026/11/2026-11-21.md",
+ "digestUrl": "https://github.com/WooShied/threat-feed/blob/main/digests/2026/11/2026-11-22.md",
  "repoUrl": "https://github.com/WooShied/threat-feed"
 }
