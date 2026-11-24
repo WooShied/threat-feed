@@ -1,13 +1,54 @@
 {
  "schema": 1,
- "date": "2026-11-22",
- "generated": "2026-11-22T20:43:05+00:00",
- "catalogVersion": "2026.11.20",
- "total": 1790,
- "ransomware": 361,
+ "date": "2026-11-24",
+ "generated": "2026-11-24T01:39:11+00:00",
+ "catalogVersion": "2026.11.23",
+ "total": 1792,
+ "ransomware": 362,
  "epssOk": true,
- "new": [],
+ "new": [
+  {
+   "cve": "CVE-2026-133968",
+   "vendor": "Project MONAI",
+   "product": "MONAI Label",
+   "name": "Project MONAI MONAI Label Path Traversal Vulnerability",
+   "added": "2026-11-23",
+   "due": "2026-11-26",
+   "ransomware": false,
+   "epss": 0.03664
+  },
+  {
+   "cve": "CVE-2026-134624",
+   "vendor": "N-able",
+   "product": "MailAssure",
+   "name": "N-able MailAssure (SpamExperts) Server-Side Request Forgery (SSRF) Vulnerability",
+   "added": "2026-11-23",
+   "due": "2026-11-26",
+   "ransomware": false,
+   "epss": 0.00354
+  }
+ ],
  "recent": [
+  {
+   "cve": "CVE-2026-134624",
+   "vendor": "N-able",
+   "product": "MailAssure",
+   "name": "N-able MailAssure (SpamExperts) Server-Side Request Forgery (SSRF) Vulnerability",
+   "added": "2026-11-23",
+   "due": "2026-11-26",
+   "ransomware": false,
+   "epss": 0.00354
+  },
+  {
+   "cve": "CVE-2026-133968",
+   "vendor": "Project MONAI",
+   "product": "MONAI Label",
+   "name": "Project MONAI MONAI Label Path Traversal Vulnerability",
+   "added": "2026-11-23",
+   "due": "2026-11-26",
+   "ransomware": false,
+   "epss": 0.03664
+  },
   {
    "cve": "CVE-2026-76466",
    "vendor": "Cisco",
@@ -37,83 +78,63 @@
    "due": "2026-11-23",
    "ransomware": false,
    "epss": 0.03526
-  },
-  {
-   "cve": "CVE-2025-42884",
-   "vendor": "SAP",
-   "product": "NetWeaver",
-   "name": "SAP NetWeaver Improper Neutralization of Special Elements in Data Query Logic Vulnerability",
-   "added": "2026-11-20",
-   "due": "2026-11-23",
-   "ransomware": false,
-   "epss": 0.00714
-  },
-  {
-   "cve": "CVE-2026-90817",
-   "vendor": "Vanderbilt University",
-   "product": "Research Electronic Data Capture (REDCap)",
-   "name": "Vanderbilt University Research Electronic Data Capture (REDCap) Code Injection Vulnerability",
-   "added": "2026-11-18",
-   "due": "2026-11-21",
-   "ransomware": false,
-   "epss": 0.34335
   }
  ],
  "movers": [
   {
-   "cve": "CVE-2026-123158",
-   "vendor": "OpenBSD",
-   "product": "OpenSSH",
-   "name": "OpenBSD OpenSSH Unexpected Status Code or Return Value Vulnerability",
-   "added": "2026-11-09",
-   "due": "2026-11-12",
-   "ransomware": false,
-   "epss": 0.95538,
-   "delta": 0.07858
-  },
-  {
-   "cve": "CVE-2026-125350",
-   "vendor": "Google",
-   "product": "Chromium",
-   "name": "Google Chromium Use-After-Free Vulnerability",
+   "cve": "CVE-2026-124194",
+   "vendor": "Microsoft",
+   "product": "Office",
+   "name": "Microsoft Office Outlook Missing User Interaction for Potentially Unsafe Action Vulnerability",
    "added": "2026-11-10",
    "due": "2026-11-24",
    "ransomware": false,
-   "epss": 0.068,
-   "delta": 0.0491
+   "epss": 0.24894,
+   "delta": 0.22955
   },
   {
-   "cve": "CVE-2023-49105",
-   "vendor": "ownCloud",
-   "product": "ownCloud",
-   "name": "ownCloud Improper Authentication Vulnerability",
-   "added": "2026-08-27",
-   "due": "2026-08-30",
+   "cve": "CVE-2026-115731",
+   "vendor": "Perforce",
+   "product": "Puppet Enterprise",
+   "name": "Perforce Puppet Enterprise Deserialization of Untrusted Data Vulnerability",
+   "added": "2026-11-17",
+   "due": "2026-12-01",
    "ransomware": false,
-   "epss": 0.46828,
-   "delta": 0.03638
+   "epss": 0.12839,
+   "delta": 0.11608
   },
   {
-   "cve": "CVE-2025-43300",
-   "vendor": "Apple",
-   "product": "iOS, iPadOS, and macOS",
-   "name": "Apple iOS, iPadOS, and macOS Out-of-Bounds Write Vulnerability",
-   "added": "2025-08-21",
-   "due": "2025-09-11",
-   "ransomware": false,
-   "epss": 0.65624,
-   "delta": 0.02449
+   "cve": "CVE-2023-24880",
+   "vendor": "Microsoft",
+   "product": "Windows",
+   "name": "Microsoft Windows SmartScreen Security Feature Bypass Vulnerability",
+   "added": "2023-03-14",
+   "due": "2023-04-04",
+   "ransomware": true,
+   "epss": 0.84129,
+   "delta": 0.05977
   },
   {
-   "cve": "CVE-2026-102764",
-   "vendor": "BeyondTrust",
-   "product": "Remote Support",
-   "name": "BeyondTrust Remote Support Authentication Bypass by Spoofing Vulnerability",
-   "added": "2026-10-16",
-   "due": "2026-10-19",
+   "cve": "CVE-2026-40217",
+   "vendor": "BerriAI",
+   "product": "LiteLLM",
+   "name": "BerriAI LiteLLM Unprotected Alternate Channel Vulnerability",
+   "added": "2026-11-18",
+   "due": "2026-12-02",
    "ransomware": false,
-   "epss": 0.57903,
-   "delta": 0.02264
+   "epss": 0.82799,
+   "delta": 0.04795
+  },
+  {
+   "cve": "CVE-2024-40766",
+   "vendor": "SonicWall",
+   "product": "SonicOS",
+   "name": "SonicWall SonicOS Improper Access Control Vulnerability",
+   "added": "2024-09-09",
+   "due": "2024-09-30",
+   "ransomware": true,
+   "epss": 0.2201,
+   "delta": 0.03631
   }
  ],
  "top": [
@@ -170,46 +191,6 @@
  ],
  "due": [
   {
-   "cve": "CVE-2026-76466",
-   "vendor": "Cisco",
-   "product": "Expressway Series",
-   "name": "Cisco Expressway Series Use of Hard-coded Credentials Vulnerability",
-   "added": "2026-11-20",
-   "due": "2026-11-23",
-   "ransomware": false,
-   "epss": 0.02187
-  },
-  {
-   "cve": "CVE-2026-129448",
-   "vendor": "Apache",
-   "product": "Roller",
-   "name": "Apache Roller Deserialization of Untrusted Data Vulnerability",
-   "added": "2026-11-20",
-   "due": "2026-11-23",
-   "ransomware": false,
-   "epss": 0.05459
-  },
-  {
-   "cve": "CVE-2026-123890",
-   "vendor": "Broadcom",
-   "product": "VMware vCenter",
-   "name": "VMWare vCenter Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-   "added": "2026-11-20",
-   "due": "2026-11-23",
-   "ransomware": false,
-   "epss": 0.03526
-  },
-  {
-   "cve": "CVE-2025-42884",
-   "vendor": "SAP",
-   "product": "NetWeaver",
-   "name": "SAP NetWeaver Improper Neutralization of Special Elements in Data Query Logic Vulnerability",
-   "added": "2026-11-20",
-   "due": "2026-11-23",
-   "ransomware": false,
-   "epss": 0.00714
-  },
-  {
    "cve": "CVE-2026-20320",
    "vendor": "Cisco",
    "product": "BroadWorks",
@@ -218,17 +199,49 @@
    "due": "2026-11-24",
    "ransomware": false,
    "epss": 0.01682
+  },
+  {
+   "cve": "CVE-2026-125350",
+   "vendor": "Google",
+   "product": "Chromium",
+   "name": "Google Chromium Use-After-Free Vulnerability",
+   "added": "2026-11-10",
+   "due": "2026-11-24",
+   "ransomware": false,
+   "epss": 0.068
+  },
+  {
+   "cve": "CVE-2026-124194",
+   "vendor": "Microsoft",
+   "product": "Office",
+   "name": "Microsoft Office Outlook Missing User Interaction for Potentially Unsafe Action Vulnerability",
+   "added": "2026-11-10",
+   "due": "2026-11-24",
+   "ransomware": false,
+   "epss": 0.24894
+  },
+  {
+   "cve": "CVE-2026-111793",
+   "vendor": "Openwave Messaging Limited",
+   "product": "Webtop Media Transcoder",
+   "name": "Openwave Messaging Limited Webtop Media Transcoder Incorrect Resource Transfer Between Spheres Vulnerability",
+   "added": "2026-11-10",
+   "due": "2026-11-24",
+   "ransomware": false,
+   "epss": 0.01172
+  },
+  {
+   "cve": "CVE-2026-133968",
+   "vendor": "Project MONAI",
+   "product": "MONAI Label",
+   "name": "Project MONAI MONAI Label Path Traversal Vulnerability",
+   "added": "2026-11-23",
+   "due": "2026-11-26",
+   "ransomware": false,
+   "epss": 0.03664
   }
  ],
  "history": [
-  {
-   "date": "2026-10-24",
-   "count": 0
-  },
-  {
-   "date": "2026-10-25",
-   "count": 0
-  },
   {
    "date": "2026-10-26",
    "count": 2
@@ -340,6 +353,14 @@
   {
    "date": "2026-11-22",
    "count": 0
+  },
+  {
+   "date": "2026-11-23",
+   "count": 2
+  },
+  {
+   "date": "2026-11-24",
+   "count": 0
   }
  ],
  "notes": [
@@ -348,6 +369,6 @@
    "text": "Ivanti Connect Secure keeps landing in KEV: three entries since October, all on internet-facing VPNs."
   }
  ],
- "digestUrl": "https://github.com/WooShied/threat-feed/blob/main/digests/2026/11/2026-11-22.md",
+ "digestUrl": "https://github.com/WooShied/threat-feed/blob/main/digests/2026/11/2026-11-24.md",
  "repoUrl": "https://github.com/WooShied/threat-feed"
 }
