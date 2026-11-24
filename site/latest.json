@@ -1,9 +1,9 @@
 {
  "schema": 1,
  "date": "2026-11-24",
- "generated": "2026-11-24T01:39:11+00:00",
- "catalogVersion": "2026.11.23",
- "total": 1792,
+ "generated": "2026-11-24T23:28:08+00:00",
+ "catalogVersion": "2026.11.24",
+ "total": 1795,
  "ransomware": 362,
  "epssOk": true,
  "new": [
@@ -15,7 +15,7 @@
    "added": "2026-11-23",
    "due": "2026-11-26",
    "ransomware": false,
-   "epss": 0.03664
+   "epss": 0.49795
   },
   {
    "cve": "CVE-2026-134624",
@@ -25,10 +25,70 @@
    "added": "2026-11-23",
    "due": "2026-11-26",
    "ransomware": false,
-   "epss": 0.00354
+   "epss": 0.00617
+  },
+  {
+   "cve": "CVE-2026-131914",
+   "vendor": "Idunno",
+   "product": "AntiCsrf",
+   "name": "Idunno AntiCsrf Deserialization of Untrusted Data Vulnerability",
+   "added": "2026-11-24",
+   "due": "2026-11-27",
+   "ransomware": false,
+   "epss": 0.00614
+  },
+  {
+   "cve": "CVE-2026-132224",
+   "vendor": "Optimizely",
+   "product": "Web Experimentation",
+   "name": "Optimizely Web Experimentation External Control of Critical State Data Vulnerability",
+   "added": "2026-11-24",
+   "due": "2026-11-27",
+   "ransomware": false,
+   "epss": 0.00411
+  },
+  {
+   "cve": "CVE-2026-132165",
+   "vendor": "Drupal",
+   "product": "Core",
+   "name": "Drupal Core Remote Code Execution Vulnerability",
+   "added": "2026-11-24",
+   "due": "2026-11-27",
+   "ransomware": false,
+   "epss": null
   }
  ],
  "recent": [
+  {
+   "cve": "CVE-2026-132224",
+   "vendor": "Optimizely",
+   "product": "Web Experimentation",
+   "name": "Optimizely Web Experimentation External Control of Critical State Data Vulnerability",
+   "added": "2026-11-24",
+   "due": "2026-11-27",
+   "ransomware": false,
+   "epss": 0.00411
+  },
+  {
+   "cve": "CVE-2026-132165",
+   "vendor": "Drupal",
+   "product": "Core",
+   "name": "Drupal Core Remote Code Execution Vulnerability",
+   "added": "2026-11-24",
+   "due": "2026-11-27",
+   "ransomware": false,
+   "epss": null
+  },
+  {
+   "cve": "CVE-2026-131914",
+   "vendor": "Idunno",
+   "product": "AntiCsrf",
+   "name": "Idunno AntiCsrf Deserialization of Untrusted Data Vulnerability",
+   "added": "2026-11-24",
+   "due": "2026-11-27",
+   "ransomware": false,
+   "epss": 0.00614
+  },
   {
    "cve": "CVE-2026-134624",
    "vendor": "N-able",
@@ -37,7 +97,7 @@
    "added": "2026-11-23",
    "due": "2026-11-26",
    "ransomware": false,
-   "epss": 0.00354
+   "epss": 0.00617
   },
   {
    "cve": "CVE-2026-133968",
@@ -47,94 +107,64 @@
    "added": "2026-11-23",
    "due": "2026-11-26",
    "ransomware": false,
-   "epss": 0.03664
-  },
-  {
-   "cve": "CVE-2026-76466",
-   "vendor": "Cisco",
-   "product": "Expressway Series",
-   "name": "Cisco Expressway Series Use of Hard-coded Credentials Vulnerability",
-   "added": "2026-11-20",
-   "due": "2026-11-23",
-   "ransomware": false,
-   "epss": 0.02187
-  },
-  {
-   "cve": "CVE-2026-129448",
-   "vendor": "Apache",
-   "product": "Roller",
-   "name": "Apache Roller Deserialization of Untrusted Data Vulnerability",
-   "added": "2026-11-20",
-   "due": "2026-11-23",
-   "ransomware": false,
-   "epss": 0.05459
-  },
-  {
-   "cve": "CVE-2026-123890",
-   "vendor": "Broadcom",
-   "product": "VMware vCenter",
-   "name": "VMWare vCenter Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-   "added": "2026-11-20",
-   "due": "2026-11-23",
-   "ransomware": false,
-   "epss": 0.03526
+   "epss": 0.49795
   }
  ],
  "movers": [
   {
-   "cve": "CVE-2026-124194",
+   "cve": "CVE-2026-20963",
    "vendor": "Microsoft",
-   "product": "Office",
-   "name": "Microsoft Office Outlook Missing User Interaction for Potentially Unsafe Action Vulnerability",
-   "added": "2026-11-10",
-   "due": "2026-11-24",
+   "product": "SharePoint",
+   "name": "Microsoft SharePoint Deserialization of Untrusted Data Vulnerability",
+   "added": "2026-03-18",
+   "due": "2026-03-21",
    "ransomware": false,
-   "epss": 0.24894,
-   "delta": 0.22955
+   "epss": 0.78414,
+   "delta": 0.49213
   },
   {
-   "cve": "CVE-2026-115731",
-   "vendor": "Perforce",
-   "product": "Puppet Enterprise",
-   "name": "Perforce Puppet Enterprise Deserialization of Untrusted Data Vulnerability",
-   "added": "2026-11-17",
-   "due": "2026-12-01",
+   "cve": "CVE-2026-20045",
+   "vendor": "Cisco",
+   "product": "Unified Communications Manager",
+   "name": "Cisco Unified Communications Products Code Injection Vulnerability",
+   "added": "2026-01-21",
+   "due": "2026-02-11",
    "ransomware": false,
-   "epss": 0.12839,
-   "delta": 0.11608
+   "epss": 0.53647,
+   "delta": 0.49106
   },
   {
-   "cve": "CVE-2023-24880",
-   "vendor": "Microsoft",
-   "product": "Windows",
-   "name": "Microsoft Windows SmartScreen Security Feature Bypass Vulnerability",
-   "added": "2023-03-14",
-   "due": "2023-04-04",
+   "cve": "CVE-2025-68461",
+   "vendor": "Roundcube",
+   "product": "Webmail",
+   "name": "RoundCube Webmail Cross-site Scripting Vulnerability",
+   "added": "2026-02-20",
+   "due": "2026-03-13",
+   "ransomware": false,
+   "epss": 0.76957,
+   "delta": 0.48646
+  },
+  {
+   "cve": "CVE-2026-20131",
+   "vendor": "Cisco",
+   "product": "Secure Firewall Management Center (FMC)",
+   "name": "Cisco Secure Firewall Management Center (FMC) Software and Cisco Security Cloud Control (SCC) Firewall Management Deserialization of Untrusted Data Vulnerability",
+   "added": "2026-03-19",
+   "due": "2026-03-22",
    "ransomware": true,
-   "epss": 0.84129,
-   "delta": 0.05977
+   "epss": 0.90968,
+   "delta": 0.46537
   },
   {
-   "cve": "CVE-2026-40217",
-   "vendor": "BerriAI",
-   "product": "LiteLLM",
-   "name": "BerriAI LiteLLM Unprotected Alternate Channel Vulnerability",
-   "added": "2026-11-18",
-   "due": "2026-12-02",
+   "cve": "CVE-2026-133968",
+   "vendor": "Project MONAI",
+   "product": "MONAI Label",
+   "name": "Project MONAI MONAI Label Path Traversal Vulnerability",
+   "added": "2026-11-23",
+   "due": "2026-11-26",
    "ransomware": false,
-   "epss": 0.82799,
-   "delta": 0.04795
-  },
-  {
-   "cve": "CVE-2024-40766",
-   "vendor": "SonicWall",
-   "product": "SonicOS",
-   "name": "SonicWall SonicOS Improper Access Control Vulnerability",
-   "added": "2024-09-09",
-   "due": "2024-09-30",
-   "ransomware": true,
-   "epss": 0.2201,
-   "delta": 0.03631
+   "epss": 0.49795,
+   "delta": 0.46131
   }
  ],
  "top": [
@@ -159,6 +189,16 @@
    "epss": 0.99999
   },
   {
+   "cve": "CVE-2026-31431",
+   "vendor": "Linux",
+   "product": "Kernel",
+   "name": "Linux Kernel Incorrect Resource Transfer Between Spheres Vulnerability",
+   "added": "2026-05-01",
+   "due": "2026-05-15",
+   "ransomware": false,
+   "epss": 0.99999
+  },
+  {
    "cve": "CVE-2025-53770",
    "vendor": "Microsoft",
    "product": "SharePoint",
@@ -175,16 +215,6 @@
    "name": "Atlassian Jira Server and Data Center Path Traversal Vulnerability",
    "added": "2024-11-12",
    "due": "2024-12-03",
-   "ransomware": false,
-   "epss": 0.99999
-  },
-  {
-   "cve": "CVE-2024-7593",
-   "vendor": "Ivanti",
-   "product": "Virtual Traffic Manager",
-   "name": "Ivanti Virtual Traffic Manager Authentication Bypass Vulnerability",
-   "added": "2024-09-24",
-   "due": "2024-10-15",
    "ransomware": false,
    "epss": 0.99999
   }
@@ -231,14 +261,14 @@
    "epss": 0.01172
   },
   {
-   "cve": "CVE-2026-133968",
-   "vendor": "Project MONAI",
-   "product": "MONAI Label",
-   "name": "Project MONAI MONAI Label Path Traversal Vulnerability",
+   "cve": "CVE-2026-134624",
+   "vendor": "N-able",
+   "product": "MailAssure",
+   "name": "N-able MailAssure (SpamExperts) Server-Side Request Forgery (SSRF) Vulnerability",
    "added": "2026-11-23",
    "due": "2026-11-26",
    "ransomware": false,
-   "epss": 0.03664
+   "epss": 0.00617
   }
  ],
  "history": [
@@ -360,7 +390,7 @@
   },
   {
    "date": "2026-11-24",
-   "count": 0
+   "count": 3
   }
  ],
  "notes": [
