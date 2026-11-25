@@ -1,213 +1,203 @@
 {
  "schema": 1,
- "date": "2026-11-24",
- "generated": "2026-11-24T23:28:08+00:00",
- "catalogVersion": "2026.11.24",
- "total": 1795,
+ "date": "2026-11-25",
+ "generated": "2026-11-25T23:04:47+00:00",
+ "catalogVersion": "2026.11.25",
+ "total": 1805,
  "ransomware": 362,
  "epssOk": true,
  "new": [
   {
-   "cve": "CVE-2026-133968",
-   "vendor": "Project MONAI",
-   "product": "MONAI Label",
-   "name": "Project MONAI MONAI Label Path Traversal Vulnerability",
-   "added": "2026-11-23",
-   "due": "2026-11-26",
+   "cve": "CVE-2026-133323",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "name": "Mitel MiCollab OS Command Injection Vulnerability",
+   "added": "2026-11-25",
+   "due": "2026-11-28",
    "ransomware": false,
-   "epss": 0.49795
+   "epss": 0.02546
   },
   {
-   "cve": "CVE-2026-134624",
-   "vendor": "N-able",
-   "product": "MailAssure",
-   "name": "N-able MailAssure (SpamExperts) Server-Side Request Forgery (SSRF) Vulnerability",
-   "added": "2026-11-23",
-   "due": "2026-11-26",
+   "cve": "CVE-2023-25915",
+   "vendor": "Danfoss",
+   "product": "AK-SM 800A Series",
+   "name": "Danfoss AK-SM 800A Series Improper Input Validation Vulnerability",
+   "added": "2026-11-25",
+   "due": "2026-11-28",
    "ransomware": false,
-   "epss": 0.00617
+   "epss": 0.01431
   },
   {
-   "cve": "CVE-2026-131914",
-   "vendor": "Idunno",
-   "product": "AntiCsrf",
-   "name": "Idunno AntiCsrf Deserialization of Untrusted Data Vulnerability",
-   "added": "2026-11-24",
-   "due": "2026-11-27",
+   "cve": "CVE-2026-133469",
+   "vendor": "Vates",
+   "product": "Xen Orchestra",
+   "name": "Vates Xen Orchestra Improper Validation of Specified Type of Input Vulnerability",
+   "added": "2026-11-25",
+   "due": "2026-11-28",
    "ransomware": false,
-   "epss": 0.00614
+   "epss": 0.01101
   },
   {
-   "cve": "CVE-2026-132224",
-   "vendor": "Optimizely",
-   "product": "Web Experimentation",
-   "name": "Optimizely Web Experimentation External Control of Critical State Data Vulnerability",
-   "added": "2026-11-24",
-   "due": "2026-11-27",
+   "cve": "CVE-2023-25914",
+   "vendor": "Danfoss",
+   "product": "AK-SM 800A Series",
+   "name": "Danfoss AK-SM 800A Series Path Traversal Vulnerability",
+   "added": "2026-11-25",
+   "due": "2026-11-28",
    "ransomware": false,
-   "epss": 0.00411
+   "epss": 0.01078
   },
   {
-   "cve": "CVE-2026-132165",
-   "vendor": "Drupal",
-   "product": "Core",
-   "name": "Drupal Core Remote Code Execution Vulnerability",
-   "added": "2026-11-24",
-   "due": "2026-11-27",
+   "cve": "CVE-2026-103406",
+   "vendor": "Hewlett Packard Enterprise (HPE)",
+   "product": "Juniper Session Smart Conductor and Session Smart Router",
+   "name": "Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router OS Command Injection Vulnerability",
+   "added": "2026-11-25",
+   "due": "2026-11-28",
    "ransomware": false,
-   "epss": null
+   "epss": 0.0086
+  },
+  {
+   "cve": "CVE-2026-133303",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "name": "Mitel MiCollab XML Injection Vulnerability",
+   "added": "2026-11-25",
+   "due": "2026-11-28",
+   "ransomware": false,
+   "epss": 0.00515
+  },
+  {
+   "cve": "CVE-2025-41450",
+   "vendor": "Danfoss",
+   "product": "AK-SM 800A Series",
+   "name": "Danfoss AK-SM 800A Series Improper Authentication Vulnerability",
+   "added": "2026-11-25",
+   "due": "2026-12-09",
+   "ransomware": false,
+   "epss": 0.00513
+  },
+  {
+   "cve": "CVE-2026-133324",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "name": "Mitel MiCollab Not Failing Securely Vulnerability",
+   "added": "2026-11-25",
+   "due": "2026-11-28",
+   "ransomware": false,
+   "epss": 0.00414
   }
  ],
  "recent": [
   {
-   "cve": "CVE-2026-132224",
-   "vendor": "Optimizely",
-   "product": "Web Experimentation",
-   "name": "Optimizely Web Experimentation External Control of Critical State Data Vulnerability",
-   "added": "2026-11-24",
-   "due": "2026-11-27",
+   "cve": "CVE-2026-133469",
+   "vendor": "Vates",
+   "product": "Xen Orchestra",
+   "name": "Vates Xen Orchestra Improper Validation of Specified Type of Input Vulnerability",
+   "added": "2026-11-25",
+   "due": "2026-11-28",
    "ransomware": false,
-   "epss": 0.00411
+   "epss": 0.01101
   },
   {
-   "cve": "CVE-2026-132165",
-   "vendor": "Drupal",
-   "product": "Core",
-   "name": "Drupal Core Remote Code Execution Vulnerability",
-   "added": "2026-11-24",
-   "due": "2026-11-27",
+   "cve": "CVE-2026-133324",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "name": "Mitel MiCollab Not Failing Securely Vulnerability",
+   "added": "2026-11-25",
+   "due": "2026-11-28",
    "ransomware": false,
-   "epss": null
+   "epss": 0.00414
   },
   {
-   "cve": "CVE-2026-131914",
-   "vendor": "Idunno",
-   "product": "AntiCsrf",
-   "name": "Idunno AntiCsrf Deserialization of Untrusted Data Vulnerability",
-   "added": "2026-11-24",
-   "due": "2026-11-27",
+   "cve": "CVE-2026-133323",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "name": "Mitel MiCollab OS Command Injection Vulnerability",
+   "added": "2026-11-25",
+   "due": "2026-11-28",
    "ransomware": false,
-   "epss": 0.00614
+   "epss": 0.02546
   },
   {
-   "cve": "CVE-2026-134624",
-   "vendor": "N-able",
-   "product": "MailAssure",
-   "name": "N-able MailAssure (SpamExperts) Server-Side Request Forgery (SSRF) Vulnerability",
-   "added": "2026-11-23",
-   "due": "2026-11-26",
+   "cve": "CVE-2026-133311",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "name": "Mitel MiCollab Weak Authentication Vulnerability",
+   "added": "2026-11-25",
+   "due": "2026-12-09",
    "ransomware": false,
-   "epss": 0.00617
+   "epss": 0.00396
   },
   {
-   "cve": "CVE-2026-133968",
-   "vendor": "Project MONAI",
-   "product": "MONAI Label",
-   "name": "Project MONAI MONAI Label Path Traversal Vulnerability",
-   "added": "2026-11-23",
-   "due": "2026-11-26",
+   "cve": "CVE-2026-133303",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "name": "Mitel MiCollab XML Injection Vulnerability",
+   "added": "2026-11-25",
+   "due": "2026-11-28",
    "ransomware": false,
-   "epss": 0.49795
+   "epss": 0.00515
   }
  ],
  "movers": [
   {
-   "cve": "CVE-2026-20963",
-   "vendor": "Microsoft",
-   "product": "SharePoint",
-   "name": "Microsoft SharePoint Deserialization of Untrusted Data Vulnerability",
-   "added": "2026-03-18",
-   "due": "2026-03-21",
+   "cve": "CVE-2026-16232",
+   "vendor": "Check Point",
+   "product": "SmartConsole",
+   "name": "Check Point SmartConsole Improper Authentication Vulnerability",
+   "added": "2026-07-22",
+   "due": "2026-07-25",
    "ransomware": false,
-   "epss": 0.78414,
-   "delta": 0.49213
+   "epss": 0.80106,
+   "delta": 0.76589
   },
   {
-   "cve": "CVE-2026-20045",
-   "vendor": "Cisco",
-   "product": "Unified Communications Manager",
-   "name": "Cisco Unified Communications Products Code Injection Vulnerability",
-   "added": "2026-01-21",
-   "due": "2026-02-11",
+   "cve": "CVE-2026-48939",
+   "vendor": "iCagenda",
+   "product": "iCagenda",
+   "name": "iCagenda Unrestricted Upload of File with Dangerous Type Vulnerability",
+   "added": "2026-07-10",
+   "due": "2026-07-13",
    "ransomware": false,
-   "epss": 0.53647,
-   "delta": 0.49106
+   "epss": 0.91199,
+   "delta": 0.7113
   },
   {
-   "cve": "CVE-2025-68461",
+   "cve": "CVE-2026-56291",
+   "vendor": "Balbooa",
+   "product": "Forms",
+   "name": "Balbooa Forms Unrestricted Upload of File with Dangerous Type Vulnerability",
+   "added": "2026-07-10",
+   "due": "2026-07-13",
+   "ransomware": false,
+   "epss": 0.81423,
+   "delta": 0.66569
+  },
+  {
+   "cve": "CVE-2026-86060",
+   "vendor": "MikroTik",
+   "product": "RouterOS",
+   "name": "MikroTik RouterOS Improper Neutralization of Argument Delimiters in a Command Vulnerability",
+   "added": "2026-09-10",
+   "due": "2026-09-13",
+   "ransomware": false,
+   "epss": 0.3552,
+   "delta": 0.29128
+  },
+  {
+   "cve": "CVE-2020-12641",
    "vendor": "Roundcube",
-   "product": "Webmail",
-   "name": "RoundCube Webmail Cross-site Scripting Vulnerability",
-   "added": "2026-02-20",
-   "due": "2026-03-13",
+   "product": "Roundcube Webmail",
+   "name": "Roundcube Webmail Remote Code Execution Vulnerability",
+   "added": "2023-06-22",
+   "due": "2023-07-13",
    "ransomware": false,
-   "epss": 0.76957,
-   "delta": 0.48646
-  },
-  {
-   "cve": "CVE-2026-20131",
-   "vendor": "Cisco",
-   "product": "Secure Firewall Management Center (FMC)",
-   "name": "Cisco Secure Firewall Management Center (FMC) Software and Cisco Security Cloud Control (SCC) Firewall Management Deserialization of Untrusted Data Vulnerability",
-   "added": "2026-03-19",
-   "due": "2026-03-22",
-   "ransomware": true,
-   "epss": 0.90968,
-   "delta": 0.46537
-  },
-  {
-   "cve": "CVE-2026-133968",
-   "vendor": "Project MONAI",
-   "product": "MONAI Label",
-   "name": "Project MONAI MONAI Label Path Traversal Vulnerability",
-   "added": "2026-11-23",
-   "due": "2026-11-26",
-   "ransomware": false,
-   "epss": 0.49795,
-   "delta": 0.46131
+   "epss": 0.99549,
+   "delta": 0.15162
   }
  ],
  "top": [
-  {
-   "cve": "CVE-2026-109619",
-   "vendor": "PHP Group",
-   "product": "PHP",
-   "name": "PHP Stale Internal Request-State Vulnerability",
-   "added": "2026-10-26",
-   "due": "2026-10-29",
-   "ransomware": false,
-   "epss": 0.99999
-  },
-  {
-   "cve": "CVE-2026-109618",
-   "vendor": "PHP Group",
-   "product": "PHP",
-   "name": "PHP Memory Corruption Vulnerability",
-   "added": "2026-10-26",
-   "due": "2026-10-29",
-   "ransomware": false,
-   "epss": 0.99999
-  },
-  {
-   "cve": "CVE-2026-31431",
-   "vendor": "Linux",
-   "product": "Kernel",
-   "name": "Linux Kernel Incorrect Resource Transfer Between Spheres Vulnerability",
-   "added": "2026-05-01",
-   "due": "2026-05-15",
-   "ransomware": false,
-   "epss": 0.99999
-  },
-  {
-   "cve": "CVE-2025-53770",
-   "vendor": "Microsoft",
-   "product": "SharePoint",
-   "name": "Microsoft SharePoint Deserialization of Untrusted Data Vulnerability",
-   "added": "2025-07-20",
-   "due": "2025-07-21",
-   "ransomware": true,
-   "epss": 0.99999
-  },
   {
    "cve": "CVE-2021-26086",
    "vendor": "Atlassian",
@@ -217,49 +207,49 @@
    "due": "2024-12-03",
    "ransomware": false,
    "epss": 0.99999
+  },
+  {
+   "cve": "CVE-2024-21893",
+   "vendor": "Ivanti",
+   "product": "Connect Secure, Policy Secure, and Neurons",
+   "name": "Ivanti Connect Secure, Policy Secure, and Neurons Server-Side Request Forgery (SSRF) Vulnerability",
+   "added": "2024-01-31",
+   "due": "2024-02-02",
+   "ransomware": true,
+   "epss": 0.99999
+  },
+  {
+   "cve": "CVE-2014-0160",
+   "vendor": "OpenSSL",
+   "product": "OpenSSL",
+   "name": "OpenSSL Information Disclosure Vulnerability",
+   "added": "2022-05-04",
+   "due": "2022-05-25",
+   "ransomware": false,
+   "epss": 0.99999
+  },
+  {
+   "cve": "CVE-2012-1823",
+   "vendor": "PHP",
+   "product": "PHP",
+   "name": "PHP-CGI Query String Parameter Vulnerability",
+   "added": "2022-03-25",
+   "due": "2022-04-15",
+   "ransomware": false,
+   "epss": 0.99999
+  },
+  {
+   "cve": "CVE-2017-9841",
+   "vendor": "PHPUnit",
+   "product": "PHPUnit",
+   "name": "PHPUnit Command Injection Vulnerability",
+   "added": "2022-02-15",
+   "due": "2022-08-15",
+   "ransomware": false,
+   "epss": 0.99999
   }
  ],
  "due": [
-  {
-   "cve": "CVE-2026-20320",
-   "vendor": "Cisco",
-   "product": "BroadWorks",
-   "name": "Cisco BroadWorks Improper Restriction of XML External Entity Reference Vulnerability",
-   "added": "2026-11-10",
-   "due": "2026-11-24",
-   "ransomware": false,
-   "epss": 0.01682
-  },
-  {
-   "cve": "CVE-2026-125350",
-   "vendor": "Google",
-   "product": "Chromium",
-   "name": "Google Chromium Use-After-Free Vulnerability",
-   "added": "2026-11-10",
-   "due": "2026-11-24",
-   "ransomware": false,
-   "epss": 0.068
-  },
-  {
-   "cve": "CVE-2026-124194",
-   "vendor": "Microsoft",
-   "product": "Office",
-   "name": "Microsoft Office Outlook Missing User Interaction for Potentially Unsafe Action Vulnerability",
-   "added": "2026-11-10",
-   "due": "2026-11-24",
-   "ransomware": false,
-   "epss": 0.24894
-  },
-  {
-   "cve": "CVE-2026-111793",
-   "vendor": "Openwave Messaging Limited",
-   "product": "Webtop Media Transcoder",
-   "name": "Openwave Messaging Limited Webtop Media Transcoder Incorrect Resource Transfer Between Spheres Vulnerability",
-   "added": "2026-11-10",
-   "due": "2026-11-24",
-   "ransomware": false,
-   "epss": 0.01172
-  },
   {
    "cve": "CVE-2026-134624",
    "vendor": "N-able",
@@ -268,14 +258,50 @@
    "added": "2026-11-23",
    "due": "2026-11-26",
    "ransomware": false,
-   "epss": 0.00617
+   "epss": 0.01793
+  },
+  {
+   "cve": "CVE-2026-133968",
+   "vendor": "Project MONAI",
+   "product": "MONAI Label",
+   "name": "Project MONAI MONAI Label Path Traversal Vulnerability",
+   "added": "2026-11-23",
+   "due": "2026-11-26",
+   "ransomware": false,
+   "epss": 0.27157
+  },
+  {
+   "cve": "CVE-2026-132224",
+   "vendor": "Optimizely",
+   "product": "Web Experimentation",
+   "name": "Optimizely Web Experimentation External Control of Critical State Data Vulnerability",
+   "added": "2026-11-24",
+   "due": "2026-11-27",
+   "ransomware": false,
+   "epss": 0.00784
+  },
+  {
+   "cve": "CVE-2026-132165",
+   "vendor": "Drupal",
+   "product": "Core",
+   "name": "Drupal Core Remote Code Execution Vulnerability",
+   "added": "2026-11-24",
+   "due": "2026-11-27",
+   "ransomware": false,
+   "epss": null
+  },
+  {
+   "cve": "CVE-2026-131914",
+   "vendor": "Idunno",
+   "product": "AntiCsrf",
+   "name": "Idunno AntiCsrf Deserialization of Untrusted Data Vulnerability",
+   "added": "2026-11-24",
+   "due": "2026-11-27",
+   "ransomware": false,
+   "epss": 0.04292
   }
  ],
  "history": [
-  {
-   "date": "2026-10-26",
-   "count": 2
-  },
   {
    "date": "2026-10-27",
    "count": 2
@@ -391,6 +417,10 @@
   {
    "date": "2026-11-24",
    "count": 3
+  },
+  {
+   "date": "2026-11-25",
+   "count": 10
   }
  ],
  "notes": [
@@ -399,6 +429,6 @@
    "text": "Ivanti Connect Secure keeps landing in KEV: three entries since October, all on internet-facing VPNs."
   }
  ],
- "digestUrl": "https://github.com/WooShied/threat-feed/blob/main/digests/2026/11/2026-11-24.md",
+ "digestUrl": "https://github.com/WooShied/threat-feed/blob/main/digests/2026/11/2026-11-25.md",
  "repoUrl": "https://github.com/WooShied/threat-feed"
 }
