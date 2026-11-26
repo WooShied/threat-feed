@@ -1,93 +1,12 @@
 {
  "schema": 1,
- "date": "2026-11-25",
- "generated": "2026-11-25T23:04:47+00:00",
+ "date": "2026-11-26",
+ "generated": "2026-11-26T22:58:19+00:00",
  "catalogVersion": "2026.11.25",
  "total": 1805,
  "ransomware": 362,
  "epssOk": true,
- "new": [
-  {
-   "cve": "CVE-2026-133323",
-   "vendor": "Mitel",
-   "product": "MiCollab",
-   "name": "Mitel MiCollab OS Command Injection Vulnerability",
-   "added": "2026-11-25",
-   "due": "2026-11-28",
-   "ransomware": false,
-   "epss": 0.02546
-  },
-  {
-   "cve": "CVE-2023-25915",
-   "vendor": "Danfoss",
-   "product": "AK-SM 800A Series",
-   "name": "Danfoss AK-SM 800A Series Improper Input Validation Vulnerability",
-   "added": "2026-11-25",
-   "due": "2026-11-28",
-   "ransomware": false,
-   "epss": 0.01431
-  },
-  {
-   "cve": "CVE-2026-133469",
-   "vendor": "Vates",
-   "product": "Xen Orchestra",
-   "name": "Vates Xen Orchestra Improper Validation of Specified Type of Input Vulnerability",
-   "added": "2026-11-25",
-   "due": "2026-11-28",
-   "ransomware": false,
-   "epss": 0.01101
-  },
-  {
-   "cve": "CVE-2023-25914",
-   "vendor": "Danfoss",
-   "product": "AK-SM 800A Series",
-   "name": "Danfoss AK-SM 800A Series Path Traversal Vulnerability",
-   "added": "2026-11-25",
-   "due": "2026-11-28",
-   "ransomware": false,
-   "epss": 0.01078
-  },
-  {
-   "cve": "CVE-2026-103406",
-   "vendor": "Hewlett Packard Enterprise (HPE)",
-   "product": "Juniper Session Smart Conductor and Session Smart Router",
-   "name": "Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router OS Command Injection Vulnerability",
-   "added": "2026-11-25",
-   "due": "2026-11-28",
-   "ransomware": false,
-   "epss": 0.0086
-  },
-  {
-   "cve": "CVE-2026-133303",
-   "vendor": "Mitel",
-   "product": "MiCollab",
-   "name": "Mitel MiCollab XML Injection Vulnerability",
-   "added": "2026-11-25",
-   "due": "2026-11-28",
-   "ransomware": false,
-   "epss": 0.00515
-  },
-  {
-   "cve": "CVE-2025-41450",
-   "vendor": "Danfoss",
-   "product": "AK-SM 800A Series",
-   "name": "Danfoss AK-SM 800A Series Improper Authentication Vulnerability",
-   "added": "2026-11-25",
-   "due": "2026-12-09",
-   "ransomware": false,
-   "epss": 0.00513
-  },
-  {
-   "cve": "CVE-2026-133324",
-   "vendor": "Mitel",
-   "product": "MiCollab",
-   "name": "Mitel MiCollab Not Failing Securely Vulnerability",
-   "added": "2026-11-25",
-   "due": "2026-11-28",
-   "ransomware": false,
-   "epss": 0.00414
-  }
- ],
+ "new": [],
  "recent": [
   {
    "cve": "CVE-2026-133469",
@@ -97,7 +16,7 @@
    "added": "2026-11-25",
    "due": "2026-11-28",
    "ransomware": false,
-   "epss": 0.01101
+   "epss": 0.31768
   },
   {
    "cve": "CVE-2026-133324",
@@ -107,7 +26,7 @@
    "added": "2026-11-25",
    "due": "2026-11-28",
    "ransomware": false,
-   "epss": 0.00414
+   "epss": 0.00832
   },
   {
    "cve": "CVE-2026-133323",
@@ -117,7 +36,7 @@
    "added": "2026-11-25",
    "due": "2026-11-28",
    "ransomware": false,
-   "epss": 0.02546
+   "epss": 0.05628
   },
   {
    "cve": "CVE-2026-133311",
@@ -127,7 +46,7 @@
    "added": "2026-11-25",
    "due": "2026-12-09",
    "ransomware": false,
-   "epss": 0.00396
+   "epss": 0.00985
   },
   {
    "cve": "CVE-2026-133303",
@@ -137,64 +56,64 @@
    "added": "2026-11-25",
    "due": "2026-11-28",
    "ransomware": false,
-   "epss": 0.00515
+   "epss": 0.01326
   }
  ],
  "movers": [
   {
-   "cve": "CVE-2026-16232",
-   "vendor": "Check Point",
-   "product": "SmartConsole",
-   "name": "Check Point SmartConsole Improper Authentication Vulnerability",
-   "added": "2026-07-22",
-   "due": "2026-07-25",
+   "cve": "CVE-2023-34048",
+   "vendor": "VMware",
+   "product": "vCenter Server",
+   "name": "VMware vCenter Server Out-of-Bounds Write Vulnerability",
+   "added": "2024-01-22",
+   "due": "2024-02-12",
    "ransomware": false,
-   "epss": 0.80106,
-   "delta": 0.76589
+   "epss": 0.99234,
+   "delta": 0.65492
   },
   {
-   "cve": "CVE-2026-48939",
-   "vendor": "iCagenda",
-   "product": "iCagenda",
-   "name": "iCagenda Unrestricted Upload of File with Dangerous Type Vulnerability",
-   "added": "2026-07-10",
-   "due": "2026-07-13",
+   "cve": "CVE-2026-97229",
+   "vendor": "GitLab",
+   "product": "Community Edition and Enterprise Edition",
+   "name": "GitLab Community Edition and Enterprise Edition Integer Overflow or Wraparound Vulnerability",
+   "added": "2026-10-29",
+   "due": "2026-11-01",
    "ransomware": false,
-   "epss": 0.91199,
-   "delta": 0.7113
+   "epss": 0.74315,
+   "delta": 0.62475
   },
   {
-   "cve": "CVE-2026-56291",
-   "vendor": "Balbooa",
-   "product": "Forms",
-   "name": "Balbooa Forms Unrestricted Upload of File with Dangerous Type Vulnerability",
-   "added": "2026-07-10",
-   "due": "2026-07-13",
+   "cve": "CVE-2026-133469",
+   "vendor": "Vates",
+   "product": "Xen Orchestra",
+   "name": "Vates Xen Orchestra Improper Validation of Specified Type of Input Vulnerability",
+   "added": "2026-11-25",
+   "due": "2026-11-28",
    "ransomware": false,
-   "epss": 0.81423,
-   "delta": 0.66569
+   "epss": 0.31768,
+   "delta": 0.30667
   },
   {
-   "cve": "CVE-2026-86060",
-   "vendor": "MikroTik",
-   "product": "RouterOS",
-   "name": "MikroTik RouterOS Improper Neutralization of Argument Delimiters in a Command Vulnerability",
-   "added": "2026-09-10",
-   "due": "2026-09-13",
-   "ransomware": false,
-   "epss": 0.3552,
-   "delta": 0.29128
+   "cve": "CVE-2023-4966",
+   "vendor": "Citrix",
+   "product": "NetScaler ADC and NetScaler Gateway",
+   "name": "Citrix NetScaler ADC and NetScaler Gateway Buffer Overflow Vulnerability",
+   "added": "2023-10-18",
+   "due": "2023-11-08",
+   "ransomware": true,
+   "epss": 0.99999,
+   "delta": 0.27621
   },
   {
-   "cve": "CVE-2020-12641",
-   "vendor": "Roundcube",
-   "product": "Roundcube Webmail",
-   "name": "Roundcube Webmail Remote Code Execution Vulnerability",
-   "added": "2023-06-22",
-   "due": "2023-07-13",
+   "cve": "CVE-2026-114713",
+   "vendor": "UnrealIRCd",
+   "product": "UnrealIRCd",
+   "name": "UnrealIRCd Improper Neutralization of Delimiters Vulnerability",
+   "added": "2026-11-13",
+   "due": "2026-11-16",
    "ransomware": false,
-   "epss": 0.99549,
-   "delta": 0.15162
+   "epss": 0.10202,
+   "delta": 0.08851
   }
  ],
  "top": [
@@ -219,6 +138,16 @@
    "epss": 0.99999
   },
   {
+   "cve": "CVE-2023-4966",
+   "vendor": "Citrix",
+   "product": "NetScaler ADC and NetScaler Gateway",
+   "name": "Citrix NetScaler ADC and NetScaler Gateway Buffer Overflow Vulnerability",
+   "added": "2023-10-18",
+   "due": "2023-11-08",
+   "ransomware": true,
+   "epss": 0.99999
+  },
+  {
    "cve": "CVE-2014-0160",
    "vendor": "OpenSSL",
    "product": "OpenSSL",
@@ -235,16 +164,6 @@
    "name": "PHP-CGI Query String Parameter Vulnerability",
    "added": "2022-03-25",
    "due": "2022-04-15",
-   "ransomware": false,
-   "epss": 0.99999
-  },
-  {
-   "cve": "CVE-2017-9841",
-   "vendor": "PHPUnit",
-   "product": "PHPUnit",
-   "name": "PHPUnit Command Injection Vulnerability",
-   "added": "2022-02-15",
-   "due": "2022-08-15",
    "ransomware": false,
    "epss": 0.99999
   }
@@ -278,7 +197,7 @@
    "added": "2026-11-24",
    "due": "2026-11-27",
    "ransomware": false,
-   "epss": 0.00784
+   "epss": 0.01055
   },
   {
    "cve": "CVE-2026-132165",
@@ -288,7 +207,7 @@
    "added": "2026-11-24",
    "due": "2026-11-27",
    "ransomware": false,
-   "epss": null
+   "epss": 0.11053
   },
   {
    "cve": "CVE-2026-131914",
@@ -302,10 +221,6 @@
   }
  ],
  "history": [
-  {
-   "date": "2026-10-27",
-   "count": 2
-  },
   {
    "date": "2026-10-28",
    "count": 2
@@ -421,6 +336,10 @@
   {
    "date": "2026-11-25",
    "count": 10
+  },
+  {
+   "date": "2026-11-26",
+   "count": 0
   }
  ],
  "notes": [
@@ -429,6 +348,6 @@
    "text": "Ivanti Connect Secure keeps landing in KEV: three entries since October, all on internet-facing VPNs."
   }
  ],
- "digestUrl": "https://github.com/WooShied/threat-feed/blob/main/digests/2026/11/2026-11-25.md",
+ "digestUrl": "https://github.com/WooShied/threat-feed/blob/main/digests/2026/11/2026-11-26.md",
  "repoUrl": "https://github.com/WooShied/threat-feed"
 }
