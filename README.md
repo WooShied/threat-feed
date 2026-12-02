@@ -13,15 +13,15 @@ Every morning a GitHub Action pulls the [CISA Known Exploited Vulnerabilities](h
 Digests live in [`digests/`](digests/), organized by year and month.
 
 <!-- digest:start -->
-**Latest digest: [2026-12-01](digests/2026/12/2026-12-01.md)** · 1,810 KEV entries · 2 new
+**Latest digest: [2026-12-02](digests/2026/12/2026-12-02.md)** · 1,810 KEV entries · 0 new
 
 Highest EPSS right now:
 
+- [CVE-2026-109619](https://nvd.nist.gov/vuln/detail/CVE-2026-109619) PHP Group PHP · >99.9%
+- [CVE-2026-109618](https://nvd.nist.gov/vuln/detail/CVE-2026-109618) PHP Group PHP · >99.9%
+- [CVE-2026-31431](https://nvd.nist.gov/vuln/detail/CVE-2026-31431) Linux Kernel · >99.9%
+- [CVE-2025-53770](https://nvd.nist.gov/vuln/detail/CVE-2025-53770) Microsoft SharePoint · >99.9%
 - [CVE-2021-26086](https://nvd.nist.gov/vuln/detail/CVE-2021-26086) Atlassian Jira Server and Data Center · >99.9%
-- [CVE-2024-21893](https://nvd.nist.gov/vuln/detail/CVE-2024-21893) Ivanti Connect Secure, Policy Secure, and Neurons · >99.9%
-- [CVE-2023-4966](https://nvd.nist.gov/vuln/detail/CVE-2023-4966) Citrix NetScaler ADC and NetScaler Gateway · >99.9%
-- [CVE-2014-0160](https://nvd.nist.gov/vuln/detail/CVE-2014-0160) OpenSSL OpenSSL · >99.9%
-- [CVE-2012-1823](https://nvd.nist.gov/vuln/detail/CVE-2012-1823) PHP PHP · >99.9%
 <!-- digest:end -->
 
 ## Using it locally

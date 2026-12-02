@@ -1,33 +1,12 @@
 {
  "schema": 1,
- "date": "2026-12-01",
- "generated": "2026-12-01T04:41:04+00:00",
+ "date": "2026-12-02",
+ "generated": "2026-12-02T12:26:43+00:00",
  "catalogVersion": "2026.11.30",
  "total": 1810,
  "ransomware": 362,
  "epssOk": true,
- "new": [
-  {
-   "cve": "CVE-2026-61500",
-   "vendor": "Rejetto",
-   "product": "HTTP File Server (HFS)",
-   "name": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
-   "added": "2026-11-30",
-   "due": "2026-12-03",
-   "ransomware": false,
-   "epss": 0.02274
-  },
-  {
-   "cve": "CVE-2026-125160",
-   "vendor": "TYPO3",
-   "product": "TYPO3 CMS",
-   "name": "TYPO3 CMS Information Disclosure Vulnerability",
-   "added": "2026-11-30",
-   "due": "2026-12-14",
-   "ransomware": false,
-   "epss": 0.00524
-  }
- ],
+ "new": [],
  "recent": [
   {
    "cve": "CVE-2026-61500",
@@ -37,7 +16,7 @@
    "added": "2026-11-30",
    "due": "2026-12-03",
    "ransomware": false,
-   "epss": 0.02274
+   "epss": 0.05981
   },
   {
    "cve": "CVE-2026-125160",
@@ -47,7 +26,7 @@
    "added": "2026-11-30",
    "due": "2026-12-14",
    "ransomware": false,
-   "epss": 0.00524
+   "epss": 0.01119
   },
   {
    "cve": "CVE-2026-136716",
@@ -57,7 +36,7 @@
    "added": "2026-11-27",
    "due": "2026-11-30",
    "ransomware": false,
-   "epss": 0.05483
+   "epss": 0.05559
   },
   {
    "cve": "CVE-2026-129243",
@@ -67,7 +46,7 @@
    "added": "2026-11-27",
    "due": "2026-11-30",
    "ransomware": false,
-   "epss": null
+   "epss": 0.71195
   },
   {
    "cve": "CVE-2026-120705",
@@ -77,67 +56,107 @@
    "added": "2026-11-27",
    "due": "2026-11-30",
    "ransomware": false,
-   "epss": null
+   "epss": 0.2124
   }
  ],
  "movers": [
   {
-   "cve": "CVE-2024-40711",
-   "vendor": "Veeam",
-   "product": "Backup & Replication",
-   "name": "Veeam Backup and Replication Deserialization Vulnerability",
-   "added": "2024-10-17",
-   "due": "2024-11-07",
+   "cve": "CVE-2025-49706",
+   "vendor": "Microsoft",
+   "product": "SharePoint",
+   "name": "Microsoft SharePoint Improper Authentication Vulnerability",
+   "added": "2025-07-22",
+   "due": "2025-07-23",
    "ransomware": true,
-   "epss": 0.97834,
-   "delta": 0.37236
+   "epss": 0.99863,
+   "delta": 0.96459
   },
   {
-   "cve": "CVE-2026-46300",
-   "vendor": "Linux",
-   "product": "Kernel",
-   "name": "Linux Kernel Missing Initialization of a Variable Vulnerability",
-   "added": "2026-10-28",
-   "due": "2026-10-31",
+   "cve": "CVE-2025-6218",
+   "vendor": "RARLAB",
+   "product": "WinRAR",
+   "name": "RARLAB WinRAR Path Traversal Vulnerability",
+   "added": "2025-12-09",
+   "due": "2025-12-30",
    "ransomware": false,
-   "epss": 0.23562,
-   "delta": 0.20603
+   "epss": 0.98795,
+   "delta": 0.96018
   },
   {
-   "cve": "CVE-2026-90436",
+   "cve": "CVE-2024-21412",
+   "vendor": "Microsoft",
+   "product": "Windows",
+   "name": "Microsoft Windows Internet Shortcut Files Security Feature Bypass Vulnerability",
+   "added": "2024-02-13",
+   "due": "2024-03-05",
+   "ransomware": true,
+   "epss": 0.9941,
+   "delta": 0.92012
+  },
+  {
+   "cve": "CVE-2026-34486",
    "vendor": "Apache",
-   "product": "Axis",
-   "name": "Apache Axis Unsafe Reflection Vulnerability",
-   "added": "2026-11-18",
-   "due": "2026-11-21",
+   "product": "Tomcat",
+   "name": "Apache Tomcat Missing Encryption of Sensitive Data Vulnerability",
+   "added": "2026-08-04",
+   "due": "2026-08-07",
    "ransomware": false,
-   "epss": 0.06551,
-   "delta": 0.03856
+   "epss": 0.98503,
+   "delta": 0.91942
   },
   {
-   "cve": "CVE-2024-53104",
-   "vendor": "Linux",
-   "product": "Kernel",
-   "name": "Linux Kernel Out-of-Bounds Write Vulnerability",
-   "added": "2025-02-05",
-   "due": "2025-02-26",
-   "ransomware": false,
-   "epss": 0.03395,
-   "delta": 0.02347
-  },
-  {
-   "cve": "CVE-2025-54236",
-   "vendor": "Adobe",
-   "product": "Commerce and Magento",
-   "name": "Adobe Commerce and Magento Improper Input Validation Vulnerability",
-   "added": "2025-10-24",
-   "due": "2025-11-14",
-   "ransomware": false,
-   "epss": 0.29786,
-   "delta": 0.01945
+   "cve": "CVE-2025-8088",
+   "vendor": "RARLAB",
+   "product": "WinRAR",
+   "name": "RARLAB WinRAR Path Traversal Vulnerability",
+   "added": "2025-08-12",
+   "due": "2025-09-02",
+   "ransomware": true,
+   "epss": 0.94287,
+   "delta": 0.9111
   }
  ],
  "top": [
+  {
+   "cve": "CVE-2026-109619",
+   "vendor": "PHP Group",
+   "product": "PHP",
+   "name": "PHP Stale Internal Request-State Vulnerability",
+   "added": "2026-10-26",
+   "due": "2026-10-29",
+   "ransomware": false,
+   "epss": 0.99999
+  },
+  {
+   "cve": "CVE-2026-109618",
+   "vendor": "PHP Group",
+   "product": "PHP",
+   "name": "PHP Memory Corruption Vulnerability",
+   "added": "2026-10-26",
+   "due": "2026-10-29",
+   "ransomware": false,
+   "epss": 0.99999
+  },
+  {
+   "cve": "CVE-2026-31431",
+   "vendor": "Linux",
+   "product": "Kernel",
+   "name": "Linux Kernel Incorrect Resource Transfer Between Spheres Vulnerability",
+   "added": "2026-05-01",
+   "due": "2026-05-15",
+   "ransomware": false,
+   "epss": 0.99999
+  },
+  {
+   "cve": "CVE-2025-53770",
+   "vendor": "Microsoft",
+   "product": "SharePoint",
+   "name": "Microsoft SharePoint Deserialization of Untrusted Data Vulnerability",
+   "added": "2025-07-20",
+   "due": "2025-07-21",
+   "ransomware": true,
+   "epss": 0.99999
+  },
   {
    "cve": "CVE-2021-26086",
    "vendor": "Atlassian",
@@ -147,59 +166,9 @@
    "due": "2024-12-03",
    "ransomware": false,
    "epss": 0.99999
-  },
-  {
-   "cve": "CVE-2024-21893",
-   "vendor": "Ivanti",
-   "product": "Connect Secure, Policy Secure, and Neurons",
-   "name": "Ivanti Connect Secure, Policy Secure, and Neurons Server-Side Request Forgery (SSRF) Vulnerability",
-   "added": "2024-01-31",
-   "due": "2024-02-02",
-   "ransomware": true,
-   "epss": 0.99999
-  },
-  {
-   "cve": "CVE-2023-4966",
-   "vendor": "Citrix",
-   "product": "NetScaler ADC and NetScaler Gateway",
-   "name": "Citrix NetScaler ADC and NetScaler Gateway Buffer Overflow Vulnerability",
-   "added": "2023-10-18",
-   "due": "2023-11-08",
-   "ransomware": true,
-   "epss": 0.99999
-  },
-  {
-   "cve": "CVE-2014-0160",
-   "vendor": "OpenSSL",
-   "product": "OpenSSL",
-   "name": "OpenSSL Information Disclosure Vulnerability",
-   "added": "2022-05-04",
-   "due": "2022-05-25",
-   "ransomware": false,
-   "epss": 0.99999
-  },
-  {
-   "cve": "CVE-2012-1823",
-   "vendor": "PHP",
-   "product": "PHP",
-   "name": "PHP-CGI Query String Parameter Vulnerability",
-   "added": "2022-03-25",
-   "due": "2022-04-15",
-   "ransomware": false,
-   "epss": 0.99999
   }
  ],
  "due": [
-  {
-   "cve": "CVE-2026-115731",
-   "vendor": "Perforce",
-   "product": "Puppet Enterprise",
-   "name": "Perforce Puppet Enterprise Deserialization of Untrusted Data Vulnerability",
-   "added": "2026-11-17",
-   "due": "2026-12-01",
-   "ransomware": false,
-   "epss": 0.12579
-  },
   {
    "cve": "CVE-2026-40217",
    "vendor": "BerriAI",
@@ -208,7 +177,7 @@
    "added": "2026-11-18",
    "due": "2026-12-02",
    "ransomware": false,
-   "epss": 0.2063
+   "epss": 0.83124
   },
   {
    "cve": "CVE-2026-61500",
@@ -218,14 +187,30 @@
    "added": "2026-11-30",
    "due": "2026-12-03",
    "ransomware": false,
-   "epss": 0.02274
+   "epss": 0.05981
+  },
+  {
+   "cve": "CVE-2026-133311",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "name": "Mitel MiCollab Weak Authentication Vulnerability",
+   "added": "2026-11-25",
+   "due": "2026-12-09",
+   "ransomware": false,
+   "epss": 0.01128
+  },
+  {
+   "cve": "CVE-2025-41450",
+   "vendor": "Danfoss",
+   "product": "AK-SM 800A Series",
+   "name": "Danfoss AK-SM 800A Series Improper Authentication Vulnerability",
+   "added": "2026-11-25",
+   "due": "2026-12-09",
+   "ransomware": false,
+   "epss": 0.05092
   }
  ],
  "history": [
-  {
-   "date": "2026-11-02",
-   "count": 0
-  },
   {
    "date": "2026-11-03",
    "count": 1
@@ -341,6 +326,10 @@
   {
    "date": "2026-12-01",
    "count": 0
+  },
+  {
+   "date": "2026-12-02",
+   "count": 0
   }
  ],
  "notes": [
@@ -349,6 +338,6 @@
    "text": "Ivanti Connect Secure keeps landing in KEV: three entries since October, all on internet-facing VPNs."
   }
  ],
- "digestUrl": "https://github.com/WooShied/threat-feed/blob/main/digests/2026/12/2026-12-01.md",
+ "digestUrl": "https://github.com/WooShied/threat-feed/blob/main/digests/2026/12/2026-12-02.md",
  "repoUrl": "https://github.com/WooShied/threat-feed"
 }
