@@ -13,15 +13,15 @@ Every morning a GitHub Action pulls the [CISA Known Exploited Vulnerabilities](h
 Digests live in [`digests/`](digests/), organized by year and month.
 
 <!-- digest:start -->
-**Latest digest: [2026-12-03](digests/2026/12/2026-12-03.md)** · 1,810 KEV entries · 0 new
+**Latest digest: [2026-12-04](digests/2026/12/2026-12-04.md)** · 1,814 KEV entries · 4 new
 
 Highest EPSS right now:
 
 - [CVE-2026-109619](https://nvd.nist.gov/vuln/detail/CVE-2026-109619) PHP Group PHP · >99.9%
 - [CVE-2026-109618](https://nvd.nist.gov/vuln/detail/CVE-2026-109618) PHP Group PHP · >99.9%
 - [CVE-2026-31431](https://nvd.nist.gov/vuln/detail/CVE-2026-31431) Linux Kernel · >99.9%
+- [CVE-2025-59287](https://nvd.nist.gov/vuln/detail/CVE-2025-59287) Microsoft Windows · >99.9%
 - [CVE-2025-53770](https://nvd.nist.gov/vuln/detail/CVE-2025-53770) Microsoft SharePoint · >99.9%
-- [CVE-2021-26086](https://nvd.nist.gov/vuln/detail/CVE-2021-26086) Atlassian Jira Server and Data Center · >99.9%
 <!-- digest:end -->
 
 ## Using it locally

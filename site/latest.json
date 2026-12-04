@@ -1,13 +1,94 @@
 {
  "schema": 1,
- "date": "2026-12-03",
- "generated": "2026-12-03T16:32:35+00:00",
- "catalogVersion": "2026.11.30",
- "total": 1810,
+ "date": "2026-12-04",
+ "generated": "2026-12-04T21:59:12+00:00",
+ "catalogVersion": "2026.12.04",
+ "total": 1814,
  "ransomware": 362,
  "epssOk": true,
- "new": [],
+ "new": [
+  {
+   "cve": "CVE-2026-87887",
+   "vendor": "Acronis",
+   "product": "Acronis Backup",
+   "name": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
+   "added": "2026-12-03",
+   "due": "2026-12-17",
+   "ransomware": false,
+   "epss": 0.01841
+  },
+  {
+   "cve": "CVE-2026-139934",
+   "vendor": "Microsoft",
+   "product": "Azure API Management (APIM)",
+   "name": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
+   "added": "2026-12-04",
+   "due": "2026-12-07",
+   "ransomware": false,
+   "epss": 0.01499
+  },
+  {
+   "cve": "CVE-2026-80325",
+   "vendor": "Ping Identity",
+   "product": "PingIDM",
+   "name": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
+   "added": "2026-12-04",
+   "due": "2026-12-07",
+   "ransomware": false,
+   "epss": 0.00697
+  },
+  {
+   "cve": "CVE-2026-80326",
+   "vendor": "Ping Identity",
+   "product": "PingIDM",
+   "name": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
+   "added": "2026-12-04",
+   "due": "2026-12-07",
+   "ransomware": false,
+   "epss": 0.00605
+  }
+ ],
  "recent": [
+  {
+   "cve": "CVE-2026-80326",
+   "vendor": "Ping Identity",
+   "product": "PingIDM",
+   "name": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
+   "added": "2026-12-04",
+   "due": "2026-12-07",
+   "ransomware": false,
+   "epss": 0.00605
+  },
+  {
+   "cve": "CVE-2026-80325",
+   "vendor": "Ping Identity",
+   "product": "PingIDM",
+   "name": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
+   "added": "2026-12-04",
+   "due": "2026-12-07",
+   "ransomware": false,
+   "epss": 0.00697
+  },
+  {
+   "cve": "CVE-2026-139934",
+   "vendor": "Microsoft",
+   "product": "Azure API Management (APIM)",
+   "name": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
+   "added": "2026-12-04",
+   "due": "2026-12-07",
+   "ransomware": false,
+   "epss": 0.01499
+  },
+  {
+   "cve": "CVE-2026-87887",
+   "vendor": "Acronis",
+   "product": "Acronis Backup",
+   "name": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
+   "added": "2026-12-03",
+   "due": "2026-12-17",
+   "ransomware": false,
+   "epss": 0.01841
+  },
   {
    "cve": "CVE-2026-61500",
    "vendor": "Rejetto",
@@ -17,103 +98,63 @@
    "due": "2026-12-03",
    "ransomware": false,
    "epss": 0.5532
-  },
-  {
-   "cve": "CVE-2026-125160",
-   "vendor": "TYPO3",
-   "product": "TYPO3 CMS",
-   "name": "TYPO3 CMS Information Disclosure Vulnerability",
-   "added": "2026-11-30",
-   "due": "2026-12-14",
-   "ransomware": false,
-   "epss": 0.00857
-  },
-  {
-   "cve": "CVE-2026-136716",
-   "vendor": "Drupal",
-   "product": "Core",
-   "name": "Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability",
-   "added": "2026-11-27",
-   "due": "2026-11-30",
-   "ransomware": false,
-   "epss": 0.05559
-  },
-  {
-   "cve": "CVE-2026-129243",
-   "vendor": "OSGeo",
-   "product": "GeoServer",
-   "name": "OSGeo GeoServer Incorrect Authorization Vulnerability",
-   "added": "2026-11-27",
-   "due": "2026-11-30",
-   "ransomware": false,
-   "epss": 0.71195
-  },
-  {
-   "cve": "CVE-2026-120705",
-   "vendor": "OSGeo",
-   "product": "GeoServer",
-   "name": "OSGeo GeoServer XML Injection Vulnerability",
-   "added": "2026-11-27",
-   "due": "2026-11-30",
-   "ransomware": false,
-   "epss": 0.22743
   }
  ],
  "movers": [
   {
-   "cve": "CVE-2026-61500",
-   "vendor": "Rejetto",
-   "product": "HTTP File Server (HFS)",
-   "name": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
-   "added": "2026-11-30",
-   "due": "2026-12-03",
+   "cve": "CVE-2019-0808",
+   "vendor": "Microsoft",
+   "product": "Win32k",
+   "name": "Microsoft Win32k Privilege Escalation Vulnerability",
+   "added": "2021-11-03",
+   "due": "2022-05-03",
    "ransomware": false,
-   "epss": 0.5532,
-   "delta": 0.49339
+   "epss": 0.54221,
+   "delta": 0.00923
   },
   {
-   "cve": "CVE-2026-119977",
-   "vendor": "WordPress",
-   "product": "WordPress Core",
-   "name": "WordPress WordPress Core Time-of-check Time-of-use (TOCTOU) Race Condition Vulnerability",
-   "added": "2026-11-03",
-   "due": "2026-11-06",
+   "cve": "CVE-2022-20708",
+   "vendor": "Cisco",
+   "product": "Small Business RV160, RV260, RV340, and RV345 Series Routers",
+   "name": "Cisco Small Business RV Series Routers Stack-based Buffer Overflow Vulnerability",
+   "added": "2022-03-03",
+   "due": "2022-03-17",
    "ransomware": false,
-   "epss": 0.57072,
-   "delta": 0.49018
+   "epss": 0.15766,
+   "delta": 0.00903
   },
   {
-   "cve": "CVE-2025-48927",
-   "vendor": "TeleMessage",
-   "product": "TM SGNL",
-   "name": "TeleMessage TM SGNL Initialization of a Resource with an Insecure Default Vulnerability",
-   "added": "2025-07-01",
-   "due": "2025-07-22",
-   "ransomware": false,
-   "epss": 0.53363,
-   "delta": 0.41211
+   "cve": "CVE-2024-51567",
+   "vendor": "CyberPersons",
+   "product": "CyberPanel",
+   "name": "CyberPanel Incorrect Default Permissions Vulnerability",
+   "added": "2024-11-07",
+   "due": "2024-11-28",
+   "ransomware": true,
+   "epss": 0.85992,
+   "delta": 0.00769
   },
   {
-   "cve": "CVE-2026-19490",
-   "vendor": "Citrix",
-   "product": "NetScaler",
-   "name": "Citrix NetScaler Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-   "added": "2026-09-09",
-   "due": "2026-09-12",
+   "cve": "CVE-2022-20701",
+   "vendor": "Cisco",
+   "product": "Small Business RV160, RV260, RV340, and RV345 Series Routers",
+   "name": "Cisco Small Business RV Series Routers Stack-based Buffer Overflow Vulnerability",
+   "added": "2022-03-03",
+   "due": "2022-03-17",
    "ransomware": false,
-   "epss": 0.74238,
-   "delta": 0.40976
+   "epss": 0.10352,
+   "delta": 0.00605
   },
   {
-   "cve": "CVE-2025-25181",
-   "vendor": "Advantive",
-   "product": "VeraCore",
-   "name": "Advantive VeraCore SQL Injection Vulnerability",
-   "added": "2025-03-10",
-   "due": "2025-03-31",
+   "cve": "CVE-2022-20703",
+   "vendor": "Cisco",
+   "product": "Small Business RV160, RV260, RV340, and RV345 Series Routers",
+   "name": "Cisco Small Business RV Series Routers Stack-based Buffer Overflow Vulnerability",
+   "added": "2022-03-03",
+   "due": "2022-03-17",
    "ransomware": false,
-   "epss": 0.93667,
-   "delta": 0.38831
+   "epss": 0.09776,
+   "delta": 0.00573
   }
  ],
  "top": [
@@ -148,6 +189,16 @@
    "epss": 0.99999
   },
   {
+   "cve": "CVE-2025-59287",
+   "vendor": "Microsoft",
+   "product": "Windows",
+   "name": "Microsoft Windows Server Update Service (WSUS) Deserialization of Untrusted Data Vulnerability",
+   "added": "2025-10-24",
+   "due": "2025-11-14",
+   "ransomware": false,
+   "epss": 0.99999
+  },
+  {
    "cve": "CVE-2025-53770",
    "vendor": "Microsoft",
    "product": "SharePoint",
@@ -156,28 +207,38 @@
    "due": "2025-07-21",
    "ransomware": true,
    "epss": 0.99999
-  },
-  {
-   "cve": "CVE-2021-26086",
-   "vendor": "Atlassian",
-   "product": "Jira Server and Data Center",
-   "name": "Atlassian Jira Server and Data Center Path Traversal Vulnerability",
-   "added": "2024-11-12",
-   "due": "2024-12-03",
-   "ransomware": false,
-   "epss": 0.99999
   }
  ],
  "due": [
   {
-   "cve": "CVE-2026-61500",
-   "vendor": "Rejetto",
-   "product": "HTTP File Server (HFS)",
-   "name": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
-   "added": "2026-11-30",
-   "due": "2026-12-03",
+   "cve": "CVE-2026-139934",
+   "vendor": "Microsoft",
+   "product": "Azure API Management (APIM)",
+   "name": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
+   "added": "2026-12-04",
+   "due": "2026-12-07",
    "ransomware": false,
-   "epss": 0.5532
+   "epss": 0.01499
+  },
+  {
+   "cve": "CVE-2026-80325",
+   "vendor": "Ping Identity",
+   "product": "PingIDM",
+   "name": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
+   "added": "2026-12-04",
+   "due": "2026-12-07",
+   "ransomware": false,
+   "epss": 0.00697
+  },
+  {
+   "cve": "CVE-2026-80326",
+   "vendor": "Ping Identity",
+   "product": "PingIDM",
+   "name": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
+   "added": "2026-12-04",
+   "due": "2026-12-07",
+   "ransomware": false,
+   "epss": 0.00605
   },
   {
    "cve": "CVE-2026-133311",
@@ -201,10 +262,6 @@
   }
  ],
  "history": [
-  {
-   "date": "2026-11-04",
-   "count": 1
-  },
   {
    "date": "2026-11-05",
    "count": 0
@@ -319,7 +376,11 @@
   },
   {
    "date": "2026-12-03",
-   "count": 0
+   "count": 1
+  },
+  {
+   "date": "2026-12-04",
+   "count": 3
   }
  ],
  "notes": [
@@ -328,6 +389,6 @@
    "text": "Ivanti Connect Secure keeps landing in KEV: three entries since October, all on internet-facing VPNs."
   }
  ],
- "digestUrl": "https://github.com/WooShied/threat-feed/blob/main/digests/2026/12/2026-12-03.md",
+ "digestUrl": "https://github.com/WooShied/threat-feed/blob/main/digests/2026/12/2026-12-04.md",
  "repoUrl": "https://github.com/WooShied/threat-feed"
 }
