@@ -1,53 +1,12 @@
 {
  "schema": 1,
- "date": "2026-12-04",
- "generated": "2026-12-04T21:59:12+00:00",
+ "date": "2026-12-05",
+ "generated": "2026-12-05T21:52:22+00:00",
  "catalogVersion": "2026.12.04",
  "total": 1814,
  "ransomware": 362,
  "epssOk": true,
- "new": [
-  {
-   "cve": "CVE-2026-87887",
-   "vendor": "Acronis",
-   "product": "Acronis Backup",
-   "name": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
-   "added": "2026-12-03",
-   "due": "2026-12-17",
-   "ransomware": false,
-   "epss": 0.01841
-  },
-  {
-   "cve": "CVE-2026-139934",
-   "vendor": "Microsoft",
-   "product": "Azure API Management (APIM)",
-   "name": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
-   "added": "2026-12-04",
-   "due": "2026-12-07",
-   "ransomware": false,
-   "epss": 0.01499
-  },
-  {
-   "cve": "CVE-2026-80325",
-   "vendor": "Ping Identity",
-   "product": "PingIDM",
-   "name": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
-   "added": "2026-12-04",
-   "due": "2026-12-07",
-   "ransomware": false,
-   "epss": 0.00697
-  },
-  {
-   "cve": "CVE-2026-80326",
-   "vendor": "Ping Identity",
-   "product": "PingIDM",
-   "name": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
-   "added": "2026-12-04",
-   "due": "2026-12-07",
-   "ransomware": false,
-   "epss": 0.00605
-  }
- ],
+ "new": [],
  "recent": [
   {
    "cve": "CVE-2026-80326",
@@ -211,14 +170,14 @@
  ],
  "due": [
   {
-   "cve": "CVE-2026-139934",
-   "vendor": "Microsoft",
-   "product": "Azure API Management (APIM)",
-   "name": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
+   "cve": "CVE-2026-80326",
+   "vendor": "Ping Identity",
+   "product": "PingIDM",
+   "name": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
    "added": "2026-12-04",
    "due": "2026-12-07",
    "ransomware": false,
-   "epss": 0.01499
+   "epss": 0.00605
   },
   {
    "cve": "CVE-2026-80325",
@@ -231,14 +190,14 @@
    "epss": 0.00697
   },
   {
-   "cve": "CVE-2026-80326",
-   "vendor": "Ping Identity",
-   "product": "PingIDM",
-   "name": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
+   "cve": "CVE-2026-139934",
+   "vendor": "Microsoft",
+   "product": "Azure API Management (APIM)",
+   "name": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
    "added": "2026-12-04",
    "due": "2026-12-07",
    "ransomware": false,
-   "epss": 0.00605
+   "epss": 0.01499
   },
   {
    "cve": "CVE-2026-133311",
@@ -262,10 +221,6 @@
   }
  ],
  "history": [
-  {
-   "date": "2026-11-05",
-   "count": 0
-  },
   {
    "date": "2026-11-06",
    "count": 1
@@ -381,6 +336,10 @@
   {
    "date": "2026-12-04",
    "count": 3
+  },
+  {
+   "date": "2026-12-05",
+   "count": 0
   }
  ],
  "notes": [
@@ -389,6 +348,6 @@
    "text": "Ivanti Connect Secure keeps landing in KEV: three entries since October, all on internet-facing VPNs."
   }
  ],
- "digestUrl": "https://github.com/WooShied/threat-feed/blob/main/digests/2026/12/2026-12-04.md",
+ "digestUrl": "https://github.com/WooShied/threat-feed/blob/main/digests/2026/12/2026-12-05.md",
  "repoUrl": "https://github.com/WooShied/threat-feed"
 }
