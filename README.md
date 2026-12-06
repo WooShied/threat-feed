@@ -13,7 +13,7 @@ Every morning a GitHub Action pulls the [CISA Known Exploited Vulnerabilities](h
 Digests live in [`digests/`](digests/), organized by year and month.
 
 <!-- digest:start -->
-**Latest digest: [2026-12-05](digests/2026/12/2026-12-05.md)** · 1,814 KEV entries · 0 new
+**Latest digest: [2026-12-06](digests/2026/12/2026-12-06.md)** · 1,814 KEV entries · 0 new
 
 Highest EPSS right now:
 

@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "date": "2026-12-05",
- "generated": "2026-12-05T21:52:22+00:00",
+ "date": "2026-12-06",
+ "generated": "2026-12-06T21:49:59+00:00",
  "catalogVersion": "2026.12.04",
  "total": 1814,
  "ransomware": 362,
@@ -222,10 +222,6 @@
  ],
  "history": [
   {
-   "date": "2026-11-06",
-   "count": 1
-  },
-  {
    "date": "2026-11-07",
    "count": 0
   },
@@ -340,6 +336,10 @@
   {
    "date": "2026-12-05",
    "count": 0
+  },
+  {
+   "date": "2026-12-06",
+   "count": 0
   }
  ],
  "notes": [
@@ -348,6 +348,6 @@
    "text": "Ivanti Connect Secure keeps landing in KEV: three entries since October, all on internet-facing VPNs."
   }
  ],
- "digestUrl": "https://github.com/WooShied/threat-feed/blob/main/digests/2026/12/2026-12-05.md",
+ "digestUrl": "https://github.com/WooShied/threat-feed/blob/main/digests/2026/12/2026-12-06.md",
  "repoUrl": "https://github.com/WooShied/threat-feed"
 }
