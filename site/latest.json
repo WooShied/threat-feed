@@ -1,43 +1,126 @@
 {
  "schema": 1,
- "date": "2026-12-09",
- "generated": "2026-12-09T00:40:40+00:00",
- "catalogVersion": "2026.12.08",
- "total": 1815,
+ "date": "2026-12-10",
+ "generated": "2026-12-10T05:02:03+00:00",
+ "catalogVersion": "2026.12.09",
+ "total": 1821,
  "ransomware": 363,
  "epssOk": true,
- "new": [],
+ "new": [
+  {
+   "cve": "CVE-2026-142748",
+   "vendor": "Microsoft",
+   "product": ".NET Framework",
+   "name": "Microsoft .NET Framework Code Injection Vulnerability",
+   "added": "2026-12-09",
+   "due": "2026-12-12",
+   "ransomware": false,
+   "epss": 0.09176
+  },
+  {
+   "cve": "CVE-2026-23871",
+   "vendor": "Meta Platforms",
+   "product": "WhatsApp",
+   "name": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
+   "added": "2026-12-09",
+   "due": "2026-12-23",
+   "ransomware": false,
+   "epss": 0.0048
+  },
+  {
+   "cve": "CVE-2026-52910",
+   "vendor": "Linux",
+   "product": "Kernel",
+   "name": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
+   "added": "2026-12-09",
+   "due": "2026-12-12",
+   "ransomware": false,
+   "epss": 0.00157
+  },
+  {
+   "cve": "CVE-2026-145717",
+   "vendor": "F5",
+   "product": "BIG-IP APM",
+   "name": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
+   "added": "2026-12-09",
+   "due": "2026-12-12",
+   "ransomware": false,
+   "epss": null
+  },
+  {
+   "cve": "CVE-2026-144435",
+   "vendor": "F5",
+   "product": "AI Guardrails and Red Team",
+   "name": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
+   "added": "2026-12-09",
+   "due": "2026-12-23",
+   "ransomware": false,
+   "epss": null
+  },
+  {
+   "cve": "CVE-2026-131530",
+   "vendor": "Cisco",
+   "product": "Secure Email Gateway",
+   "name": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
+   "added": "2026-12-09",
+   "due": "2026-12-12",
+   "ransomware": false,
+   "epss": null
+  }
+ ],
  "recent": [
   {
-   "cve": "CVE-2026-145693",
+   "cve": "CVE-2026-52910",
+   "vendor": "Linux",
+   "product": "Kernel",
+   "name": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
+   "added": "2026-12-09",
+   "due": "2026-12-12",
+   "ransomware": false,
+   "epss": 0.00157
+  },
+  {
+   "cve": "CVE-2026-23871",
+   "vendor": "Meta Platforms",
+   "product": "WhatsApp",
+   "name": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
+   "added": "2026-12-09",
+   "due": "2026-12-23",
+   "ransomware": false,
+   "epss": 0.0048
+  },
+  {
+   "cve": "CVE-2026-145717",
+   "vendor": "F5",
+   "product": "BIG-IP APM",
+   "name": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
+   "added": "2026-12-09",
+   "due": "2026-12-12",
+   "ransomware": false,
+   "epss": null
+  },
+  {
+   "cve": "CVE-2026-144435",
+   "vendor": "F5",
+   "product": "AI Guardrails and Red Team",
+   "name": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
+   "added": "2026-12-09",
+   "due": "2026-12-23",
+   "ransomware": false,
+   "epss": null
+  },
+  {
+   "cve": "CVE-2026-142748",
    "vendor": "Microsoft",
-   "product": "Exchange Server",
-   "name": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
-   "added": "2026-12-07",
-   "due": "2026-12-10",
+   "product": ".NET Framework",
+   "name": "Microsoft .NET Framework Code Injection Vulnerability",
+   "added": "2026-12-09",
+   "due": "2026-12-12",
    "ransomware": false,
-   "epss": 0.03058
-  },
-  {
-   "cve": "CVE-2026-80326",
-   "vendor": "Ping Identity",
-   "product": "PingIDM",
-   "name": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
-   "added": "2026-12-04",
-   "due": "2026-12-07",
-   "ransomware": false,
-   "epss": 0.02527
-  },
-  {
-   "cve": "CVE-2026-80325",
-   "vendor": "Ping Identity",
-   "product": "PingIDM",
-   "name": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
-   "added": "2026-12-04",
-   "due": "2026-12-07",
-   "ransomware": false,
-   "epss": 0.32436
-  },
+   "epss": 0.09176
+  }
+ ],
+ "movers": [
   {
    "cve": "CVE-2026-139934",
    "vendor": "Microsoft",
@@ -46,7 +129,8 @@
    "added": "2026-12-04",
    "due": "2026-12-07",
    "ransomware": false,
-   "epss": 0.04036
+   "epss": 0.09728,
+   "delta": 0.05692
   },
   {
    "cve": "CVE-2026-87887",
@@ -56,64 +140,41 @@
    "added": "2026-12-03",
    "due": "2026-12-17",
    "ransomware": false,
-   "epss": 0.01841
-  }
- ],
- "movers": [
+   "epss": 0.04833,
+   "delta": 0.02992
+  },
   {
-   "cve": "CVE-2026-136716",
+   "cve": "CVE-2026-83548",
+   "vendor": "SonicWall",
+   "product": "SMA1000 Appliances",
+   "name": "SonicWall SMA1000 Appliances Server-Side Request Forgery Vulnerability",
+   "added": "2026-09-02",
+   "due": "2026-09-05",
+   "ransomware": false,
+   "epss": 0.78749,
+   "delta": 0.02281
+  },
+  {
+   "cve": "CVE-2026-132165",
    "vendor": "Drupal",
    "product": "Core",
-   "name": "Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability",
-   "added": "2026-11-27",
-   "due": "2026-11-30",
+   "name": "Drupal Core Remote Code Execution Vulnerability",
+   "added": "2026-11-24",
+   "due": "2026-11-27",
    "ransomware": false,
-   "epss": 0.54725,
-   "delta": 0.49166
+   "epss": 0.16849,
+   "delta": 0.01897
   },
   {
-   "cve": "CVE-2026-80325",
-   "vendor": "Ping Identity",
-   "product": "PingIDM",
-   "name": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
-   "added": "2026-12-04",
-   "due": "2026-12-07",
+   "cve": "CVE-2024-48248",
+   "vendor": "NAKIVO",
+   "product": "Backup and Replication",
+   "name": "NAKIVO Backup and Replication Absolute Path Traversal Vulnerability",
+   "added": "2025-03-19",
+   "due": "2025-04-09",
    "ransomware": false,
-   "epss": 0.32436,
-   "delta": 0.29373
-  },
-  {
-   "cve": "CVE-2026-72529",
-   "vendor": "TrueConf",
-   "product": "Server",
-   "name": "TrueConf Server Missing Authentication for Critical Function Vulnerability",
-   "added": "2026-08-20",
-   "due": "2026-08-23",
-   "ransomware": false,
-   "epss": 0.18788,
-   "delta": 0.17369
-  },
-  {
-   "cve": "CVE-2021-43798",
-   "vendor": "Grafana Labs",
-   "product": "Grafana",
-   "name": "Grafana Path Traversal Vulnerability",
-   "added": "2025-10-09",
-   "due": "2025-10-30",
-   "ransomware": false,
-   "epss": 0.9723,
-   "delta": 0.08689
-  },
-  {
-   "cve": "CVE-2026-139934",
-   "vendor": "Microsoft",
-   "product": "Azure API Management (APIM)",
-   "name": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
-   "added": "2026-12-04",
-   "due": "2026-12-07",
-   "ransomware": false,
-   "epss": 0.04036,
-   "delta": 0.01209
+   "epss": 0.95789,
+   "delta": 0.01433
   }
  ],
  "top": [
@@ -170,26 +231,6 @@
  ],
  "due": [
   {
-   "cve": "CVE-2026-133311",
-   "vendor": "Mitel",
-   "product": "MiCollab",
-   "name": "Mitel MiCollab Weak Authentication Vulnerability",
-   "added": "2026-11-25",
-   "due": "2026-12-09",
-   "ransomware": false,
-   "epss": 0.01128
-  },
-  {
-   "cve": "CVE-2025-41450",
-   "vendor": "Danfoss",
-   "product": "AK-SM 800A Series",
-   "name": "Danfoss AK-SM 800A Series Improper Authentication Vulnerability",
-   "added": "2026-11-25",
-   "due": "2026-12-09",
-   "ransomware": false,
-   "epss": 0.05092
-  },
-  {
    "cve": "CVE-2026-145693",
    "vendor": "Microsoft",
    "product": "Exchange Server",
@@ -200,21 +241,47 @@
    "epss": 0.03058
   },
   {
-   "cve": "CVE-2026-125160",
-   "vendor": "TYPO3",
-   "product": "TYPO3 CMS",
-   "name": "TYPO3 CMS Information Disclosure Vulnerability",
-   "added": "2026-11-30",
-   "due": "2026-12-14",
+   "cve": "CVE-2026-52910",
+   "vendor": "Linux",
+   "product": "Kernel",
+   "name": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
+   "added": "2026-12-09",
+   "due": "2026-12-12",
    "ransomware": false,
-   "epss": 0.0092
+   "epss": 0.00157
+  },
+  {
+   "cve": "CVE-2026-142748",
+   "vendor": "Microsoft",
+   "product": ".NET Framework",
+   "name": "Microsoft .NET Framework Code Injection Vulnerability",
+   "added": "2026-12-09",
+   "due": "2026-12-12",
+   "ransomware": false,
+   "epss": 0.09176
+  },
+  {
+   "cve": "CVE-2026-145717",
+   "vendor": "F5",
+   "product": "BIG-IP APM",
+   "name": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
+   "added": "2026-12-09",
+   "due": "2026-12-12",
+   "ransomware": false,
+   "epss": null
+  },
+  {
+   "cve": "CVE-2026-131530",
+   "vendor": "Cisco",
+   "product": "Secure Email Gateway",
+   "name": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
+   "added": "2026-12-09",
+   "due": "2026-12-12",
+   "ransomware": false,
+   "epss": null
   }
  ],
  "history": [
-  {
-   "date": "2026-11-10",
-   "count": 6
-  },
   {
    "date": "2026-11-11",
    "count": 0
@@ -329,10 +396,14 @@
   },
   {
    "date": "2026-12-09",
+   "count": 6
+  },
+  {
+   "date": "2026-12-10",
    "count": 0
   }
  ],
  "notes": [],
- "digestUrl": "https://github.com/WooShied/threat-feed/blob/main/digests/2026/12/2026-12-09.md",
+ "digestUrl": "https://github.com/WooShied/threat-feed/blob/main/digests/2026/12/2026-12-10.md",
  "repoUrl": "https://github.com/WooShied/threat-feed"
 }
