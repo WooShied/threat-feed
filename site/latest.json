@@ -1,55 +1,35 @@
 {
  "schema": 1,
- "date": "2026-12-11",
- "generated": "2026-12-11T07:06:28+00:00",
- "catalogVersion": "2026.12.10",
- "total": 1825,
+ "date": "2026-12-12",
+ "generated": "2026-12-12T07:03:56+00:00",
+ "catalogVersion": "2026.12.11",
+ "total": 1826,
  "ransomware": 364,
  "epssOk": true,
  "new": [
   {
-   "cve": "CVE-2026-136858",
-   "vendor": "JetBrains",
-   "product": "TeamCity",
-   "name": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
-   "added": "2026-12-10",
-   "due": "2026-12-13",
+   "cve": "CVE-2026-140097",
+   "vendor": "Vite",
+   "product": "Vite",
+   "name": "Vite Improper Encoding or Escaping of Output Vulnerability",
+   "added": "2026-12-11",
+   "due": "2026-12-14",
    "ransomware": false,
-   "epss": 0.01662
-  },
-  {
-   "cve": "CVE-2026-147577",
-   "vendor": "Fortinet",
-   "product": "FortiAnalyzer and FortiManager",
-   "name": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
-   "added": "2026-12-10",
-   "due": "2026-12-13",
-   "ransomware": false,
-   "epss": 0.00991
-  },
-  {
-   "cve": "CVE-2026-0342",
-   "vendor": "Palo Alto Networks",
-   "product": "PAN-OS",
-   "name": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
-   "added": "2026-12-10",
-   "due": "2026-12-24",
-   "ransomware": false,
-   "epss": 0.00426
-  },
-  {
-   "cve": "CVE-2026-105519",
-   "vendor": "Microsoft",
-   "product": "Windows",
-   "name": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
-   "added": "2026-12-10",
-   "due": "2026-12-13",
-   "ransomware": false,
-   "epss": null
+   "epss": 0.0233
   }
  ],
  "recent": [
   {
+   "cve": "CVE-2026-140097",
+   "vendor": "Vite",
+   "product": "Vite",
+   "name": "Vite Improper Encoding or Escaping of Output Vulnerability",
+   "added": "2026-12-11",
+   "due": "2026-12-14",
+   "ransomware": false,
+   "epss": 0.0233
+  },
+  {
    "cve": "CVE-2026-147577",
    "vendor": "Fortinet",
    "product": "FortiAnalyzer and FortiManager",
@@ -57,7 +37,7 @@
    "added": "2026-12-10",
    "due": "2026-12-13",
    "ransomware": false,
-   "epss": 0.00991
+   "epss": 0.04002
   },
   {
    "cve": "CVE-2026-136858",
@@ -67,7 +47,7 @@
    "added": "2026-12-10",
    "due": "2026-12-13",
    "ransomware": false,
-   "epss": 0.01662
+   "epss": 0.10789
   },
   {
    "cve": "CVE-2026-105519",
@@ -77,7 +57,7 @@
    "added": "2026-12-10",
    "due": "2026-12-13",
    "ransomware": false,
-   "epss": null
+   "epss": 0.09476
   },
   {
    "cve": "CVE-2026-0342",
@@ -87,74 +67,64 @@
    "added": "2026-12-10",
    "due": "2026-12-24",
    "ransomware": false,
-   "epss": 0.00426
-  },
-  {
-   "cve": "CVE-2026-52910",
-   "vendor": "Linux",
-   "product": "Kernel",
-   "name": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
-   "added": "2026-12-09",
-   "due": "2026-12-12",
-   "ransomware": false,
-   "epss": 0.00407
+   "epss": 0.01611
   }
  ],
  "movers": [
   {
-   "cve": "CVE-2026-142748",
+   "cve": "CVE-2010-5330",
+   "vendor": "Ubiquiti",
+   "product": "AirOS",
+   "name": "Ubiquiti AirOS Command Injection Vulnerability",
+   "added": "2022-04-15",
+   "due": "2022-05-06",
+   "ransomware": false,
+   "epss": 0.69354,
+   "delta": 0.31193
+  },
+  {
+   "cve": "CVE-2026-67279",
+   "vendor": "MikroTik",
+   "product": "RouterOS",
+   "name": "Mikrotik RouterOS Improper Enforcement of Behavioral Workflow Vulnerability",
+   "added": "2026-09-25",
+   "due": "2026-09-28",
+   "ransomware": false,
+   "epss": 0.35599,
+   "delta": 0.22057
+  },
+  {
+   "cve": "CVE-2026-145693",
    "vendor": "Microsoft",
-   "product": ".NET Framework",
-   "name": "Microsoft .NET Framework Code Injection Vulnerability",
-   "added": "2026-12-09",
-   "due": "2026-12-12",
-   "ransomware": true,
-   "epss": 0.99064,
-   "delta": 0.89888
+   "product": "Exchange Server",
+   "name": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
+   "added": "2026-12-07",
+   "due": "2026-12-10",
+   "ransomware": false,
+   "epss": 0.23785,
+   "delta": 0.20727
   },
   {
-   "cve": "CVE-2023-25915",
-   "vendor": "Danfoss",
-   "product": "AK-SM 800A Series",
-   "name": "Danfoss AK-SM 800A Series Improper Input Validation Vulnerability",
-   "added": "2026-11-25",
-   "due": "2026-11-28",
+   "cve": "CVE-2026-42897",
+   "vendor": "Microsoft",
+   "product": "Microsoft",
+   "name": "Microsoft Exchange Server Cross-Site Scripting Vulnerability",
+   "added": "2026-05-15",
+   "due": "2026-05-29",
    "ransomware": false,
-   "epss": 0.28316,
-   "delta": 0.25352
+   "epss": 0.71658,
+   "delta": 0.13695
   },
   {
-   "cve": "CVE-2026-72530",
-   "vendor": "TrueConf",
-   "product": "Server",
-   "name": "TrueConf Server Code Injection Vulnerability",
-   "added": "2026-08-20",
-   "due": "2026-09-03",
+   "cve": "CVE-2026-136858",
+   "vendor": "JetBrains",
+   "product": "TeamCity",
+   "name": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
+   "added": "2026-12-10",
+   "due": "2026-12-13",
    "ransomware": false,
-   "epss": 0.27466,
-   "delta": 0.25273
-  },
-  {
-   "cve": "CVE-2023-25914",
-   "vendor": "Danfoss",
-   "product": "AK-SM 800A Series",
-   "name": "Danfoss AK-SM 800A Series Path Traversal Vulnerability",
-   "added": "2026-11-25",
-   "due": "2026-11-28",
-   "ransomware": false,
-   "epss": 0.22055,
-   "delta": 0.19853
-  },
-  {
-   "cve": "CVE-2026-133968",
-   "vendor": "Project MONAI",
-   "product": "MONAI Label",
-   "name": "Project MONAI MONAI Label Path Traversal Vulnerability",
-   "added": "2026-11-23",
-   "due": "2026-11-26",
-   "ransomware": false,
-   "epss": 0.78206,
-   "delta": 0.15332
+   "epss": 0.10789,
+   "delta": 0.09127
   }
  ],
  "top": [
@@ -218,7 +188,7 @@
    "added": "2026-12-09",
    "due": "2026-12-12",
    "ransomware": false,
-   "epss": 0.00407
+   "epss": 0.0036
   },
   {
    "cve": "CVE-2026-145717",
@@ -228,7 +198,7 @@
    "added": "2026-12-09",
    "due": "2026-12-12",
    "ransomware": false,
-   "epss": 0.04357
+   "epss": 0.1246
   },
   {
    "cve": "CVE-2026-142748",
@@ -238,7 +208,7 @@
    "added": "2026-12-09",
    "due": "2026-12-12",
    "ransomware": true,
-   "epss": 0.99064
+   "epss": 0.9999
   },
   {
    "cve": "CVE-2026-131530",
@@ -248,24 +218,20 @@
    "added": "2026-12-09",
    "due": "2026-12-12",
    "ransomware": false,
-   "epss": 0.02379
+   "epss": 0.09974
   },
   {
-   "cve": "CVE-2026-136858",
-   "vendor": "JetBrains",
-   "product": "TeamCity",
-   "name": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
+   "cve": "CVE-2026-147577",
+   "vendor": "Fortinet",
+   "product": "FortiAnalyzer and FortiManager",
+   "name": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
    "added": "2026-12-10",
    "due": "2026-12-13",
    "ransomware": false,
-   "epss": 0.01662
+   "epss": 0.04002
   }
  ],
  "history": [
-  {
-   "date": "2026-11-12",
-   "count": 0
-  },
   {
    "date": "2026-11-13",
    "count": 2
@@ -380,10 +346,14 @@
   },
   {
    "date": "2026-12-11",
+   "count": 1
+  },
+  {
+   "date": "2026-12-12",
    "count": 0
   }
  ],
  "notes": [],
- "digestUrl": "https://github.com/WooShied/threat-feed/blob/main/digests/2026/12/2026-12-11.md",
+ "digestUrl": "https://github.com/WooShied/threat-feed/blob/main/digests/2026/12/2026-12-12.md",
  "repoUrl": "https://github.com/WooShied/threat-feed"
 }
