@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "date": "2026-12-13",
- "generated": "2026-12-13T05:36:46+00:00",
+ "date": "2026-12-14",
+ "generated": "2026-12-14T05:00:55+00:00",
  "catalogVersion": "2026.12.11",
  "total": 1826,
  "ransomware": 364,
@@ -16,7 +16,7 @@
    "added": "2026-12-11",
    "due": "2026-12-14",
    "ransomware": false,
-   "epss": 0.04621
+   "epss": 0.04264
   },
   {
    "cve": "CVE-2026-147577",
@@ -61,59 +61,59 @@
  ],
  "movers": [
   {
-   "cve": "CVE-2026-105519",
-   "vendor": "Microsoft",
-   "product": "Windows",
-   "name": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
-   "added": "2026-12-10",
-   "due": "2026-12-13",
+   "cve": "CVE-2023-28434",
+   "vendor": "MinIO",
+   "product": "MinIO",
+   "name": "MinIO Security Feature Bypass Vulnerability",
+   "added": "2023-09-19",
+   "due": "2023-10-10",
    "ransomware": false,
-   "epss": 0.55467,
-   "delta": 0.45991
+   "epss": 0.3265,
+   "delta": 0.26129
   },
   {
-   "cve": "CVE-2026-123890",
-   "vendor": "Broadcom",
-   "product": "VMware vCenter",
-   "name": "VMWare vCenter Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-   "added": "2026-11-20",
-   "due": "2026-11-23",
+   "cve": "CVE-2023-29492",
+   "vendor": "Novi Survey",
+   "product": "Novi Survey",
+   "name": "Novi Survey Insecure Deserialization Vulnerability",
+   "added": "2023-04-13",
+   "due": "2023-05-04",
    "ransomware": false,
-   "epss": 0.13788,
-   "delta": 0.08858
+   "epss": 0.218,
+   "delta": 0.1911
   },
   {
-   "cve": "CVE-2026-56164",
-   "vendor": "Microsoft",
-   "product": "SharePoint Server",
-   "name": "Microsoft SharePoint Server Missing Authentication for Critical Function Vulnerability",
-   "added": "2026-07-14",
-   "due": "2026-07-17",
+   "cve": "CVE-2026-94127",
+   "vendor": "F5",
+   "product": "BIG-IP APM",
+   "name": "F5 BIG-IP APM Heap-based Buffer Overflow Vulnerability",
+   "added": "2026-09-22",
+   "due": "2026-09-25",
    "ransomware": false,
-   "epss": 0.80823,
-   "delta": 0.03506
+   "epss": 0.34909,
+   "delta": 0.01992
   },
   {
-   "cve": "CVE-2016-0034",
-   "vendor": "Microsoft",
-   "product": "Silverlight",
-   "name": "Microsoft Silverlight Runtime Remote Code Execution Vulnerability",
-   "added": "2022-05-25",
-   "due": "2022-06-15",
-   "ransomware": true,
-   "epss": 0.72655,
-   "delta": 0.03258
+   "cve": "CVE-2026-16232",
+   "vendor": "Check Point",
+   "product": "SmartConsole",
+   "name": "Check Point SmartConsole Improper Authentication Vulnerability",
+   "added": "2026-07-22",
+   "due": "2026-07-25",
+   "ransomware": false,
+   "epss": 0.80686,
+   "delta": 0.01134
   },
   {
-   "cve": "CVE-2026-140097",
-   "vendor": "Vite",
-   "product": "Vite",
-   "name": "Vite Improper Encoding or Escaping of Output Vulnerability",
-   "added": "2026-12-11",
-   "due": "2026-12-14",
+   "cve": "CVE-2025-11953",
+   "vendor": "React Native Community",
+   "product": "CLI",
+   "name": "React Native Community CLI OS Command Injection Vulnerability",
+   "added": "2026-02-05",
+   "due": "2026-02-26",
    "ransomware": false,
-   "epss": 0.04621,
-   "delta": 0.02291
+   "epss": 0.92779,
+   "delta": 0.00732
   }
  ],
  "top": [
@@ -170,36 +170,6 @@
  ],
  "due": [
   {
-   "cve": "CVE-2026-147577",
-   "vendor": "Fortinet",
-   "product": "FortiAnalyzer and FortiManager",
-   "name": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
-   "added": "2026-12-10",
-   "due": "2026-12-13",
-   "ransomware": false,
-   "epss": 0.04002
-  },
-  {
-   "cve": "CVE-2026-136858",
-   "vendor": "JetBrains",
-   "product": "TeamCity",
-   "name": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
-   "added": "2026-12-10",
-   "due": "2026-12-13",
-   "ransomware": false,
-   "epss": 0.10789
-  },
-  {
-   "cve": "CVE-2026-105519",
-   "vendor": "Microsoft",
-   "product": "Windows",
-   "name": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
-   "added": "2026-12-10",
-   "due": "2026-12-13",
-   "ransomware": false,
-   "epss": 0.55467
-  },
-  {
    "cve": "CVE-2026-140097",
    "vendor": "Vite",
    "product": "Vite",
@@ -207,7 +177,7 @@
    "added": "2026-12-11",
    "due": "2026-12-14",
    "ransomware": false,
-   "epss": 0.04621
+   "epss": 0.04264
   },
   {
    "cve": "CVE-2026-125160",
@@ -218,13 +188,19 @@
    "due": "2026-12-14",
    "ransomware": false,
    "epss": 0.0092
+  },
+  {
+   "cve": "CVE-2026-87887",
+   "vendor": "Acronis",
+   "product": "Acronis Backup",
+   "name": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
+   "added": "2026-12-03",
+   "due": "2026-12-17",
+   "ransomware": false,
+   "epss": 0.04833
   }
  ],
  "history": [
-  {
-   "date": "2026-11-14",
-   "count": 0
-  },
   {
    "date": "2026-11-15",
    "count": 0
@@ -340,9 +316,13 @@
   {
    "date": "2026-12-13",
    "count": 0
+  },
+  {
+   "date": "2026-12-14",
+   "count": 0
   }
  ],
  "notes": [],
- "digestUrl": "https://github.com/WooShied/threat-feed/blob/main/digests/2026/12/2026-12-13.md",
+ "digestUrl": "https://github.com/WooShied/threat-feed/blob/main/digests/2026/12/2026-12-14.md",
  "repoUrl": "https://github.com/WooShied/threat-feed"
 }
