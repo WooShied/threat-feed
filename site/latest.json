@@ -1,13 +1,43 @@
 {
  "schema": 1,
  "date": "2026-12-16",
- "generated": "2026-12-16T06:58:01+00:00",
- "catalogVersion": "2026.12.15",
- "total": 1828,
+ "generated": "2026-12-16T22:11:08+00:00",
+ "catalogVersion": "2026.12.16",
+ "total": 1850,
  "ransomware": 366,
  "epssOk": true,
  "new": [
   {
+   "cve": "CVE-2025-29927",
+   "vendor": "Vercel",
+   "product": "Next.js",
+   "name": "Vercel Next.js Improper Authorization Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-19",
+   "ransomware": false,
+   "epss": 0.99225
+  },
+  {
+   "cve": "CVE-2025-4123",
+   "vendor": "Grafana",
+   "product": "Grafana",
+   "name": "Grafana Cross-Site Scripting and Open Redirect Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-30",
+   "ransomware": false,
+   "epss": 0.97396
+  },
+  {
+   "cve": "CVE-2022-0342",
+   "vendor": "Zyxel",
+   "product": "Multiple Firewalls",
+   "name": "Zyxel Multiple Firewalls Improper Authentication Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-19",
+   "ransomware": false,
+   "epss": 0.94874
+  },
+  {
    "cve": "CVE-2026-123903",
    "vendor": "Broadcom",
    "product": "VMware vCenter Server",
@@ -15,7 +45,17 @@
    "added": "2026-12-15",
    "due": "2026-12-18",
    "ransomware": false,
-   "epss": 0.20709
+   "epss": 0.8524
+  },
+  {
+   "cve": "CVE-2026-145705",
+   "vendor": "Microsoft",
+   "product": "Windows",
+   "name": "Microsoft Windows Out-of-bounds Read Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-19",
+   "ransomware": false,
+   "epss": 0.76908
   },
   {
    "cve": "CVE-2026-142119",
@@ -25,20 +65,82 @@
    "added": "2026-12-15",
    "due": "2026-12-18",
    "ransomware": false,
-   "epss": 0.05861
+   "epss": 0.26456
+  },
+  {
+   "cve": "CVE-2023-45648",
+   "vendor": "Apache",
+   "product": "Tomcat",
+   "name": "Apache Tomcat Improper Input Validation Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-19",
+   "ransomware": false,
+   "epss": 0.05883
+  },
+  {
+   "cve": "CVE-2025-4388",
+   "vendor": "Liferay",
+   "product": "Portal and DXP",
+   "name": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-19",
+   "ransomware": false,
+   "epss": 0.03895
   }
  ],
  "recent": [
   {
-   "cve": "CVE-2026-142119",
-   "vendor": "ONLYOFFICE",
-   "product": "Workspace",
-   "name": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
-   "added": "2026-12-15",
-   "due": "2026-12-18",
+   "cve": "CVE-2026-86934",
+   "vendor": "Claris",
+   "product": "FileMaker Server",
+   "name": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-19",
    "ransomware": false,
-   "epss": 0.05861
+   "epss": 0.00315
   },
+  {
+   "cve": "CVE-2026-58073",
+   "vendor": "Veeam",
+   "product": "Service Provider Console",
+   "name": "Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-19",
+   "ransomware": false,
+   "epss": 0.00317
+  },
+  {
+   "cve": "CVE-2026-58072",
+   "vendor": "Veeam",
+   "product": "Service Provider Console",
+   "name": "Veeam Service Provider Console Path Traversal Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-19",
+   "ransomware": false,
+   "epss": 0.00474
+  },
+  {
+   "cve": "CVE-2026-41225",
+   "vendor": "F5",
+   "product": "BIG-IP",
+   "name": "F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-19",
+   "ransomware": false,
+   "epss": 0.00367
+  },
+  {
+   "cve": "CVE-2026-145705",
+   "vendor": "Microsoft",
+   "product": "Windows",
+   "name": "Microsoft Windows Out-of-bounds Read Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-19",
+   "ransomware": false,
+   "epss": 0.76908
+  }
+ ],
+ "movers": [
   {
    "cve": "CVE-2026-123903",
    "vendor": "Broadcom",
@@ -47,7 +149,8 @@
    "added": "2026-12-15",
    "due": "2026-12-18",
    "ransomware": false,
-   "epss": 0.20709
+   "epss": 0.8524,
+   "delta": 0.64531
   },
   {
    "cve": "CVE-2026-140097",
@@ -57,40 +160,19 @@
    "added": "2026-12-11",
    "due": "2026-12-14",
    "ransomware": false,
-   "epss": 0.04779
+   "epss": 0.56382,
+   "delta": 0.51603
   },
   {
-   "cve": "CVE-2026-147577",
-   "vendor": "Fortinet",
-   "product": "FortiAnalyzer and FortiManager",
-   "name": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
-   "added": "2026-12-10",
-   "due": "2026-12-13",
+   "cve": "CVE-2026-142119",
+   "vendor": "ONLYOFFICE",
+   "product": "Workspace",
+   "name": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
+   "added": "2026-12-15",
+   "due": "2026-12-18",
    "ransomware": false,
-   "epss": 0.04002
-  },
-  {
-   "cve": "CVE-2026-136858",
-   "vendor": "JetBrains",
-   "product": "TeamCity",
-   "name": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
-   "added": "2026-12-10",
-   "due": "2026-12-13",
-   "ransomware": false,
-   "epss": 0.685
-  }
- ],
- "movers": [
-  {
-   "cve": "CVE-2026-136858",
-   "vendor": "JetBrains",
-   "product": "TeamCity",
-   "name": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
-   "added": "2026-12-10",
-   "due": "2026-12-13",
-   "ransomware": false,
-   "epss": 0.685,
-   "delta": 0.57711
+   "epss": 0.26456,
+   "delta": 0.20595
   },
   {
    "cve": "CVE-2026-105519",
@@ -100,41 +182,19 @@
    "added": "2026-12-10",
    "due": "2026-12-13",
    "ransomware": false,
-   "epss": 0.87938,
-   "delta": 0.32471
+   "epss": 0.95761,
+   "delta": 0.07823
   },
   {
-   "cve": "CVE-2020-3580",
+   "cve": "CVE-2026-20316",
    "vendor": "Cisco",
-   "product": "Adaptive Security Appliance (ASA) and Firepower Threat Defense (FTD)",
-   "name": "Cisco ASA and FTD Cross-Site Scripting (XSS) Vulnerability",
-   "added": "2021-11-03",
-   "due": "2022-05-03",
+   "product": "Secure Firewall Management Center (FMC)",
+   "name": "Cisco Secure Firewall Management Center Use of Hard-coded Password Vulnerability",
+   "added": "2026-07-29",
+   "due": "2026-08-01",
    "ransomware": true,
-   "epss": 0.85575,
-   "delta": 0.19859
-  },
-  {
-   "cve": "CVE-2020-15999",
-   "vendor": "Google",
-   "product": "Chrome FreeType",
-   "name": "Google Chrome FreeType Heap Buffer Overflow Vulnerability",
-   "added": "2021-11-03",
-   "due": "2021-11-17",
-   "ransomware": false,
-   "epss": 0.63894,
-   "delta": 0.19591
-  },
-  {
-   "cve": "CVE-2020-11023",
-   "vendor": "JQuery",
-   "product": "JQuery",
-   "name": "JQuery Cross-Site Scripting (XSS) Vulnerability",
-   "added": "2025-01-23",
-   "due": "2025-02-13",
-   "ransomware": false,
-   "epss": 0.84887,
-   "delta": 0.16318
+   "epss": 0.4253,
+   "delta": 0.07434
   }
  ],
  "top": [
@@ -208,7 +268,7 @@
    "added": "2026-12-15",
    "due": "2026-12-18",
    "ransomware": false,
-   "epss": 0.05861
+   "epss": 0.26456
   },
   {
    "cve": "CVE-2026-123903",
@@ -218,27 +278,27 @@
    "added": "2026-12-15",
    "due": "2026-12-18",
    "ransomware": false,
-   "epss": 0.20709
+   "epss": 0.8524
   },
   {
-   "cve": "CVE-2026-23871",
-   "vendor": "Meta Platforms",
-   "product": "WhatsApp",
-   "name": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
-   "added": "2026-12-09",
-   "due": "2026-12-23",
+   "cve": "CVE-2022-32793",
+   "vendor": "Apple",
+   "product": "Multiple Products",
+   "name": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-19",
    "ransomware": false,
-   "epss": 0.02656
+   "epss": 0.0119
   },
   {
-   "cve": "CVE-2026-144435",
-   "vendor": "F5",
-   "product": "AI Guardrails and Red Team",
-   "name": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
-   "added": "2026-12-09",
-   "due": "2026-12-23",
+   "cve": "CVE-2022-26771",
+   "vendor": "Apple",
+   "product": "Multiple Products",
+   "name": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-19",
    "ransomware": false,
-   "epss": 0.05105
+   "epss": 0.01104
   }
  ],
  "history": [
@@ -360,7 +420,7 @@
   },
   {
    "date": "2026-12-16",
-   "count": 0
+   "count": 22
   }
  ],
  "notes": [],
