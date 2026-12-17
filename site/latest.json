@@ -1,94 +1,54 @@
 {
  "schema": 1,
- "date": "2026-12-16",
- "generated": "2026-12-16T22:11:08+00:00",
- "catalogVersion": "2026.12.16",
- "total": 1850,
+ "date": "2026-12-17",
+ "generated": "2026-12-17T18:59:06+00:00",
+ "catalogVersion": "2026.12.17",
+ "total": 1852,
  "ransomware": 366,
  "epssOk": true,
  "new": [
   {
-   "cve": "CVE-2025-29927",
-   "vendor": "Vercel",
-   "product": "Next.js",
-   "name": "Vercel Next.js Improper Authorization Vulnerability",
-   "added": "2026-12-16",
-   "due": "2026-12-19",
+   "cve": "CVE-2026-151754",
+   "vendor": "Barracuda Networks",
+   "product": "Email Security Gateway (ESG)",
+   "name": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
+   "added": "2026-12-17",
+   "due": "2026-12-20",
    "ransomware": false,
-   "epss": 0.99225
+   "epss": 0.01145
   },
   {
-   "cve": "CVE-2025-4123",
-   "vendor": "Grafana",
-   "product": "Grafana",
-   "name": "Grafana Cross-Site Scripting and Open Redirect Vulnerability",
-   "added": "2026-12-16",
-   "due": "2026-12-30",
+   "cve": "CVE-2026-154269",
+   "vendor": "Drupal",
+   "product": "Core",
+   "name": "Drupal Core Missing Authorization Vulnerability",
+   "added": "2026-12-17",
+   "due": "2026-12-20",
    "ransomware": false,
-   "epss": 0.97396
-  },
-  {
-   "cve": "CVE-2022-0342",
-   "vendor": "Zyxel",
-   "product": "Multiple Firewalls",
-   "name": "Zyxel Multiple Firewalls Improper Authentication Vulnerability",
-   "added": "2026-12-16",
-   "due": "2026-12-19",
-   "ransomware": false,
-   "epss": 0.94874
-  },
-  {
-   "cve": "CVE-2026-123903",
-   "vendor": "Broadcom",
-   "product": "VMware vCenter Server",
-   "name": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
-   "added": "2026-12-15",
-   "due": "2026-12-18",
-   "ransomware": false,
-   "epss": 0.8524
-  },
-  {
-   "cve": "CVE-2026-145705",
-   "vendor": "Microsoft",
-   "product": "Windows",
-   "name": "Microsoft Windows Out-of-bounds Read Vulnerability",
-   "added": "2026-12-16",
-   "due": "2026-12-19",
-   "ransomware": false,
-   "epss": 0.76908
-  },
-  {
-   "cve": "CVE-2026-142119",
-   "vendor": "ONLYOFFICE",
-   "product": "Workspace",
-   "name": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
-   "added": "2026-12-15",
-   "due": "2026-12-18",
-   "ransomware": false,
-   "epss": 0.26456
-  },
-  {
-   "cve": "CVE-2023-45648",
-   "vendor": "Apache",
-   "product": "Tomcat",
-   "name": "Apache Tomcat Improper Input Validation Vulnerability",
-   "added": "2026-12-16",
-   "due": "2026-12-19",
-   "ransomware": false,
-   "epss": 0.05883
-  },
-  {
-   "cve": "CVE-2025-4388",
-   "vendor": "Liferay",
-   "product": "Portal and DXP",
-   "name": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
-   "added": "2026-12-16",
-   "due": "2026-12-19",
-   "ransomware": false,
-   "epss": 0.03895
+   "epss": null
   }
  ],
  "recent": [
+  {
+   "cve": "CVE-2026-154269",
+   "vendor": "Drupal",
+   "product": "Core",
+   "name": "Drupal Core Missing Authorization Vulnerability",
+   "added": "2026-12-17",
+   "due": "2026-12-20",
+   "ransomware": false,
+   "epss": null
+  },
+  {
+   "cve": "CVE-2026-151754",
+   "vendor": "Barracuda Networks",
+   "product": "Email Security Gateway (ESG)",
+   "name": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
+   "added": "2026-12-17",
+   "due": "2026-12-20",
+   "ransomware": false,
+   "epss": 0.01145
+  },
   {
    "cve": "CVE-2026-86934",
    "vendor": "Claris",
@@ -97,7 +57,7 @@
    "added": "2026-12-16",
    "due": "2026-12-19",
    "ransomware": false,
-   "epss": 0.00315
+   "epss": 0.0081
   },
   {
    "cve": "CVE-2026-58073",
@@ -107,7 +67,7 @@
    "added": "2026-12-16",
    "due": "2026-12-19",
    "ransomware": false,
-   "epss": 0.00317
+   "epss": 0.01531
   },
   {
    "cve": "CVE-2026-58072",
@@ -117,84 +77,64 @@
    "added": "2026-12-16",
    "due": "2026-12-19",
    "ransomware": false,
-   "epss": 0.00474
-  },
-  {
-   "cve": "CVE-2026-41225",
-   "vendor": "F5",
-   "product": "BIG-IP",
-   "name": "F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
-   "added": "2026-12-16",
-   "due": "2026-12-19",
-   "ransomware": false,
-   "epss": 0.00367
-  },
-  {
-   "cve": "CVE-2026-145705",
-   "vendor": "Microsoft",
-   "product": "Windows",
-   "name": "Microsoft Windows Out-of-bounds Read Vulnerability",
-   "added": "2026-12-16",
-   "due": "2026-12-19",
-   "ransomware": false,
-   "epss": 0.76908
+   "epss": 0.01285
   }
  ],
  "movers": [
   {
-   "cve": "CVE-2026-123903",
-   "vendor": "Broadcom",
-   "product": "VMware vCenter Server",
-   "name": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
-   "added": "2026-12-15",
-   "due": "2026-12-18",
+   "cve": "CVE-2026-132165",
+   "vendor": "Drupal",
+   "product": "Core",
+   "name": "Drupal Core Remote Code Execution Vulnerability",
+   "added": "2026-11-24",
+   "due": "2026-11-27",
    "ransomware": false,
-   "epss": 0.8524,
-   "delta": 0.64531
+   "epss": 0.77298,
+   "delta": 0.60449
   },
   {
-   "cve": "CVE-2026-140097",
-   "vendor": "Vite",
-   "product": "Vite",
-   "name": "Vite Improper Encoding or Escaping of Output Vulnerability",
-   "added": "2026-12-11",
-   "due": "2026-12-14",
+   "cve": "CVE-2026-94127",
+   "vendor": "F5",
+   "product": "BIG-IP APM",
+   "name": "F5 BIG-IP APM Heap-based Buffer Overflow Vulnerability",
+   "added": "2026-09-22",
+   "due": "2026-09-25",
    "ransomware": false,
-   "epss": 0.56382,
-   "delta": 0.51603
+   "epss": 0.66638,
+   "delta": 0.31729
   },
   {
-   "cve": "CVE-2026-142119",
-   "vendor": "ONLYOFFICE",
-   "product": "Workspace",
-   "name": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
-   "added": "2026-12-15",
-   "due": "2026-12-18",
+   "cve": "CVE-2025-54249",
+   "vendor": "Adobe",
+   "product": "Experience Manager",
+   "name": "Adobe Experience Manager Server-Side Request Forgery Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-30",
    "ransomware": false,
-   "epss": 0.26456,
-   "delta": 0.20595
+   "epss": 0.24631,
+   "delta": 0.22383
   },
   {
-   "cve": "CVE-2026-105519",
-   "vendor": "Microsoft",
-   "product": "Windows",
-   "name": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
-   "added": "2026-12-10",
-   "due": "2026-12-13",
+   "cve": "CVE-2023-45648",
+   "vendor": "Apache",
+   "product": "Tomcat",
+   "name": "Apache Tomcat Improper Input Validation Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-19",
    "ransomware": false,
-   "epss": 0.95761,
-   "delta": 0.07823
+   "epss": 0.25193,
+   "delta": 0.1931
   },
   {
-   "cve": "CVE-2026-20316",
-   "vendor": "Cisco",
-   "product": "Secure Firewall Management Center (FMC)",
-   "name": "Cisco Secure Firewall Management Center Use of Hard-coded Password Vulnerability",
-   "added": "2026-07-29",
-   "due": "2026-08-01",
-   "ransomware": true,
-   "epss": 0.4253,
-   "delta": 0.07434
+   "cve": "CVE-2024-37152",
+   "vendor": "Argo Project",
+   "product": "Argo CD",
+   "name": "Argo Project Argo CD Improper Authentication Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-19",
+   "ransomware": false,
+   "epss": 0.18624,
+   "delta": 0.16276
   }
  ],
  "top": [
@@ -258,7 +198,7 @@
    "added": "2026-12-03",
    "due": "2026-12-17",
    "ransomware": false,
-   "epss": 0.04833
+   "epss": 0.04853
   },
   {
    "cve": "CVE-2026-142119",
@@ -268,7 +208,7 @@
    "added": "2026-12-15",
    "due": "2026-12-18",
    "ransomware": false,
-   "epss": 0.26456
+   "epss": 0.28413
   },
   {
    "cve": "CVE-2026-123903",
@@ -278,34 +218,30 @@
    "added": "2026-12-15",
    "due": "2026-12-18",
    "ransomware": false,
-   "epss": 0.8524
+   "epss": 0.85561
   },
   {
-   "cve": "CVE-2022-32793",
-   "vendor": "Apple",
-   "product": "Multiple Products",
-   "name": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+   "cve": "CVE-2026-86934",
+   "vendor": "Claris",
+   "product": "FileMaker Server",
+   "name": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
    "added": "2026-12-16",
    "due": "2026-12-19",
    "ransomware": false,
-   "epss": 0.0119
+   "epss": 0.0081
   },
   {
-   "cve": "CVE-2022-26771",
-   "vendor": "Apple",
-   "product": "Multiple Products",
-   "name": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+   "cve": "CVE-2026-58073",
+   "vendor": "Veeam",
+   "product": "Service Provider Console",
+   "name": "Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
    "added": "2026-12-16",
    "due": "2026-12-19",
    "ransomware": false,
-   "epss": 0.01104
+   "epss": 0.01531
   }
  ],
  "history": [
-  {
-   "date": "2026-11-17",
-   "count": 1
-  },
   {
    "date": "2026-11-18",
    "count": 4
@@ -421,9 +357,13 @@
   {
    "date": "2026-12-16",
    "count": 22
+  },
+  {
+   "date": "2026-12-17",
+   "count": 2
   }
  ],
  "notes": [],
- "digestUrl": "https://github.com/WooShied/threat-feed/blob/main/digests/2026/12/2026-12-16.md",
+ "digestUrl": "https://github.com/WooShied/threat-feed/blob/main/digests/2026/12/2026-12-17.md",
  "repoUrl": "https://github.com/WooShied/threat-feed"
 }
