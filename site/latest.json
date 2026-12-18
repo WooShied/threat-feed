@@ -1,31 +1,21 @@
 {
  "schema": 1,
- "date": "2026-12-17",
- "generated": "2026-12-17T18:59:06+00:00",
+ "date": "2026-12-18",
+ "generated": "2026-12-18T18:51:39+00:00",
  "catalogVersion": "2026.12.17",
- "total": 1852,
+ "total": 1853,
  "ransomware": 366,
  "epssOk": true,
  "new": [
   {
-   "cve": "CVE-2026-151754",
-   "vendor": "Barracuda Networks",
-   "product": "Email Security Gateway (ESG)",
-   "name": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
+   "cve": "CVE-2026-133146",
+   "vendor": "Ping Identity",
+   "product": "PingAM",
+   "name": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
    "added": "2026-12-17",
    "due": "2026-12-20",
    "ransomware": false,
-   "epss": 0.01145
-  },
-  {
-   "cve": "CVE-2026-154269",
-   "vendor": "Drupal",
-   "product": "Core",
-   "name": "Drupal Core Missing Authorization Vulnerability",
-   "added": "2026-12-17",
-   "due": "2026-12-20",
-   "ransomware": false,
-   "epss": null
+   "epss": 0.0085
   }
  ],
  "recent": [
@@ -37,7 +27,7 @@
    "added": "2026-12-17",
    "due": "2026-12-20",
    "ransomware": false,
-   "epss": null
+   "epss": 0.00604
   },
   {
    "cve": "CVE-2026-151754",
@@ -47,7 +37,17 @@
    "added": "2026-12-17",
    "due": "2026-12-20",
    "ransomware": false,
-   "epss": 0.01145
+   "epss": 0.02296
+  },
+  {
+   "cve": "CVE-2026-133146",
+   "vendor": "Ping Identity",
+   "product": "PingAM",
+   "name": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+   "added": "2026-12-17",
+   "due": "2026-12-20",
+   "ransomware": false,
+   "epss": 0.0085
   },
   {
    "cve": "CVE-2026-86934",
@@ -57,7 +57,7 @@
    "added": "2026-12-16",
    "due": "2026-12-19",
    "ransomware": false,
-   "epss": 0.0081
+   "epss": 0.10476
   },
   {
    "cve": "CVE-2026-58073",
@@ -67,52 +67,53 @@
    "added": "2026-12-16",
    "due": "2026-12-19",
    "ransomware": false,
-   "epss": 0.01531
-  },
-  {
-   "cve": "CVE-2026-58072",
-   "vendor": "Veeam",
-   "product": "Service Provider Console",
-   "name": "Veeam Service Provider Console Path Traversal Vulnerability",
-   "added": "2026-12-16",
-   "due": "2026-12-19",
-   "ransomware": false,
-   "epss": 0.01285
+   "epss": 0.0163
   }
  ],
  "movers": [
   {
-   "cve": "CVE-2026-132165",
-   "vendor": "Drupal",
-   "product": "Core",
-   "name": "Drupal Core Remote Code Execution Vulnerability",
-   "added": "2026-11-24",
-   "due": "2026-11-27",
-   "ransomware": false,
-   "epss": 0.77298,
-   "delta": 0.60449
-  },
-  {
-   "cve": "CVE-2026-94127",
-   "vendor": "F5",
-   "product": "BIG-IP APM",
-   "name": "F5 BIG-IP APM Heap-based Buffer Overflow Vulnerability",
-   "added": "2026-09-22",
-   "due": "2026-09-25",
-   "ransomware": false,
-   "epss": 0.66638,
-   "delta": 0.31729
-  },
-  {
-   "cve": "CVE-2025-54249",
-   "vendor": "Adobe",
-   "product": "Experience Manager",
-   "name": "Adobe Experience Manager Server-Side Request Forgery Vulnerability",
+   "cve": "CVE-2026-142383",
+   "vendor": "Fortinet",
+   "product": "FortiWeb",
+   "name": "Fortinet FortiWeb Path Traversal Vulnerability",
    "added": "2026-12-16",
-   "due": "2026-12-30",
+   "due": "2026-12-19",
    "ransomware": false,
-   "epss": 0.24631,
-   "delta": 0.22383
+   "epss": 0.58129,
+   "delta": 0.53334
+  },
+  {
+   "cve": "CVE-2026-86934",
+   "vendor": "Claris",
+   "product": "FileMaker Server",
+   "name": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-19",
+   "ransomware": false,
+   "epss": 0.10476,
+   "delta": 0.09666
+  },
+  {
+   "cve": "CVE-2021-22681",
+   "vendor": "Rockwell",
+   "product": "Multiple Products",
+   "name": "Rockwell Multiple Products Insufficient Protected Credentials Vulnerability",
+   "added": "2026-03-05",
+   "due": "2026-03-26",
+   "ransomware": false,
+   "epss": 0.68764,
+   "delta": 0.05134
+  },
+  {
+   "cve": "CVE-2026-145705",
+   "vendor": "Microsoft",
+   "product": "Windows",
+   "name": "Microsoft Windows Out-of-bounds Read Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-19",
+   "ransomware": false,
+   "epss": 0.79043,
+   "delta": 0.0446
   },
   {
    "cve": "CVE-2023-45648",
@@ -122,19 +123,8 @@
    "added": "2026-12-16",
    "due": "2026-12-19",
    "ransomware": false,
-   "epss": 0.25193,
-   "delta": 0.1931
-  },
-  {
-   "cve": "CVE-2024-37152",
-   "vendor": "Argo Project",
-   "product": "Argo CD",
-   "name": "Argo Project Argo CD Improper Authentication Vulnerability",
-   "added": "2026-12-16",
-   "due": "2026-12-19",
-   "ransomware": false,
-   "epss": 0.18624,
-   "delta": 0.16276
+   "epss": 0.27812,
+   "delta": 0.02619
   }
  ],
  "top": [
@@ -191,16 +181,6 @@
  ],
  "due": [
   {
-   "cve": "CVE-2026-87887",
-   "vendor": "Acronis",
-   "product": "Acronis Backup",
-   "name": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
-   "added": "2026-12-03",
-   "due": "2026-12-17",
-   "ransomware": false,
-   "epss": 0.04853
-  },
-  {
    "cve": "CVE-2026-142119",
    "vendor": "ONLYOFFICE",
    "product": "Workspace",
@@ -228,7 +208,7 @@
    "added": "2026-12-16",
    "due": "2026-12-19",
    "ransomware": false,
-   "epss": 0.0081
+   "epss": 0.10476
   },
   {
    "cve": "CVE-2026-58073",
@@ -238,14 +218,20 @@
    "added": "2026-12-16",
    "due": "2026-12-19",
    "ransomware": false,
-   "epss": 0.01531
+   "epss": 0.0163
+  },
+  {
+   "cve": "CVE-2026-58072",
+   "vendor": "Veeam",
+   "product": "Service Provider Console",
+   "name": "Veeam Service Provider Console Path Traversal Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-19",
+   "ransomware": false,
+   "epss": 0.01444
   }
  ],
  "history": [
-  {
-   "date": "2026-11-18",
-   "count": 4
-  },
   {
    "date": "2026-11-19",
    "count": 0
@@ -360,10 +346,14 @@
   },
   {
    "date": "2026-12-17",
-   "count": 2
+   "count": 3
+  },
+  {
+   "date": "2026-12-18",
+   "count": 0
   }
  ],
  "notes": [],
- "digestUrl": "https://github.com/WooShied/threat-feed/blob/main/digests/2026/12/2026-12-17.md",
+ "digestUrl": "https://github.com/WooShied/threat-feed/blob/main/digests/2026/12/2026-12-18.md",
  "repoUrl": "https://github.com/WooShied/threat-feed"
 }
