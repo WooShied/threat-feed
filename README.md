@@ -13,15 +13,15 @@ Every morning a GitHub Action pulls the [CISA Known Exploited Vulnerabilities](h
 Digests live in [`digests/`](digests/), organized by year and month.
 
 <!-- digest:start -->
-**Latest digest: [2026-12-18](digests/2026/12/2026-12-18.md)** · 1,853 KEV entries · 1 new
+**Latest digest: [2026-12-19](digests/2026/12/2026-12-19.md)** · 1,863 KEV entries · 10 new
 
 Highest EPSS right now:
 
+- [CVE-2026-111497](https://nvd.nist.gov/vuln/detail/CVE-2026-111497) Google Brotli · >99.9%
 - [CVE-2026-109619](https://nvd.nist.gov/vuln/detail/CVE-2026-109619) PHP Group PHP · >99.9%
 - [CVE-2026-109618](https://nvd.nist.gov/vuln/detail/CVE-2026-109618) PHP Group PHP · >99.9%
 - [CVE-2026-31431](https://nvd.nist.gov/vuln/detail/CVE-2026-31431) Linux Kernel · >99.9%
 - [CVE-2025-59287](https://nvd.nist.gov/vuln/detail/CVE-2025-59287) Microsoft Windows · >99.9%
-- [CVE-2025-53770](https://nvd.nist.gov/vuln/detail/CVE-2025-53770) Microsoft SharePoint · >99.9%
 <!-- digest:end -->
 
 ## Using it locally

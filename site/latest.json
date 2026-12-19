@@ -1,76 +1,157 @@
 {
  "schema": 1,
- "date": "2026-12-18",
- "generated": "2026-12-18T18:51:39+00:00",
- "catalogVersion": "2026.12.17",
- "total": 1853,
+ "date": "2026-12-19",
+ "generated": "2026-12-19T18:22:22+00:00",
+ "catalogVersion": "2026.12.18",
+ "total": 1863,
  "ransomware": 366,
  "epssOk": true,
  "new": [
   {
-   "cve": "CVE-2026-133146",
-   "vendor": "Ping Identity",
-   "product": "PingAM",
-   "name": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
-   "added": "2026-12-17",
-   "due": "2026-12-20",
+   "cve": "CVE-2026-152079",
+   "vendor": "Acronis",
+   "product": "Acronis Backup",
+   "name": "Acronis Backup OS Command Injection Vulnerability",
+   "added": "2026-12-18",
+   "due": "2027-01-01",
    "ransomware": false,
-   "epss": 0.0085
+   "epss": 0.03502
+  },
+  {
+   "cve": "CVE-2026-146859",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "name": "Mitel MiCollab OS Command Injection Vulnerability",
+   "added": "2026-12-18",
+   "due": "2026-12-21",
+   "ransomware": false,
+   "epss": 0.03403
+  },
+  {
+   "cve": "CVE-2026-155112",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "name": "Mitel MiCollab OS Command Injection Vulnerability",
+   "added": "2026-12-18",
+   "due": "2026-12-21",
+   "ransomware": false,
+   "epss": 0.03215
+  },
+  {
+   "cve": "CVE-2026-146888",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "name": "Mitel MiCollab OS Command Injection Vulnerability",
+   "added": "2026-12-18",
+   "due": "2026-12-21",
+   "ransomware": false,
+   "epss": 0.03068
+  },
+  {
+   "cve": "CVE-2026-146868",
+   "vendor": "Mitel",
+   "product": "MiCollab and MiVoice",
+   "name": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+   "added": "2026-12-18",
+   "due": "2026-12-21",
+   "ransomware": false,
+   "epss": 0.02095
+  },
+  {
+   "cve": "CVE-2026-146857",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "name": "Mitel MiCollab SQL Injection Vulnerability",
+   "added": "2026-12-18",
+   "due": "2026-12-21",
+   "ransomware": false,
+   "epss": 0.01649
+  },
+  {
+   "cve": "CVE-2026-155111",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "name": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+   "added": "2026-12-18",
+   "due": "2026-12-21",
+   "ransomware": false,
+   "epss": 0.01642
+  },
+  {
+   "cve": "CVE-2026-146879",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "name": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+   "added": "2026-12-18",
+   "due": "2026-12-21",
+   "ransomware": false,
+   "epss": 0.01572
   }
  ],
  "recent": [
   {
-   "cve": "CVE-2026-154269",
-   "vendor": "Drupal",
-   "product": "Core",
-   "name": "Drupal Core Missing Authorization Vulnerability",
-   "added": "2026-12-17",
-   "due": "2026-12-20",
+   "cve": "CVE-2026-155117",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "name": "Mitel MiCollab Untrusted Search Path Vulnerability",
+   "added": "2026-12-18",
+   "due": "2026-12-21",
    "ransomware": false,
-   "epss": 0.00604
+   "epss": 0.00601
   },
   {
-   "cve": "CVE-2026-151754",
-   "vendor": "Barracuda Networks",
-   "product": "Email Security Gateway (ESG)",
-   "name": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
-   "added": "2026-12-17",
-   "due": "2026-12-20",
+   "cve": "CVE-2026-155112",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "name": "Mitel MiCollab OS Command Injection Vulnerability",
+   "added": "2026-12-18",
+   "due": "2026-12-21",
    "ransomware": false,
-   "epss": 0.02296
+   "epss": 0.03215
   },
   {
-   "cve": "CVE-2026-133146",
-   "vendor": "Ping Identity",
-   "product": "PingAM",
-   "name": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
-   "added": "2026-12-17",
-   "due": "2026-12-20",
+   "cve": "CVE-2026-155111",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "name": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+   "added": "2026-12-18",
+   "due": "2026-12-21",
    "ransomware": false,
-   "epss": 0.0085
+   "epss": 0.01642
   },
   {
-   "cve": "CVE-2026-86934",
-   "vendor": "Claris",
-   "product": "FileMaker Server",
-   "name": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
-   "added": "2026-12-16",
-   "due": "2026-12-19",
+   "cve": "CVE-2026-152079",
+   "vendor": "Acronis",
+   "product": "Acronis Backup",
+   "name": "Acronis Backup OS Command Injection Vulnerability",
+   "added": "2026-12-18",
+   "due": "2027-01-01",
    "ransomware": false,
-   "epss": 0.10476
+   "epss": 0.03502
   },
   {
-   "cve": "CVE-2026-58073",
-   "vendor": "Veeam",
-   "product": "Service Provider Console",
-   "name": "Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-   "added": "2026-12-16",
-   "due": "2026-12-19",
+   "cve": "CVE-2026-152070",
+   "vendor": "Acronis",
+   "product": "Acronis Backup",
+   "name": "Acronis Backup Improper Authorization Vulnerability",
+   "added": "2026-12-18",
+   "due": "2027-01-01",
    "ransomware": false,
-   "epss": 0.0163
+   "epss": 0.00801
   }
  ],
  "movers": [
+  {
+   "cve": "CVE-2017-16651",
+   "vendor": "Roundcube",
+   "product": "Roundcube Webmail",
+   "name": "Roundcube Webmail File Disclosure Vulnerability",
+   "added": "2021-11-03",
+   "due": "2022-05-03",
+   "ransomware": false,
+   "epss": 0.79515,
+   "delta": 0.40193
+  },
   {
    "cve": "CVE-2026-142383",
    "vendor": "Fortinet",
@@ -79,55 +160,54 @@
    "added": "2026-12-16",
    "due": "2026-12-19",
    "ransomware": false,
-   "epss": 0.58129,
-   "delta": 0.53334
+   "epss": 0.75921,
+   "delta": 0.17792
   },
   {
-   "cve": "CVE-2026-86934",
-   "vendor": "Claris",
-   "product": "FileMaker Server",
-   "name": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
-   "added": "2026-12-16",
-   "due": "2026-12-19",
+   "cve": "CVE-2024-5274",
+   "vendor": "Google",
+   "product": "Chromium V8",
+   "name": "Google Chromium V8 Type Confusion Vulnerability",
+   "added": "2024-05-28",
+   "due": "2024-06-18",
    "ransomware": false,
-   "epss": 0.10476,
-   "delta": 0.09666
+   "epss": 0.19535,
+   "delta": 0.10905
   },
   {
-   "cve": "CVE-2021-22681",
-   "vendor": "Rockwell",
-   "product": "Multiple Products",
-   "name": "Rockwell Multiple Products Insufficient Protected Credentials Vulnerability",
-   "added": "2026-03-05",
-   "due": "2026-03-26",
+   "cve": "CVE-2026-147577",
+   "vendor": "Fortinet",
+   "product": "FortiAnalyzer and FortiManager",
+   "name": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
+   "added": "2026-12-10",
+   "due": "2026-12-13",
    "ransomware": false,
-   "epss": 0.68764,
-   "delta": 0.05134
+   "epss": 0.10608,
+   "delta": 0.06606
   },
   {
-   "cve": "CVE-2026-145705",
-   "vendor": "Microsoft",
-   "product": "Windows",
-   "name": "Microsoft Windows Out-of-bounds Read Vulnerability",
-   "added": "2026-12-16",
-   "due": "2026-12-19",
+   "cve": "CVE-2026-96656",
+   "vendor": "Plex",
+   "product": "Media Server",
+   "name": "Plex Media Server External Control of File Name or Path Vulnerability",
+   "added": "2026-10-20",
+   "due": "2026-10-23",
    "ransomware": false,
-   "epss": 0.79043,
-   "delta": 0.0446
-  },
-  {
-   "cve": "CVE-2023-45648",
-   "vendor": "Apache",
-   "product": "Tomcat",
-   "name": "Apache Tomcat Improper Input Validation Vulnerability",
-   "added": "2026-12-16",
-   "due": "2026-12-19",
-   "ransomware": false,
-   "epss": 0.27812,
-   "delta": 0.02619
+   "epss": 0.35508,
+   "delta": 0.05038
   }
  ],
  "top": [
+  {
+   "cve": "CVE-2026-111497",
+   "vendor": "Google",
+   "product": "Brotli",
+   "name": "Google Brotli Unchecked Return Value Vulnerability",
+   "added": "2026-10-27",
+   "due": "2026-11-10",
+   "ransomware": false,
+   "epss": 0.99999
+  },
   {
    "cve": "CVE-2026-109619",
    "vendor": "PHP Group",
@@ -167,39 +247,9 @@
    "due": "2025-11-14",
    "ransomware": false,
    "epss": 0.99999
-  },
-  {
-   "cve": "CVE-2025-53770",
-   "vendor": "Microsoft",
-   "product": "SharePoint",
-   "name": "Microsoft SharePoint Deserialization of Untrusted Data Vulnerability",
-   "added": "2025-07-20",
-   "due": "2025-07-21",
-   "ransomware": true,
-   "epss": 0.99999
   }
  ],
  "due": [
-  {
-   "cve": "CVE-2026-142119",
-   "vendor": "ONLYOFFICE",
-   "product": "Workspace",
-   "name": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
-   "added": "2026-12-15",
-   "due": "2026-12-18",
-   "ransomware": false,
-   "epss": 0.28413
-  },
-  {
-   "cve": "CVE-2026-123903",
-   "vendor": "Broadcom",
-   "product": "VMware vCenter Server",
-   "name": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
-   "added": "2026-12-15",
-   "due": "2026-12-18",
-   "ransomware": false,
-   "epss": 0.85561
-  },
   {
    "cve": "CVE-2026-86934",
    "vendor": "Claris",
@@ -229,13 +279,29 @@
    "due": "2026-12-19",
    "ransomware": false,
    "epss": 0.01444
+  },
+  {
+   "cve": "CVE-2026-41225",
+   "vendor": "F5",
+   "product": "BIG-IP",
+   "name": "F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-19",
+   "ransomware": false,
+   "epss": 0.0086
+  },
+  {
+   "cve": "CVE-2026-145705",
+   "vendor": "Microsoft",
+   "product": "Windows",
+   "name": "Microsoft Windows Out-of-bounds Read Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-19",
+   "ransomware": false,
+   "epss": 0.80786
   }
  ],
  "history": [
-  {
-   "date": "2026-11-19",
-   "count": 0
-  },
   {
    "date": "2026-11-20",
    "count": 4
@@ -350,10 +416,14 @@
   },
   {
    "date": "2026-12-18",
+   "count": 10
+  },
+  {
+   "date": "2026-12-19",
    "count": 0
   }
  ],
  "notes": [],
- "digestUrl": "https://github.com/WooShied/threat-feed/blob/main/digests/2026/12/2026-12-18.md",
+ "digestUrl": "https://github.com/WooShied/threat-feed/blob/main/digests/2026/12/2026-12-19.md",
  "repoUrl": "https://github.com/WooShied/threat-feed"
 }
