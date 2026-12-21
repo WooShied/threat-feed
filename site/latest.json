@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "date": "2026-12-20",
- "generated": "2026-12-20T18:19:55+00:00",
+ "date": "2026-12-21",
+ "generated": "2026-12-21T22:03:12+00:00",
  "catalogVersion": "2026.12.18",
  "total": 1863,
  "ransomware": 366,
@@ -16,7 +16,7 @@
    "added": "2026-12-18",
    "due": "2026-12-21",
    "ransomware": false,
-   "epss": 0.00601
+   "epss": 0.00642
   },
   {
    "cve": "CVE-2026-155112",
@@ -26,7 +26,7 @@
    "added": "2026-12-18",
    "due": "2026-12-21",
    "ransomware": false,
-   "epss": 0.03215
+   "epss": 0.03292
   },
   {
    "cve": "CVE-2026-155111",
@@ -36,7 +36,7 @@
    "added": "2026-12-18",
    "due": "2026-12-21",
    "ransomware": false,
-   "epss": 0.01642
+   "epss": 0.01771
   },
   {
    "cve": "CVE-2026-152079",
@@ -56,64 +56,64 @@
    "added": "2026-12-18",
    "due": "2027-01-01",
    "ransomware": false,
-   "epss": 0.00801
+   "epss": 0.01124
   }
  ],
  "movers": [
   {
-   "cve": "CVE-2025-60710",
+   "cve": "CVE-2026-142119",
+   "vendor": "ONLYOFFICE",
+   "product": "Workspace",
+   "name": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
+   "added": "2026-12-15",
+   "due": "2026-12-18",
+   "ransomware": false,
+   "epss": 0.34091,
+   "delta": 0.01655
+  },
+  {
+   "cve": "CVE-2026-146888",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "name": "Mitel MiCollab OS Command Injection Vulnerability",
+   "added": "2026-12-18",
+   "due": "2026-12-21",
+   "ransomware": false,
+   "epss": 0.0408,
+   "delta": 0.01012
+  },
+  {
+   "cve": "CVE-2018-8611",
    "vendor": "Microsoft",
    "product": "Windows",
-   "name": "Microsoft Windows Link Following Vulnerability",
-   "added": "2026-04-13",
-   "due": "2026-04-27",
-   "ransomware": true,
-   "epss": 0.09475,
-   "delta": 0.04755
-  },
-  {
-   "cve": "CVE-2025-30066",
-   "vendor": "tj-actions",
-   "product": "changed-files GitHub Action",
-   "name": "tj-actions/changed-files GitHub Action Embedded Malicious Code Vulnerability",
-   "added": "2025-03-18",
-   "due": "2025-04-08",
+   "name": "Microsoft Windows Kernel Privilege Escalation Vulnerability",
+   "added": "2022-05-24",
+   "due": "2022-06-14",
    "ransomware": false,
-   "epss": 0.77568,
-   "delta": 0.02995
+   "epss": 0.05099,
+   "delta": 0.00903
   },
   {
-   "cve": "CVE-2023-20867",
-   "vendor": "VMware",
-   "product": "Tools",
-   "name": "VMware Tools Authentication Bypass Vulnerability",
-   "added": "2023-06-23",
-   "due": "2023-07-14",
-   "ransomware": true,
-   "epss": 0.16345,
-   "delta": 0.02707
-  },
-  {
-   "cve": "CVE-2025-0994",
-   "vendor": "Trimble",
-   "product": "Cityworks",
-   "name": "Trimble Cityworks Deserialization Vulnerability",
-   "added": "2025-02-07",
-   "due": "2025-02-28",
+   "cve": "CVE-2026-21962",
+   "vendor": "Oracle",
+   "product": "HTTP Server and Oracle Weblogic Server Proxy Plug-in",
+   "name": "Oracle HTTP Server and Oracle Weblogic Server Proxy Plug-in Improper Access Control Vulnerability",
+   "added": "2026-08-24",
+   "due": "2026-08-27",
    "ransomware": false,
-   "epss": 0.37949,
-   "delta": 0.01286
+   "epss": 0.7504,
+   "delta": 0.00758
   },
   {
-   "cve": "CVE-2012-0391",
-   "vendor": "Apache",
-   "product": "Struts 2",
-   "name": "Apache Struts 2 Improper Input Validation Vulnerability",
-   "added": "2022-01-21",
-   "due": "2022-07-21",
+   "cve": "CVE-2026-49869",
+   "vendor": "Kestra",
+   "product": "Kestra OSS",
+   "name": "Kestra OSS OS Command Injection Vulnerability",
+   "added": "2026-09-02",
+   "due": "2026-09-05",
    "ransomware": false,
-   "epss": 0.77374,
-   "delta": 0.00832
+   "epss": 0.50346,
+   "delta": 0.00659
   }
  ],
  "top": [
@@ -170,36 +170,6 @@
  ],
  "due": [
   {
-   "cve": "CVE-2026-154269",
-   "vendor": "Drupal",
-   "product": "Core",
-   "name": "Drupal Core Missing Authorization Vulnerability",
-   "added": "2026-12-17",
-   "due": "2026-12-20",
-   "ransomware": false,
-   "epss": 0.01687
-  },
-  {
-   "cve": "CVE-2026-151754",
-   "vendor": "Barracuda Networks",
-   "product": "Email Security Gateway (ESG)",
-   "name": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
-   "added": "2026-12-17",
-   "due": "2026-12-20",
-   "ransomware": false,
-   "epss": 0.02784
-  },
-  {
-   "cve": "CVE-2026-133146",
-   "vendor": "Ping Identity",
-   "product": "PingAM",
-   "name": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
-   "added": "2026-12-17",
-   "due": "2026-12-20",
-   "ransomware": false,
-   "epss": 0.02714
-  },
-  {
    "cve": "CVE-2026-155117",
    "vendor": "Mitel",
    "product": "MiCollab",
@@ -207,7 +177,7 @@
    "added": "2026-12-18",
    "due": "2026-12-21",
    "ransomware": false,
-   "epss": 0.00601
+   "epss": 0.00642
   },
   {
    "cve": "CVE-2026-155112",
@@ -217,14 +187,40 @@
    "added": "2026-12-18",
    "due": "2026-12-21",
    "ransomware": false,
-   "epss": 0.03215
+   "epss": 0.03292
+  },
+  {
+   "cve": "CVE-2026-155111",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "name": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+   "added": "2026-12-18",
+   "due": "2026-12-21",
+   "ransomware": false,
+   "epss": 0.01771
+  },
+  {
+   "cve": "CVE-2026-146888",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "name": "Mitel MiCollab OS Command Injection Vulnerability",
+   "added": "2026-12-18",
+   "due": "2026-12-21",
+   "ransomware": false,
+   "epss": 0.0408
+  },
+  {
+   "cve": "CVE-2026-146879",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "name": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+   "added": "2026-12-18",
+   "due": "2026-12-21",
+   "ransomware": false,
+   "epss": 0.01572
   }
  ],
  "history": [
-  {
-   "date": "2026-11-21",
-   "count": 0
-  },
   {
    "date": "2026-11-22",
    "count": 0
@@ -340,9 +336,13 @@
   {
    "date": "2026-12-20",
    "count": 0
+  },
+  {
+   "date": "2026-12-21",
+   "count": 0
   }
  ],
  "notes": [],
- "digestUrl": "https://github.com/WooShied/threat-feed/blob/main/digests/2026/12/2026-12-20.md",
+ "digestUrl": "https://github.com/WooShied/threat-feed/blob/main/digests/2026/12/2026-12-21.md",
  "repoUrl": "https://github.com/WooShied/threat-feed"
 }
