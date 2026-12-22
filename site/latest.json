@@ -1,13 +1,54 @@
 {
  "schema": 1,
- "date": "2026-12-21",
- "generated": "2026-12-21T22:03:12+00:00",
- "catalogVersion": "2026.12.18",
- "total": 1863,
+ "date": "2026-12-22",
+ "generated": "2026-12-22T20:25:21+00:00",
+ "catalogVersion": "2026.12.22",
+ "total": 1865,
  "ransomware": 366,
  "epssOk": true,
- "new": [],
+ "new": [
+  {
+   "cve": "CVE-2026-138442",
+   "vendor": "ServiceNow",
+   "product": "ServiceNow AI Platform",
+   "name": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+   "added": "2026-12-22",
+   "due": "2026-12-25",
+   "ransomware": false,
+   "epss": 0.01582
+  },
+  {
+   "cve": "CVE-2026-145459",
+   "vendor": "Apple",
+   "product": "iOS and iPadOS",
+   "name": "Apple iOS and iPadOS SQL Injection Vulnerability",
+   "added": "2026-12-22",
+   "due": "2026-12-25",
+   "ransomware": false,
+   "epss": 0.00355
+  }
+ ],
  "recent": [
+  {
+   "cve": "CVE-2026-145459",
+   "vendor": "Apple",
+   "product": "iOS and iPadOS",
+   "name": "Apple iOS and iPadOS SQL Injection Vulnerability",
+   "added": "2026-12-22",
+   "due": "2026-12-25",
+   "ransomware": false,
+   "epss": 0.00355
+  },
+  {
+   "cve": "CVE-2026-138442",
+   "vendor": "ServiceNow",
+   "product": "ServiceNow AI Platform",
+   "name": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+   "added": "2026-12-22",
+   "due": "2026-12-25",
+   "ransomware": false,
+   "epss": 0.01582
+  },
   {
    "cve": "CVE-2026-155117",
    "vendor": "Mitel",
@@ -16,7 +57,7 @@
    "added": "2026-12-18",
    "due": "2026-12-21",
    "ransomware": false,
-   "epss": 0.00642
+   "epss": 0.0057
   },
   {
    "cve": "CVE-2026-155112",
@@ -26,7 +67,7 @@
    "added": "2026-12-18",
    "due": "2026-12-21",
    "ransomware": false,
-   "epss": 0.03292
+   "epss": 0.03128
   },
   {
    "cve": "CVE-2026-155111",
@@ -36,84 +77,64 @@
    "added": "2026-12-18",
    "due": "2026-12-21",
    "ransomware": false,
-   "epss": 0.01771
-  },
-  {
-   "cve": "CVE-2026-152079",
-   "vendor": "Acronis",
-   "product": "Acronis Backup",
-   "name": "Acronis Backup OS Command Injection Vulnerability",
-   "added": "2026-12-18",
-   "due": "2027-01-01",
-   "ransomware": false,
-   "epss": 0.03502
-  },
-  {
-   "cve": "CVE-2026-152070",
-   "vendor": "Acronis",
-   "product": "Acronis Backup",
-   "name": "Acronis Backup Improper Authorization Vulnerability",
-   "added": "2026-12-18",
-   "due": "2027-01-01",
-   "ransomware": false,
-   "epss": 0.01124
+   "epss": 0.01739
   }
  ],
  "movers": [
   {
-   "cve": "CVE-2026-142119",
-   "vendor": "ONLYOFFICE",
-   "product": "Workspace",
-   "name": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
-   "added": "2026-12-15",
-   "due": "2026-12-18",
+   "cve": "CVE-2026-120705",
+   "vendor": "OSGeo",
+   "product": "GeoServer",
+   "name": "OSGeo GeoServer XML Injection Vulnerability",
+   "added": "2026-11-27",
+   "due": "2026-11-30",
    "ransomware": false,
-   "epss": 0.34091,
-   "delta": 0.01655
+   "epss": 0.71814,
+   "delta": 0.32128
   },
   {
-   "cve": "CVE-2026-146888",
+   "cve": "CVE-2019-1003029",
+   "vendor": "Jenkins",
+   "product": "Script Security Plugin",
+   "name": "Jenkins Script Security Plugin Sandbox Bypass Vulnerability",
+   "added": "2022-04-25",
+   "due": "2022-05-16",
+   "ransomware": false,
+   "epss": 0.96727,
+   "delta": 0.22287
+  },
+  {
+   "cve": "CVE-2026-20045",
+   "vendor": "Cisco",
+   "product": "Unified Communications Manager",
+   "name": "Cisco Unified Communications Products Code Injection Vulnerability",
+   "added": "2026-01-21",
+   "due": "2026-02-11",
+   "ransomware": false,
+   "epss": 0.54877,
+   "delta": 0.0123
+  },
+  {
+   "cve": "CVE-2018-8373",
+   "vendor": "Microsoft",
+   "product": "Internet Explorer Scripting Engine",
+   "name": "Microsoft Scripting Engine Memory Corruption Vulnerability",
+   "added": "2022-03-25",
+   "due": "2022-04-15",
+   "ransomware": false,
+   "epss": 0.62318,
+   "delta": 0.00548
+  },
+  {
+   "cve": "CVE-2026-146868",
    "vendor": "Mitel",
-   "product": "MiCollab",
-   "name": "Mitel MiCollab OS Command Injection Vulnerability",
+   "product": "MiCollab and MiVoice",
+   "name": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
    "added": "2026-12-18",
    "due": "2026-12-21",
    "ransomware": false,
-   "epss": 0.0408,
-   "delta": 0.01012
-  },
-  {
-   "cve": "CVE-2018-8611",
-   "vendor": "Microsoft",
-   "product": "Windows",
-   "name": "Microsoft Windows Kernel Privilege Escalation Vulnerability",
-   "added": "2022-05-24",
-   "due": "2022-06-14",
-   "ransomware": false,
-   "epss": 0.05099,
-   "delta": 0.00903
-  },
-  {
-   "cve": "CVE-2026-21962",
-   "vendor": "Oracle",
-   "product": "HTTP Server and Oracle Weblogic Server Proxy Plug-in",
-   "name": "Oracle HTTP Server and Oracle Weblogic Server Proxy Plug-in Improper Access Control Vulnerability",
-   "added": "2026-08-24",
-   "due": "2026-08-27",
-   "ransomware": false,
-   "epss": 0.7504,
-   "delta": 0.00758
-  },
-  {
-   "cve": "CVE-2026-49869",
-   "vendor": "Kestra",
-   "product": "Kestra OSS",
-   "name": "Kestra OSS OS Command Injection Vulnerability",
-   "added": "2026-09-02",
-   "due": "2026-09-05",
-   "ransomware": false,
-   "epss": 0.50346,
-   "delta": 0.00659
+   "epss": 0.02451,
+   "delta": 0.00356
   }
  ],
  "top": [
@@ -170,61 +191,57 @@
  ],
  "due": [
   {
-   "cve": "CVE-2026-155117",
-   "vendor": "Mitel",
-   "product": "MiCollab",
-   "name": "Mitel MiCollab Untrusted Search Path Vulnerability",
-   "added": "2026-12-18",
-   "due": "2026-12-21",
+   "cve": "CVE-2026-23871",
+   "vendor": "Meta Platforms",
+   "product": "WhatsApp",
+   "name": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
+   "added": "2026-12-09",
+   "due": "2026-12-23",
    "ransomware": false,
-   "epss": 0.00642
+   "epss": 0.02656
   },
   {
-   "cve": "CVE-2026-155112",
-   "vendor": "Mitel",
-   "product": "MiCollab",
-   "name": "Mitel MiCollab OS Command Injection Vulnerability",
-   "added": "2026-12-18",
-   "due": "2026-12-21",
+   "cve": "CVE-2026-144435",
+   "vendor": "F5",
+   "product": "AI Guardrails and Red Team",
+   "name": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
+   "added": "2026-12-09",
+   "due": "2026-12-23",
    "ransomware": false,
-   "epss": 0.03292
+   "epss": 0.05105
   },
   {
-   "cve": "CVE-2026-155111",
-   "vendor": "Mitel",
-   "product": "MiCollab",
-   "name": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
-   "added": "2026-12-18",
-   "due": "2026-12-21",
+   "cve": "CVE-2026-0342",
+   "vendor": "Palo Alto Networks",
+   "product": "PAN-OS",
+   "name": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
+   "added": "2026-12-10",
+   "due": "2026-12-24",
    "ransomware": false,
-   "epss": 0.01771
+   "epss": 0.04342
   },
   {
-   "cve": "CVE-2026-146888",
-   "vendor": "Mitel",
-   "product": "MiCollab",
-   "name": "Mitel MiCollab OS Command Injection Vulnerability",
-   "added": "2026-12-18",
-   "due": "2026-12-21",
+   "cve": "CVE-2026-138442",
+   "vendor": "ServiceNow",
+   "product": "ServiceNow AI Platform",
+   "name": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+   "added": "2026-12-22",
+   "due": "2026-12-25",
    "ransomware": false,
-   "epss": 0.0408
+   "epss": 0.01582
   },
   {
-   "cve": "CVE-2026-146879",
-   "vendor": "Mitel",
-   "product": "MiCollab",
-   "name": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
-   "added": "2026-12-18",
-   "due": "2026-12-21",
+   "cve": "CVE-2026-145459",
+   "vendor": "Apple",
+   "product": "iOS and iPadOS",
+   "name": "Apple iOS and iPadOS SQL Injection Vulnerability",
+   "added": "2026-12-22",
+   "due": "2026-12-25",
    "ransomware": false,
-   "epss": 0.01572
+   "epss": 0.00355
   }
  ],
  "history": [
-  {
-   "date": "2026-11-22",
-   "count": 0
-  },
   {
    "date": "2026-11-23",
    "count": 2
@@ -340,9 +357,13 @@
   {
    "date": "2026-12-21",
    "count": 0
+  },
+  {
+   "date": "2026-12-22",
+   "count": 2
   }
  ],
  "notes": [],
- "digestUrl": "https://github.com/WooShied/threat-feed/blob/main/digests/2026/12/2026-12-21.md",
+ "digestUrl": "https://github.com/WooShied/threat-feed/blob/main/digests/2026/12/2026-12-22.md",
  "repoUrl": "https://github.com/WooShied/threat-feed"
 }
