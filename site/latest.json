@@ -1,53 +1,12 @@
 {
  "schema": 1,
- "date": "2026-12-23",
- "generated": "2026-12-23T19:56:34+00:00",
+ "date": "2026-12-24",
+ "generated": "2026-12-24T19:57:57+00:00",
  "catalogVersion": "2026.12.23",
  "total": 1869,
  "ransomware": 366,
  "epssOk": true,
- "new": [
-  {
-   "cve": "CVE-2026-125615",
-   "vendor": "Six Apart",
-   "product": "Movable Type",
-   "name": "Six Apart Movable Type OS Command Injection Vulnerability",
-   "added": "2026-12-23",
-   "due": "2026-12-26",
-   "ransomware": false,
-   "epss": 0.26413
-  },
-  {
-   "cve": "CVE-2026-156441",
-   "vendor": "Quantum",
-   "product": "CatDV",
-   "name": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
-   "added": "2026-12-23",
-   "due": "2026-12-26",
-   "ransomware": false,
-   "epss": 0.00817
-  },
-  {
-   "cve": "CVE-2026-144980",
-   "vendor": "Six Apart",
-   "product": "Movable Type",
-   "name": "Six Apart Movable Type Observable Discrepancy Vulnerability",
-   "added": "2026-12-23",
-   "due": "2026-12-26",
-   "ransomware": false,
-   "epss": 0.00759
-  },
-  {
-   "cve": "CVE-2026-156442",
-   "vendor": "Quantum",
-   "product": "CatDV",
-   "name": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
-   "added": "2026-12-23",
-   "due": "2026-12-26",
-   "ransomware": false,
-   "epss": 0.00457
-  }
- ],
+ "new": [],
  "recent": [
   {
    "cve": "CVE-2026-156442",
@@ -57,7 +16,7 @@
    "added": "2026-12-23",
    "due": "2026-12-26",
    "ransomware": false,
-   "epss": 0.00457
+   "epss": 0.00868
   },
   {
    "cve": "CVE-2026-156441",
@@ -67,7 +26,7 @@
    "added": "2026-12-23",
    "due": "2026-12-26",
    "ransomware": false,
-   "epss": 0.00817
+   "epss": 0.01404
   },
   {
    "cve": "CVE-2026-144980",
@@ -77,7 +36,7 @@
    "added": "2026-12-23",
    "due": "2026-12-26",
    "ransomware": false,
-   "epss": 0.00759
+   "epss": 0.01172
   },
   {
    "cve": "CVE-2026-125615",
@@ -87,7 +46,7 @@
    "added": "2026-12-23",
    "due": "2026-12-26",
    "ransomware": false,
-   "epss": 0.26413
+   "epss": 0.74634
   },
   {
    "cve": "CVE-2026-145459",
@@ -102,59 +61,59 @@
  ],
  "movers": [
   {
-   "cve": "CVE-2009-1862",
-   "vendor": "Adobe",
-   "product": "Acrobat and Reader, Flash Player",
-   "name": "Adobe Acrobat and Reader, Flash Player Unspecified Vulnerability",
-   "added": "2022-06-08",
-   "due": "2022-06-22",
+   "cve": "CVE-2026-125615",
+   "vendor": "Six Apart",
+   "product": "Movable Type",
+   "name": "Six Apart Movable Type OS Command Injection Vulnerability",
+   "added": "2026-12-23",
+   "due": "2026-12-26",
    "ransomware": false,
-   "epss": 0.24042,
-   "delta": 0.02844
+   "epss": 0.74634,
+   "delta": 0.48221
   },
   {
-   "cve": "CVE-2026-138442",
-   "vendor": "ServiceNow",
-   "product": "ServiceNow AI Platform",
-   "name": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
-   "added": "2026-12-22",
-   "due": "2026-12-25",
+   "cve": "CVE-2026-154269",
+   "vendor": "Drupal",
+   "product": "Core",
+   "name": "Drupal Core Missing Authorization Vulnerability",
+   "added": "2026-12-17",
+   "due": "2026-12-20",
    "ransomware": false,
-   "epss": 0.02836,
-   "delta": 0.01254
+   "epss": 0.11303,
+   "delta": 0.09616
   },
   {
-   "cve": "CVE-2025-20337",
-   "vendor": "Cisco",
-   "product": "Identity Services Engine",
-   "name": "Cisco Identity Services Engine Injection Vulnerability",
-   "added": "2025-07-28",
-   "due": "2025-08-18",
+   "cve": "CVE-2026-6973",
+   "vendor": "Ivanti",
+   "product": "Endpoint Manager Mobile (EPMM)",
+   "name": "Ivanti Endpoint Manager Mobile (EPMM) Improper Input Validation Vulnerability",
+   "added": "2026-05-07",
+   "due": "2026-05-10",
    "ransomware": false,
-   "epss": 0.75358,
-   "delta": 0.01053
+   "epss": 0.35606,
+   "delta": 0.00643
   },
   {
-   "cve": "CVE-2019-7238",
-   "vendor": "Sonatype",
-   "product": "Nexus Repository Manager",
-   "name": "Sonatype Nexus Repository Manager Incorrect Access Control Vulnerability",
-   "added": "2021-12-10",
-   "due": "2022-06-10",
+   "cve": "CVE-2026-156441",
+   "vendor": "Quantum",
+   "product": "CatDV",
+   "name": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+   "added": "2026-12-23",
+   "due": "2026-12-26",
    "ransomware": false,
-   "epss": 0.77146,
-   "delta": 0.00517
+   "epss": 0.01404,
+   "delta": 0.00587
   },
   {
-   "cve": "CVE-2025-64446",
-   "vendor": "Fortinet",
-   "product": "FortiWeb",
-   "name": "Fortinet FortiWeb Path Traversal Vulnerability",
-   "added": "2025-11-14",
-   "due": "2025-11-21",
+   "cve": "CVE-2025-25181",
+   "vendor": "Advantive",
+   "product": "VeraCore",
+   "name": "Advantive VeraCore SQL Injection Vulnerability",
+   "added": "2025-03-10",
+   "due": "2025-03-31",
    "ransomware": false,
-   "epss": 0.9241,
-   "delta": 0.00411
+   "epss": 0.94063,
+   "delta": 0.00469
   }
  ],
  "top": [
@@ -211,26 +170,6 @@
  ],
  "due": [
   {
-   "cve": "CVE-2026-23871",
-   "vendor": "Meta Platforms",
-   "product": "WhatsApp",
-   "name": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
-   "added": "2026-12-09",
-   "due": "2026-12-23",
-   "ransomware": false,
-   "epss": 0.02656
-  },
-  {
-   "cve": "CVE-2026-144435",
-   "vendor": "F5",
-   "product": "AI Guardrails and Red Team",
-   "name": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
-   "added": "2026-12-09",
-   "due": "2026-12-23",
-   "ransomware": false,
-   "epss": 0.05105
-  },
-  {
    "cve": "CVE-2026-0342",
    "vendor": "Palo Alto Networks",
    "product": "PAN-OS",
@@ -259,13 +198,29 @@
    "due": "2026-12-25",
    "ransomware": false,
    "epss": 0.02836
+  },
+  {
+   "cve": "CVE-2026-156442",
+   "vendor": "Quantum",
+   "product": "CatDV",
+   "name": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+   "added": "2026-12-23",
+   "due": "2026-12-26",
+   "ransomware": false,
+   "epss": 0.00868
+  },
+  {
+   "cve": "CVE-2026-156441",
+   "vendor": "Quantum",
+   "product": "CatDV",
+   "name": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+   "added": "2026-12-23",
+   "due": "2026-12-26",
+   "ransomware": false,
+   "epss": 0.01404
   }
  ],
  "history": [
-  {
-   "date": "2026-11-24",
-   "count": 3
-  },
   {
    "date": "2026-11-25",
    "count": 10
@@ -381,9 +336,13 @@
   {
    "date": "2026-12-23",
    "count": 4
+  },
+  {
+   "date": "2026-12-24",
+   "count": 0
   }
  ],
  "notes": [],
- "digestUrl": "https://github.com/WooShied/threat-feed/blob/main/digests/2026/12/2026-12-23.md",
+ "digestUrl": "https://github.com/WooShied/threat-feed/blob/main/digests/2026/12/2026-12-24.md",
  "repoUrl": "https://github.com/WooShied/threat-feed"
 }
