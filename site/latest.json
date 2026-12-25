@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "date": "2026-12-24",
- "generated": "2026-12-24T19:57:57+00:00",
+ "date": "2026-12-25",
+ "generated": "2026-12-25T19:48:19+00:00",
  "catalogVersion": "2026.12.23",
  "total": 1869,
  "ransomware": 366,
@@ -16,7 +16,7 @@
    "added": "2026-12-23",
    "due": "2026-12-26",
    "ransomware": false,
-   "epss": 0.00868
+   "epss": 0.01143
   },
   {
    "cve": "CVE-2026-156441",
@@ -26,7 +26,7 @@
    "added": "2026-12-23",
    "due": "2026-12-26",
    "ransomware": false,
-   "epss": 0.01404
+   "epss": 0.01624
   },
   {
    "cve": "CVE-2026-144980",
@@ -36,7 +36,7 @@
    "added": "2026-12-23",
    "due": "2026-12-26",
    "ransomware": false,
-   "epss": 0.01172
+   "epss": 0.01298
   },
   {
    "cve": "CVE-2026-125615",
@@ -46,7 +46,7 @@
    "added": "2026-12-23",
    "due": "2026-12-26",
    "ransomware": false,
-   "epss": 0.74634
+   "epss": 0.8246
   },
   {
    "cve": "CVE-2026-145459",
@@ -56,7 +56,7 @@
    "added": "2026-12-22",
    "due": "2026-12-25",
    "ransomware": false,
-   "epss": 0.00574
+   "epss": 0.01835
   }
  ],
  "movers": [
@@ -68,52 +68,52 @@
    "added": "2026-12-23",
    "due": "2026-12-26",
    "ransomware": false,
-   "epss": 0.74634,
-   "delta": 0.48221
+   "epss": 0.8246,
+   "delta": 0.07826
   },
   {
-   "cve": "CVE-2026-154269",
-   "vendor": "Drupal",
-   "product": "Core",
-   "name": "Drupal Core Missing Authorization Vulnerability",
+   "cve": "CVE-2026-131524",
+   "vendor": "Cisco",
+   "product": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
+   "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-19",
+   "ransomware": false,
+   "epss": 0.15465,
+   "delta": 0.05616
+  },
+  {
+   "cve": "CVE-2026-151754",
+   "vendor": "Barracuda Networks",
+   "product": "Email Security Gateway (ESG)",
+   "name": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
    "added": "2026-12-17",
    "due": "2026-12-20",
    "ransomware": false,
-   "epss": 0.11303,
-   "delta": 0.09616
+   "epss": 0.07256,
+   "delta": 0.04472
   },
   {
-   "cve": "CVE-2026-6973",
-   "vendor": "Ivanti",
-   "product": "Endpoint Manager Mobile (EPMM)",
-   "name": "Ivanti Endpoint Manager Mobile (EPMM) Improper Input Validation Vulnerability",
-   "added": "2026-05-07",
-   "due": "2026-05-10",
+   "cve": "CVE-2026-145459",
+   "vendor": "Apple",
+   "product": "iOS and iPadOS",
+   "name": "Apple iOS and iPadOS SQL Injection Vulnerability",
+   "added": "2026-12-22",
+   "due": "2026-12-25",
    "ransomware": false,
-   "epss": 0.35606,
-   "delta": 0.00643
+   "epss": 0.01835,
+   "delta": 0.01261
   },
   {
-   "cve": "CVE-2026-156441",
-   "vendor": "Quantum",
-   "product": "CatDV",
-   "name": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
-   "added": "2026-12-23",
-   "due": "2026-12-26",
+   "cve": "CVE-2026-136858",
+   "vendor": "JetBrains",
+   "product": "TeamCity",
+   "name": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
+   "added": "2026-12-10",
+   "due": "2026-12-13",
    "ransomware": false,
-   "epss": 0.01404,
-   "delta": 0.00587
-  },
-  {
-   "cve": "CVE-2025-25181",
-   "vendor": "Advantive",
-   "product": "VeraCore",
-   "name": "Advantive VeraCore SQL Injection Vulnerability",
-   "added": "2025-03-10",
-   "due": "2025-03-31",
-   "ransomware": false,
-   "epss": 0.94063,
-   "delta": 0.00469
+   "epss": 0.69528,
+   "delta": 0.01028
   }
  ],
  "top": [
@@ -170,16 +170,6 @@
  ],
  "due": [
   {
-   "cve": "CVE-2026-0342",
-   "vendor": "Palo Alto Networks",
-   "product": "PAN-OS",
-   "name": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
-   "added": "2026-12-10",
-   "due": "2026-12-24",
-   "ransomware": false,
-   "epss": 0.04342
-  },
-  {
    "cve": "CVE-2026-145459",
    "vendor": "Apple",
    "product": "iOS and iPadOS",
@@ -187,7 +177,7 @@
    "added": "2026-12-22",
    "due": "2026-12-25",
    "ransomware": false,
-   "epss": 0.00574
+   "epss": 0.01835
   },
   {
    "cve": "CVE-2026-138442",
@@ -197,7 +187,7 @@
    "added": "2026-12-22",
    "due": "2026-12-25",
    "ransomware": false,
-   "epss": 0.02836
+   "epss": 0.03128
   },
   {
    "cve": "CVE-2026-156442",
@@ -207,7 +197,7 @@
    "added": "2026-12-23",
    "due": "2026-12-26",
    "ransomware": false,
-   "epss": 0.00868
+   "epss": 0.01143
   },
   {
    "cve": "CVE-2026-156441",
@@ -217,14 +207,20 @@
    "added": "2026-12-23",
    "due": "2026-12-26",
    "ransomware": false,
-   "epss": 0.01404
+   "epss": 0.01624
+  },
+  {
+   "cve": "CVE-2026-144980",
+   "vendor": "Six Apart",
+   "product": "Movable Type",
+   "name": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+   "added": "2026-12-23",
+   "due": "2026-12-26",
+   "ransomware": false,
+   "epss": 0.01298
   }
  ],
  "history": [
-  {
-   "date": "2026-11-25",
-   "count": 10
-  },
   {
    "date": "2026-11-26",
    "count": 0
@@ -340,9 +336,13 @@
   {
    "date": "2026-12-24",
    "count": 0
+  },
+  {
+   "date": "2026-12-25",
+   "count": 0
   }
  ],
  "notes": [],
- "digestUrl": "https://github.com/WooShied/threat-feed/blob/main/digests/2026/12/2026-12-24.md",
+ "digestUrl": "https://github.com/WooShied/threat-feed/blob/main/digests/2026/12/2026-12-25.md",
  "repoUrl": "https://github.com/WooShied/threat-feed"
 }
