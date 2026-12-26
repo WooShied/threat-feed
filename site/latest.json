@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "date": "2026-12-25",
- "generated": "2026-12-25T19:48:19+00:00",
+ "date": "2026-12-26",
+ "generated": "2026-12-26T18:50:26+00:00",
  "catalogVersion": "2026.12.23",
  "total": 1869,
  "ransomware": 366,
@@ -61,59 +61,59 @@
  ],
  "movers": [
   {
-   "cve": "CVE-2026-125615",
-   "vendor": "Six Apart",
-   "product": "Movable Type",
-   "name": "Six Apart Movable Type OS Command Injection Vulnerability",
-   "added": "2026-12-23",
-   "due": "2026-12-26",
+   "cve": "CVE-2026-123890",
+   "vendor": "Broadcom",
+   "product": "VMware vCenter",
+   "name": "VMWare vCenter Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "added": "2026-11-20",
+   "due": "2026-11-23",
    "ransomware": false,
-   "epss": 0.8246,
-   "delta": 0.07826
+   "epss": 0.74637,
+   "delta": 0.60849
   },
   {
-   "cve": "CVE-2026-131524",
-   "vendor": "Cisco",
-   "product": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
-   "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
+   "cve": "CVE-2024-37152",
+   "vendor": "Argo Project",
+   "product": "Argo CD",
+   "name": "Argo Project Argo CD Improper Authentication Vulnerability",
    "added": "2026-12-16",
    "due": "2026-12-19",
    "ransomware": false,
-   "epss": 0.15465,
-   "delta": 0.05616
+   "epss": 0.80107,
+   "delta": 0.60096
   },
   {
-   "cve": "CVE-2026-151754",
-   "vendor": "Barracuda Networks",
-   "product": "Email Security Gateway (ESG)",
-   "name": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
-   "added": "2026-12-17",
-   "due": "2026-12-20",
-   "ransomware": false,
-   "epss": 0.07256,
-   "delta": 0.04472
+   "cve": "CVE-2019-1579",
+   "vendor": "Palo Alto Networks",
+   "product": "PAN-OS",
+   "name": "Palo Alto Networks PAN-OS Remote Code Execution Vulnerability",
+   "added": "2022-01-10",
+   "due": "2022-07-10",
+   "ransomware": true,
+   "epss": 0.70269,
+   "delta": 0.2611
   },
   {
-   "cve": "CVE-2026-145459",
-   "vendor": "Apple",
-   "product": "iOS and iPadOS",
-   "name": "Apple iOS and iPadOS SQL Injection Vulnerability",
-   "added": "2026-12-22",
-   "due": "2026-12-25",
-   "ransomware": false,
-   "epss": 0.01835,
-   "delta": 0.01261
+   "cve": "CVE-2024-40766",
+   "vendor": "SonicWall",
+   "product": "SonicOS",
+   "name": "SonicWall SonicOS Improper Access Control Vulnerability",
+   "added": "2024-09-09",
+   "due": "2024-09-30",
+   "ransomware": true,
+   "epss": 0.45335,
+   "delta": 0.23325
   },
   {
-   "cve": "CVE-2026-136858",
-   "vendor": "JetBrains",
-   "product": "TeamCity",
-   "name": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
-   "added": "2026-12-10",
-   "due": "2026-12-13",
+   "cve": "CVE-2020-1464",
+   "vendor": "Microsoft",
+   "product": "Windows",
+   "name": "Microsoft Windows Spoofing Vulnerability",
+   "added": "2021-11-03",
+   "due": "2022-05-03",
    "ransomware": false,
-   "epss": 0.69528,
-   "delta": 0.01028
+   "epss": 0.62617,
+   "delta": 0.22962
   }
  ],
  "top": [
@@ -170,26 +170,6 @@
  ],
  "due": [
   {
-   "cve": "CVE-2026-145459",
-   "vendor": "Apple",
-   "product": "iOS and iPadOS",
-   "name": "Apple iOS and iPadOS SQL Injection Vulnerability",
-   "added": "2026-12-22",
-   "due": "2026-12-25",
-   "ransomware": false,
-   "epss": 0.01835
-  },
-  {
-   "cve": "CVE-2026-138442",
-   "vendor": "ServiceNow",
-   "product": "ServiceNow AI Platform",
-   "name": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
-   "added": "2026-12-22",
-   "due": "2026-12-25",
-   "ransomware": false,
-   "epss": 0.03128
-  },
-  {
    "cve": "CVE-2026-156442",
    "vendor": "Quantum",
    "product": "CatDV",
@@ -218,13 +198,29 @@
    "due": "2026-12-26",
    "ransomware": false,
    "epss": 0.01298
+  },
+  {
+   "cve": "CVE-2026-125615",
+   "vendor": "Six Apart",
+   "product": "Movable Type",
+   "name": "Six Apart Movable Type OS Command Injection Vulnerability",
+   "added": "2026-12-23",
+   "due": "2026-12-26",
+   "ransomware": false,
+   "epss": 0.8246
+  },
+  {
+   "cve": "CVE-2025-54249",
+   "vendor": "Adobe",
+   "product": "Experience Manager",
+   "name": "Adobe Experience Manager Server-Side Request Forgery Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-30",
+   "ransomware": false,
+   "epss": 0.28867
   }
  ],
  "history": [
-  {
-   "date": "2026-11-26",
-   "count": 0
-  },
   {
    "date": "2026-11-27",
    "count": 3
@@ -340,9 +336,13 @@
   {
    "date": "2026-12-25",
    "count": 0
+  },
+  {
+   "date": "2026-12-26",
+   "count": 0
   }
  ],
  "notes": [],
- "digestUrl": "https://github.com/WooShied/threat-feed/blob/main/digests/2026/12/2026-12-25.md",
+ "digestUrl": "https://github.com/WooShied/threat-feed/blob/main/digests/2026/12/2026-12-26.md",
  "repoUrl": "https://github.com/WooShied/threat-feed"
 }
