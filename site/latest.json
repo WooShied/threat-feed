@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "date": "2026-12-26",
- "generated": "2026-12-26T18:50:26+00:00",
+ "date": "2026-12-27",
+ "generated": "2026-12-27T18:51:06+00:00",
  "catalogVersion": "2026.12.23",
  "total": 1869,
  "ransomware": 366,
@@ -61,59 +61,59 @@
  ],
  "movers": [
   {
-   "cve": "CVE-2026-123890",
-   "vendor": "Broadcom",
-   "product": "VMware vCenter",
-   "name": "VMWare vCenter Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-   "added": "2026-11-20",
-   "due": "2026-11-23",
+   "cve": "CVE-2025-20333",
+   "vendor": "Cisco",
+   "product": "Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense",
+   "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) and Secure Firewall Threat Defense (FTD) Buffer Overflow Vulnerability",
+   "added": "2025-09-25",
+   "due": "2025-09-26",
    "ransomware": false,
-   "epss": 0.74637,
-   "delta": 0.60849
+   "epss": 0.86631,
+   "delta": 0.14353
   },
   {
-   "cve": "CVE-2024-37152",
-   "vendor": "Argo Project",
-   "product": "Argo CD",
-   "name": "Argo Project Argo CD Improper Authentication Vulnerability",
+   "cve": "CVE-2025-20362",
+   "vendor": "Cisco",
+   "product": "Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense",
+   "name": "Cisco Secure Firewall Adaptive Security (ASA) Appliance and Secure Firewall Threat Defense (FTD) Missing Authorization Vulnerability",
+   "added": "2025-09-25",
+   "due": "2025-09-26",
+   "ransomware": false,
+   "epss": 0.94698,
+   "delta": 0.07835
+  },
+  {
+   "cve": "CVE-2025-23209",
+   "vendor": "Craft CMS",
+   "product": "Craft CMS",
+   "name": "Craft CMS Code Injection Vulnerability",
+   "added": "2025-02-20",
+   "due": "2025-03-13",
+   "ransomware": false,
+   "epss": 0.23539,
+   "delta": 0.01438
+  },
+  {
+   "cve": "CVE-2023-45648",
+   "vendor": "Apache",
+   "product": "Tomcat",
+   "name": "Apache Tomcat Improper Input Validation Vulnerability",
    "added": "2026-12-16",
    "due": "2026-12-19",
    "ransomware": false,
-   "epss": 0.80107,
-   "delta": 0.60096
+   "epss": 0.36562,
+   "delta": 0.01098
   },
   {
-   "cve": "CVE-2019-1579",
-   "vendor": "Palo Alto Networks",
-   "product": "PAN-OS",
-   "name": "Palo Alto Networks PAN-OS Remote Code Execution Vulnerability",
-   "added": "2022-01-10",
-   "due": "2022-07-10",
-   "ransomware": true,
-   "epss": 0.70269,
-   "delta": 0.2611
-  },
-  {
-   "cve": "CVE-2024-40766",
-   "vendor": "SonicWall",
-   "product": "SonicOS",
-   "name": "SonicWall SonicOS Improper Access Control Vulnerability",
-   "added": "2024-09-09",
-   "due": "2024-09-30",
-   "ransomware": true,
-   "epss": 0.45335,
-   "delta": 0.23325
-  },
-  {
-   "cve": "CVE-2020-1464",
-   "vendor": "Microsoft",
-   "product": "Windows",
-   "name": "Microsoft Windows Spoofing Vulnerability",
+   "cve": "CVE-2020-26919",
+   "vendor": "NETGEAR",
+   "product": "JGS516PE Devices",
+   "name": "Netgear JGS516PE Devices Missing Function Level Access Control Vulnerability",
    "added": "2021-11-03",
    "due": "2022-05-03",
    "ransomware": false,
-   "epss": 0.62617,
-   "delta": 0.22962
+   "epss": 0.57544,
+   "delta": 0.00349
   }
  ],
  "top": [
@@ -170,46 +170,6 @@
  ],
  "due": [
   {
-   "cve": "CVE-2026-156442",
-   "vendor": "Quantum",
-   "product": "CatDV",
-   "name": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
-   "added": "2026-12-23",
-   "due": "2026-12-26",
-   "ransomware": false,
-   "epss": 0.01143
-  },
-  {
-   "cve": "CVE-2026-156441",
-   "vendor": "Quantum",
-   "product": "CatDV",
-   "name": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
-   "added": "2026-12-23",
-   "due": "2026-12-26",
-   "ransomware": false,
-   "epss": 0.01624
-  },
-  {
-   "cve": "CVE-2026-144980",
-   "vendor": "Six Apart",
-   "product": "Movable Type",
-   "name": "Six Apart Movable Type Observable Discrepancy Vulnerability",
-   "added": "2026-12-23",
-   "due": "2026-12-26",
-   "ransomware": false,
-   "epss": 0.01298
-  },
-  {
-   "cve": "CVE-2026-125615",
-   "vendor": "Six Apart",
-   "product": "Movable Type",
-   "name": "Six Apart Movable Type OS Command Injection Vulnerability",
-   "added": "2026-12-23",
-   "due": "2026-12-26",
-   "ransomware": false,
-   "epss": 0.8246
-  },
-  {
    "cve": "CVE-2025-54249",
    "vendor": "Adobe",
    "product": "Experience Manager",
@@ -218,13 +178,49 @@
    "due": "2026-12-30",
    "ransomware": false,
    "epss": 0.28867
+  },
+  {
+   "cve": "CVE-2025-4123",
+   "vendor": "Grafana",
+   "product": "Grafana",
+   "name": "Grafana Cross-Site Scripting and Open Redirect Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-30",
+   "ransomware": false,
+   "epss": 0.9881
+  },
+  {
+   "cve": "CVE-2024-3157",
+   "vendor": "Google",
+   "product": "Chromium",
+   "name": "Google Chromium Out-of-Bounds Write Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-30",
+   "ransomware": false,
+   "epss": 0.01891
+  },
+  {
+   "cve": "CVE-2024-25608",
+   "vendor": "Liferay",
+   "product": "Portal and DXP",
+   "name": "Liferay Portal and DXP Open Redirect Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-30",
+   "ransomware": false,
+   "epss": 0.02058
+  },
+  {
+   "cve": "CVE-2026-152079",
+   "vendor": "Acronis",
+   "product": "Acronis Backup",
+   "name": "Acronis Backup OS Command Injection Vulnerability",
+   "added": "2026-12-18",
+   "due": "2027-01-01",
+   "ransomware": false,
+   "epss": 0.03171
   }
  ],
  "history": [
-  {
-   "date": "2026-11-27",
-   "count": 3
-  },
   {
    "date": "2026-11-28",
    "count": 0
@@ -340,9 +336,13 @@
   {
    "date": "2026-12-26",
    "count": 0
+  },
+  {
+   "date": "2026-12-27",
+   "count": 0
   }
  ],
  "notes": [],
- "digestUrl": "https://github.com/WooShied/threat-feed/blob/main/digests/2026/12/2026-12-26.md",
+ "digestUrl": "https://github.com/WooShied/threat-feed/blob/main/digests/2026/12/2026-12-27.md",
  "repoUrl": "https://github.com/WooShied/threat-feed"
 }
