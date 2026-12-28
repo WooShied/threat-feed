@@ -1,13 +1,74 @@
 {
  "schema": 1,
- "date": "2026-12-27",
- "generated": "2026-12-27T18:51:06+00:00",
- "catalogVersion": "2026.12.23",
- "total": 1869,
+ "date": "2026-12-28",
+ "generated": "2026-12-28T23:47:59+00:00",
+ "catalogVersion": "2026.12.28",
+ "total": 1872,
  "ransomware": 366,
  "epssOk": true,
- "new": [],
+ "new": [
+  {
+   "cve": "CVE-2026-139968",
+   "vendor": "Six Apart",
+   "product": "Movable Type",
+   "name": "Six Apart Movable Type Code Injection Vulnerability",
+   "added": "2026-12-28",
+   "due": "2026-12-31",
+   "ransomware": false,
+   "epss": 0.02231
+  },
+  {
+   "cve": "CVE-2026-152654",
+   "vendor": "SonicWall",
+   "product": "SMA1000 Appliances",
+   "name": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "added": "2026-12-28",
+   "due": "2026-12-31",
+   "ransomware": false,
+   "epss": 0.01991
+  },
+  {
+   "cve": "CVE-2026-155261",
+   "vendor": "Rocket Software",
+   "product": "Rocket Terminal Emulator",
+   "name": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+   "added": "2026-12-28",
+   "due": "2026-12-31",
+   "ransomware": false,
+   "epss": 0.00584
+  }
+ ],
  "recent": [
+  {
+   "cve": "CVE-2026-155261",
+   "vendor": "Rocket Software",
+   "product": "Rocket Terminal Emulator",
+   "name": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+   "added": "2026-12-28",
+   "due": "2026-12-31",
+   "ransomware": false,
+   "epss": 0.00584
+  },
+  {
+   "cve": "CVE-2026-152654",
+   "vendor": "SonicWall",
+   "product": "SMA1000 Appliances",
+   "name": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "added": "2026-12-28",
+   "due": "2026-12-31",
+   "ransomware": false,
+   "epss": 0.01991
+  },
+  {
+   "cve": "CVE-2026-139968",
+   "vendor": "Six Apart",
+   "product": "Movable Type",
+   "name": "Six Apart Movable Type Code Injection Vulnerability",
+   "added": "2026-12-28",
+   "due": "2026-12-31",
+   "ransomware": false,
+   "epss": 0.02231
+  },
   {
    "cve": "CVE-2026-156442",
    "vendor": "Quantum",
@@ -16,7 +77,7 @@
    "added": "2026-12-23",
    "due": "2026-12-26",
    "ransomware": false,
-   "epss": 0.01143
+   "epss": 0.02174
   },
   {
    "cve": "CVE-2026-156441",
@@ -26,94 +87,64 @@
    "added": "2026-12-23",
    "due": "2026-12-26",
    "ransomware": false,
-   "epss": 0.01624
-  },
-  {
-   "cve": "CVE-2026-144980",
-   "vendor": "Six Apart",
-   "product": "Movable Type",
-   "name": "Six Apart Movable Type Observable Discrepancy Vulnerability",
-   "added": "2026-12-23",
-   "due": "2026-12-26",
-   "ransomware": false,
-   "epss": 0.01298
-  },
-  {
-   "cve": "CVE-2026-125615",
-   "vendor": "Six Apart",
-   "product": "Movable Type",
-   "name": "Six Apart Movable Type OS Command Injection Vulnerability",
-   "added": "2026-12-23",
-   "due": "2026-12-26",
-   "ransomware": false,
-   "epss": 0.8246
-  },
-  {
-   "cve": "CVE-2026-145459",
-   "vendor": "Apple",
-   "product": "iOS and iPadOS",
-   "name": "Apple iOS and iPadOS SQL Injection Vulnerability",
-   "added": "2026-12-22",
-   "due": "2026-12-25",
-   "ransomware": false,
-   "epss": 0.01835
+   "epss": 0.03033
   }
  ],
  "movers": [
   {
-   "cve": "CVE-2025-20333",
-   "vendor": "Cisco",
-   "product": "Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense",
-   "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) and Secure Firewall Threat Defense (FTD) Buffer Overflow Vulnerability",
-   "added": "2025-09-25",
-   "due": "2025-09-26",
+   "cve": "CVE-2025-64328",
+   "vendor": "Sangoma",
+   "product": "FreePBX",
+   "name": "Sangoma FreePBX OS Command Injection Vulnerability",
+   "added": "2026-02-03",
+   "due": "2026-02-24",
    "ransomware": false,
-   "epss": 0.86631,
-   "delta": 0.14353
+   "epss": 0.95941,
+   "delta": 0.08177
   },
   {
-   "cve": "CVE-2025-20362",
-   "vendor": "Cisco",
-   "product": "Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense",
-   "name": "Cisco Secure Firewall Adaptive Security (ASA) Appliance and Secure Firewall Threat Defense (FTD) Missing Authorization Vulnerability",
-   "added": "2025-09-25",
-   "due": "2025-09-26",
+   "cve": "CVE-2026-156441",
+   "vendor": "Quantum",
+   "product": "CatDV",
+   "name": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+   "added": "2026-12-23",
+   "due": "2026-12-26",
    "ransomware": false,
-   "epss": 0.94698,
-   "delta": 0.07835
+   "epss": 0.03033,
+   "delta": 0.01409
   },
   {
-   "cve": "CVE-2025-23209",
-   "vendor": "Craft CMS",
-   "product": "Craft CMS",
-   "name": "Craft CMS Code Injection Vulnerability",
-   "added": "2025-02-20",
-   "due": "2025-03-13",
+   "cve": "CVE-2026-156442",
+   "vendor": "Quantum",
+   "product": "CatDV",
+   "name": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+   "added": "2026-12-23",
+   "due": "2026-12-26",
    "ransomware": false,
-   "epss": 0.23539,
-   "delta": 0.01438
+   "epss": 0.02174,
+   "delta": 0.01031
   },
   {
-   "cve": "CVE-2023-45648",
-   "vendor": "Apache",
-   "product": "Tomcat",
-   "name": "Apache Tomcat Improper Input Validation Vulnerability",
-   "added": "2026-12-16",
-   "due": "2026-12-19",
+   "cve": "CVE-2026-24858",
+   "vendor": "Fortinet",
+   "product": "Multiple Products",
+   "name": "Fortinet Multiple Products Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "added": "2026-01-27",
+   "due": "2026-01-30",
    "ransomware": false,
-   "epss": 0.36562,
-   "delta": 0.01098
+   "epss": 0.87095,
+   "delta": 0.00503
   },
   {
-   "cve": "CVE-2020-26919",
-   "vendor": "NETGEAR",
-   "product": "JGS516PE Devices",
-   "name": "Netgear JGS516PE Devices Missing Function Level Access Control Vulnerability",
-   "added": "2021-11-03",
-   "due": "2022-05-03",
+   "cve": "CVE-2023-28205",
+   "vendor": "Apple",
+   "product": "Multiple Products",
+   "name": "Apple Multiple Products WebKit Use-After-Free Vulnerability",
+   "added": "2023-04-10",
+   "due": "2023-05-01",
    "ransomware": false,
-   "epss": 0.57544,
-   "delta": 0.00349
+   "epss": 0.28261,
+   "delta": 0.00339
   }
  ],
  "top": [
@@ -210,21 +241,17 @@
    "epss": 0.02058
   },
   {
-   "cve": "CVE-2026-152079",
-   "vendor": "Acronis",
-   "product": "Acronis Backup",
-   "name": "Acronis Backup OS Command Injection Vulnerability",
-   "added": "2026-12-18",
-   "due": "2027-01-01",
+   "cve": "CVE-2026-152654",
+   "vendor": "SonicWall",
+   "product": "SMA1000 Appliances",
+   "name": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "added": "2026-12-28",
+   "due": "2026-12-31",
    "ransomware": false,
-   "epss": 0.03171
+   "epss": 0.01991
   }
  ],
  "history": [
-  {
-   "date": "2026-11-28",
-   "count": 0
-  },
   {
    "date": "2026-11-29",
    "count": 0
@@ -340,9 +367,13 @@
   {
    "date": "2026-12-27",
    "count": 0
+  },
+  {
+   "date": "2026-12-28",
+   "count": 3
   }
  ],
  "notes": [],
- "digestUrl": "https://github.com/WooShied/threat-feed/blob/main/digests/2026/12/2026-12-27.md",
+ "digestUrl": "https://github.com/WooShied/threat-feed/blob/main/digests/2026/12/2026-12-28.md",
  "repoUrl": "https://github.com/WooShied/threat-feed"
 }
