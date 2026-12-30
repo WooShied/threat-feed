@@ -1,64 +1,146 @@
 {
  "schema": 1,
- "date": "2026-12-29",
- "generated": "2026-12-29T21:10:57+00:00",
- "catalogVersion": "2026.12.29",
- "total": 1876,
+ "date": "2026-12-30",
+ "generated": "2026-12-30T20:45:29+00:00",
+ "catalogVersion": "2026.12.30",
+ "total": 1884,
  "ransomware": 366,
  "epssOk": true,
  "new": [
   {
-   "cve": "CVE-2020-15175",
-   "vendor": "GLPI Project / Teclib",
-   "product": "GLPI",
-   "name": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
-   "added": "2026-12-29",
-   "due": "2027-01-01",
+   "cve": "CVE-2026-160619",
+   "vendor": "PaperCut",
+   "product": "MF",
+   "name": "PaperCut MF Deserialization of Untrusted Data Vulnerability",
+   "added": "2026-12-30",
+   "due": "2027-01-02",
    "ransomware": false,
-   "epss": 0.69859
+   "epss": 0.01479
   },
   {
-   "cve": "CVE-2026-161211",
-   "vendor": "Validator",
-   "product": "Nu.Validator",
-   "name": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
-   "added": "2026-12-29",
-   "due": "2027-01-01",
+   "cve": "CVE-2026-149566",
+   "vendor": "Broadcom",
+   "product": "VMware vCenter",
+   "name": "Broadcom VMware vCenter OS Command Injection Vulnerability",
+   "added": "2026-12-30",
+   "due": "2027-01-02",
    "ransomware": false,
-   "epss": 0.02955
+   "epss": 0.01263
   },
   {
-   "cve": "CVE-2026-52728",
-   "vendor": "pluginsGLPI",
-   "product": "GenericObject",
-   "name": "pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
-   "added": "2026-12-29",
-   "due": "2027-01-01",
+   "cve": "CVE-2026-107101",
+   "vendor": "Trellix",
+   "product": "Trellix HX Console",
+   "name": "Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
+   "added": "2026-12-30",
+   "due": "2027-01-02",
    "ransomware": false,
-   "epss": 0.00685
+   "epss": 0.00808
   },
   {
-   "cve": "CVE-2026-149358",
-   "vendor": "CAREL",
-   "product": "boss Supervisors",
-   "name": "CAREL boss Supervisors Use of Weak Credentials Vulnerability",
-   "added": "2026-12-29",
-   "due": "2027-01-01",
+   "cve": "CVE-2026-107105",
+   "vendor": "Trellix",
+   "product": "Trellix HX Console",
+   "name": "Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "added": "2026-12-30",
+   "due": "2027-01-02",
    "ransomware": false,
-   "epss": null
+   "epss": 0.00798
+  },
+  {
+   "cve": "CVE-2026-94182",
+   "vendor": "PaperCut",
+   "product": "PaperCut NG/MF",
+   "name": "PaperCut NG/MF Weak Authentication Vulnerability",
+   "added": "2026-12-30",
+   "due": "2027-01-02",
+   "ransomware": false,
+   "epss": 0.0076
+  },
+  {
+   "cve": "CVE-2026-13403",
+   "vendor": "Trellix",
+   "product": "Trellix HX Console",
+   "name": "Trellix HX Console Server-Side Request Forgery Vulnerability",
+   "added": "2026-12-30",
+   "due": "2027-01-02",
+   "ransomware": false,
+   "epss": 0.00679
+  },
+  {
+   "cve": "CVE-2026-160618",
+   "vendor": "PaperCut",
+   "product": "NG/MF",
+   "name": "PaperCut MF External Control of File Name or Path Vulnerability",
+   "added": "2026-12-30",
+   "due": "2027-01-13",
+   "ransomware": false,
+   "epss": 0.00613
+  },
+  {
+   "cve": "CVE-2026-160616",
+   "vendor": "PaperCut",
+   "product": "PaperCut NG/MF",
+   "name": "PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
+   "added": "2026-12-30",
+   "due": "2027-01-13",
+   "ransomware": false,
+   "epss": 0.0054
   }
  ],
  "recent": [
   {
-   "cve": "CVE-2026-52728",
-   "vendor": "pluginsGLPI",
-   "product": "GenericObject",
-   "name": "pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
-   "added": "2026-12-29",
-   "due": "2027-01-01",
+   "cve": "CVE-2026-94182",
+   "vendor": "PaperCut",
+   "product": "PaperCut NG/MF",
+   "name": "PaperCut NG/MF Weak Authentication Vulnerability",
+   "added": "2026-12-30",
+   "due": "2027-01-02",
    "ransomware": false,
-   "epss": 0.00685
+   "epss": 0.0076
   },
+  {
+   "cve": "CVE-2026-160619",
+   "vendor": "PaperCut",
+   "product": "MF",
+   "name": "PaperCut MF Deserialization of Untrusted Data Vulnerability",
+   "added": "2026-12-30",
+   "due": "2027-01-02",
+   "ransomware": false,
+   "epss": 0.01479
+  },
+  {
+   "cve": "CVE-2026-160618",
+   "vendor": "PaperCut",
+   "product": "NG/MF",
+   "name": "PaperCut MF External Control of File Name or Path Vulnerability",
+   "added": "2026-12-30",
+   "due": "2027-01-13",
+   "ransomware": false,
+   "epss": 0.00613
+  },
+  {
+   "cve": "CVE-2026-160616",
+   "vendor": "PaperCut",
+   "product": "PaperCut NG/MF",
+   "name": "PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
+   "added": "2026-12-30",
+   "due": "2027-01-13",
+   "ransomware": false,
+   "epss": 0.0054
+  },
+  {
+   "cve": "CVE-2026-149566",
+   "vendor": "Broadcom",
+   "product": "VMware vCenter",
+   "name": "Broadcom VMware vCenter OS Command Injection Vulnerability",
+   "added": "2026-12-30",
+   "due": "2027-01-02",
+   "ransomware": false,
+   "epss": 0.01263
+  }
+ ],
+ "movers": [
   {
    "cve": "CVE-2026-161211",
    "vendor": "Validator",
@@ -67,50 +149,41 @@
    "added": "2026-12-29",
    "due": "2027-01-01",
    "ransomware": false,
-   "epss": 0.02955
+   "epss": 0.06258,
+   "delta": 0.03303
   },
   {
-   "cve": "CVE-2026-149358",
-   "vendor": "CAREL",
-   "product": "boss Supervisors",
-   "name": "CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+   "cve": "CVE-2013-3660",
+   "vendor": "Microsoft",
+   "product": "Win32k",
+   "name": "Microsoft Win32k Privilege Escalation Vulnerability",
+   "added": "2022-03-28",
+   "due": "2022-04-18",
+   "ransomware": false,
+   "epss": 0.41747,
+   "delta": 0.02429
+  },
+  {
+   "cve": "CVE-2026-52728",
+   "vendor": "pluginsGLPI",
+   "product": "GenericObject",
+   "name": "pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
    "added": "2026-12-29",
    "due": "2027-01-01",
    "ransomware": false,
-   "epss": null
+   "epss": 0.02113,
+   "delta": 0.01428
   },
   {
-   "cve": "CVE-2020-15175",
-   "vendor": "GLPI Project / Teclib",
-   "product": "GLPI",
-   "name": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
-   "added": "2026-12-29",
-   "due": "2027-01-01",
+   "cve": "CVE-2025-24016",
+   "vendor": "Wazuh",
+   "product": "Wazuh Server",
+   "name": "Wazuh Server Deserialization of Untrusted Data Vulnerability",
+   "added": "2025-06-10",
+   "due": "2025-07-01",
    "ransomware": false,
-   "epss": 0.69859
-  },
-  {
-   "cve": "CVE-2026-155261",
-   "vendor": "Rocket Software",
-   "product": "Rocket Terminal Emulator",
-   "name": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
-   "added": "2026-12-28",
-   "due": "2026-12-31",
-   "ransomware": false,
-   "epss": 0.01396
-  }
- ],
- "movers": [
-  {
-   "cve": "CVE-2026-90436",
-   "vendor": "Apache",
-   "product": "Axis",
-   "name": "Apache Axis Unsafe Reflection Vulnerability",
-   "added": "2026-11-18",
-   "due": "2026-11-21",
-   "ransomware": false,
-   "epss": 0.99476,
-   "delta": 0.27612
+   "epss": 0.96321,
+   "delta": 0.00649
   },
   {
    "cve": "CVE-2026-139968",
@@ -120,41 +193,8 @@
    "added": "2026-12-28",
    "due": "2026-12-31",
    "ransomware": false,
-   "epss": 0.08812,
-   "delta": 0.06581
-  },
-  {
-   "cve": "CVE-2025-40536",
-   "vendor": "SolarWinds",
-   "product": "Web Help Desk",
-   "name": "SolarWinds Web Help Desk Security Control Bypass Vulnerability",
-   "added": "2026-02-12",
-   "due": "2026-02-15",
-   "ransomware": false,
-   "epss": 0.7542,
-   "delta": 0.01858
-  },
-  {
-   "cve": "CVE-2025-40551",
-   "vendor": "SolarWinds",
-   "product": "Web Help Desk",
-   "name": "SolarWinds Web Help Desk Deserialization of Untrusted Data Vulnerability",
-   "added": "2026-02-03",
-   "due": "2026-02-06",
-   "ransomware": false,
-   "epss": 0.85449,
-   "delta": 0.01268
-  },
-  {
-   "cve": "CVE-2026-155261",
-   "vendor": "Rocket Software",
-   "product": "Rocket Terminal Emulator",
-   "name": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
-   "added": "2026-12-28",
-   "due": "2026-12-31",
-   "ransomware": false,
-   "epss": 0.01396,
-   "delta": 0.00812
+   "epss": 0.09362,
+   "delta": 0.0055
   }
  ],
  "top": [
@@ -258,14 +298,10 @@
    "added": "2026-12-28",
    "due": "2026-12-31",
    "ransomware": false,
-   "epss": 0.01396
+   "epss": 0.01601
   }
  ],
  "history": [
-  {
-   "date": "2026-11-30",
-   "count": 2
-  },
   {
    "date": "2026-12-01",
    "count": 0
@@ -381,9 +417,13 @@
   {
    "date": "2026-12-29",
    "count": 4
+  },
+  {
+   "date": "2026-12-30",
+   "count": 8
   }
  ],
  "notes": [],
- "digestUrl": "https://github.com/WooShied/threat-feed/blob/main/digests/2026/12/2026-12-29.md",
+ "digestUrl": "https://github.com/WooShied/threat-feed/blob/main/digests/2026/12/2026-12-30.md",
  "repoUrl": "https://github.com/WooShied/threat-feed"
 }
