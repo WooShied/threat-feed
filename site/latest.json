@@ -1,51 +1,33 @@
 {
  "schema": 1,
- "date": "2026-12-30",
- "generated": "2026-12-30T20:45:29+00:00",
- "catalogVersion": "2026.12.30",
- "total": 1884,
+ "date": "2026-12-31",
+ "generated": "2026-12-31T20:54:55+00:00",
+ "catalogVersion": "2026.12.31",
+ "total": 1885,
  "ransomware": 366,
  "epssOk": true,
  "new": [
   {
-   "cve": "CVE-2026-160619",
-   "vendor": "PaperCut",
-   "product": "MF",
-   "name": "PaperCut MF Deserialization of Untrusted Data Vulnerability",
-   "added": "2026-12-30",
-   "due": "2027-01-02",
+   "cve": "CVE-2026-160777",
+   "vendor": "Halo Service Solutions",
+   "product": "HaloPSA",
+   "name": "Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "added": "2026-12-31",
+   "due": "2027-01-03",
    "ransomware": false,
-   "epss": 0.01479
-  },
+   "epss": 0.01446
+  }
+ ],
+ "recent": [
   {
-   "cve": "CVE-2026-149566",
-   "vendor": "Broadcom",
-   "product": "VMware vCenter",
-   "name": "Broadcom VMware vCenter OS Command Injection Vulnerability",
-   "added": "2026-12-30",
-   "due": "2027-01-02",
+   "cve": "CVE-2026-160777",
+   "vendor": "Halo Service Solutions",
+   "product": "HaloPSA",
+   "name": "Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "added": "2026-12-31",
+   "due": "2027-01-03",
    "ransomware": false,
-   "epss": 0.01263
-  },
-  {
-   "cve": "CVE-2026-107101",
-   "vendor": "Trellix",
-   "product": "Trellix HX Console",
-   "name": "Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
-   "added": "2026-12-30",
-   "due": "2027-01-02",
-   "ransomware": false,
-   "epss": 0.00808
-  },
-  {
-   "cve": "CVE-2026-107105",
-   "vendor": "Trellix",
-   "product": "Trellix HX Console",
-   "name": "Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-   "added": "2026-12-30",
-   "due": "2027-01-02",
-   "ransomware": false,
-   "epss": 0.00798
+   "epss": 0.01446
   },
   {
    "cve": "CVE-2026-94182",
@@ -55,7 +37,61 @@
    "added": "2026-12-30",
    "due": "2027-01-02",
    "ransomware": false,
-   "epss": 0.0076
+   "epss": 0.01693
+  },
+  {
+   "cve": "CVE-2026-160619",
+   "vendor": "PaperCut",
+   "product": "MF",
+   "name": "PaperCut MF Deserialization of Untrusted Data Vulnerability",
+   "added": "2026-12-30",
+   "due": "2027-01-02",
+   "ransomware": false,
+   "epss": 0.03891
+  },
+  {
+   "cve": "CVE-2026-160618",
+   "vendor": "PaperCut",
+   "product": "NG/MF",
+   "name": "PaperCut MF External Control of File Name or Path Vulnerability",
+   "added": "2026-12-30",
+   "due": "2027-01-13",
+   "ransomware": false,
+   "epss": 0.01024
+  },
+  {
+   "cve": "CVE-2026-160616",
+   "vendor": "PaperCut",
+   "product": "PaperCut NG/MF",
+   "name": "PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
+   "added": "2026-12-30",
+   "due": "2027-01-13",
+   "ransomware": false,
+   "epss": 0.00983
+  }
+ ],
+ "movers": [
+  {
+   "cve": "CVE-2026-152654",
+   "vendor": "SonicWall",
+   "product": "SMA1000 Appliances",
+   "name": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "added": "2026-12-28",
+   "due": "2026-12-31",
+   "ransomware": false,
+   "epss": 0.0739,
+   "delta": 0.04688
+  },
+  {
+   "cve": "CVE-2026-160619",
+   "vendor": "PaperCut",
+   "product": "MF",
+   "name": "PaperCut MF Deserialization of Untrusted Data Vulnerability",
+   "added": "2026-12-30",
+   "due": "2027-01-02",
+   "ransomware": false,
+   "epss": 0.03891,
+   "delta": 0.02412
   },
   {
    "cve": "CVE-2026-13403",
@@ -65,69 +101,8 @@
    "added": "2026-12-30",
    "due": "2027-01-02",
    "ransomware": false,
-   "epss": 0.00679
-  },
-  {
-   "cve": "CVE-2026-160618",
-   "vendor": "PaperCut",
-   "product": "NG/MF",
-   "name": "PaperCut MF External Control of File Name or Path Vulnerability",
-   "added": "2026-12-30",
-   "due": "2027-01-13",
-   "ransomware": false,
-   "epss": 0.00613
-  },
-  {
-   "cve": "CVE-2026-160616",
-   "vendor": "PaperCut",
-   "product": "PaperCut NG/MF",
-   "name": "PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
-   "added": "2026-12-30",
-   "due": "2027-01-13",
-   "ransomware": false,
-   "epss": 0.0054
-  }
- ],
- "recent": [
-  {
-   "cve": "CVE-2026-94182",
-   "vendor": "PaperCut",
-   "product": "PaperCut NG/MF",
-   "name": "PaperCut NG/MF Weak Authentication Vulnerability",
-   "added": "2026-12-30",
-   "due": "2027-01-02",
-   "ransomware": false,
-   "epss": 0.0076
-  },
-  {
-   "cve": "CVE-2026-160619",
-   "vendor": "PaperCut",
-   "product": "MF",
-   "name": "PaperCut MF Deserialization of Untrusted Data Vulnerability",
-   "added": "2026-12-30",
-   "due": "2027-01-02",
-   "ransomware": false,
-   "epss": 0.01479
-  },
-  {
-   "cve": "CVE-2026-160618",
-   "vendor": "PaperCut",
-   "product": "NG/MF",
-   "name": "PaperCut MF External Control of File Name or Path Vulnerability",
-   "added": "2026-12-30",
-   "due": "2027-01-13",
-   "ransomware": false,
-   "epss": 0.00613
-  },
-  {
-   "cve": "CVE-2026-160616",
-   "vendor": "PaperCut",
-   "product": "PaperCut NG/MF",
-   "name": "PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
-   "added": "2026-12-30",
-   "due": "2027-01-13",
-   "ransomware": false,
-   "epss": 0.0054
+   "epss": 0.0167,
+   "delta": 0.00991
   },
   {
    "cve": "CVE-2026-149566",
@@ -137,64 +112,19 @@
    "added": "2026-12-30",
    "due": "2027-01-02",
    "ransomware": false,
-   "epss": 0.01263
-  }
- ],
- "movers": [
-  {
-   "cve": "CVE-2026-161211",
-   "vendor": "Validator",
-   "product": "Nu.Validator",
-   "name": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
-   "added": "2026-12-29",
-   "due": "2027-01-01",
-   "ransomware": false,
-   "epss": 0.06258,
-   "delta": 0.03303
+   "epss": 0.02206,
+   "delta": 0.00943
   },
   {
-   "cve": "CVE-2013-3660",
-   "vendor": "Microsoft",
-   "product": "Win32k",
-   "name": "Microsoft Win32k Privilege Escalation Vulnerability",
-   "added": "2022-03-28",
-   "due": "2022-04-18",
+   "cve": "CVE-2026-94182",
+   "vendor": "PaperCut",
+   "product": "PaperCut NG/MF",
+   "name": "PaperCut NG/MF Weak Authentication Vulnerability",
+   "added": "2026-12-30",
+   "due": "2027-01-02",
    "ransomware": false,
-   "epss": 0.41747,
-   "delta": 0.02429
-  },
-  {
-   "cve": "CVE-2026-52728",
-   "vendor": "pluginsGLPI",
-   "product": "GenericObject",
-   "name": "pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
-   "added": "2026-12-29",
-   "due": "2027-01-01",
-   "ransomware": false,
-   "epss": 0.02113,
-   "delta": 0.01428
-  },
-  {
-   "cve": "CVE-2025-24016",
-   "vendor": "Wazuh",
-   "product": "Wazuh Server",
-   "name": "Wazuh Server Deserialization of Untrusted Data Vulnerability",
-   "added": "2025-06-10",
-   "due": "2025-07-01",
-   "ransomware": false,
-   "epss": 0.96321,
-   "delta": 0.00649
-  },
-  {
-   "cve": "CVE-2026-139968",
-   "vendor": "Six Apart",
-   "product": "Movable Type",
-   "name": "Six Apart Movable Type Code Injection Vulnerability",
-   "added": "2026-12-28",
-   "due": "2026-12-31",
-   "ransomware": false,
-   "epss": 0.09362,
-   "delta": 0.0055
+   "epss": 0.01693,
+   "delta": 0.00933
   }
  ],
  "top": [
@@ -251,46 +181,6 @@
  ],
  "due": [
   {
-   "cve": "CVE-2025-54249",
-   "vendor": "Adobe",
-   "product": "Experience Manager",
-   "name": "Adobe Experience Manager Server-Side Request Forgery Vulnerability",
-   "added": "2026-12-16",
-   "due": "2026-12-30",
-   "ransomware": false,
-   "epss": 0.28867
-  },
-  {
-   "cve": "CVE-2025-4123",
-   "vendor": "Grafana",
-   "product": "Grafana",
-   "name": "Grafana Cross-Site Scripting and Open Redirect Vulnerability",
-   "added": "2026-12-16",
-   "due": "2026-12-30",
-   "ransomware": false,
-   "epss": 0.9881
-  },
-  {
-   "cve": "CVE-2024-3157",
-   "vendor": "Google",
-   "product": "Chromium",
-   "name": "Google Chromium Out-of-Bounds Write Vulnerability",
-   "added": "2026-12-16",
-   "due": "2026-12-30",
-   "ransomware": false,
-   "epss": 0.01891
-  },
-  {
-   "cve": "CVE-2024-25608",
-   "vendor": "Liferay",
-   "product": "Portal and DXP",
-   "name": "Liferay Portal and DXP Open Redirect Vulnerability",
-   "added": "2026-12-16",
-   "due": "2026-12-30",
-   "ransomware": false,
-   "epss": 0.02058
-  },
-  {
    "cve": "CVE-2026-155261",
    "vendor": "Rocket Software",
    "product": "Rocket Terminal Emulator",
@@ -299,13 +189,49 @@
    "due": "2026-12-31",
    "ransomware": false,
    "epss": 0.01601
+  },
+  {
+   "cve": "CVE-2026-152654",
+   "vendor": "SonicWall",
+   "product": "SMA1000 Appliances",
+   "name": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "added": "2026-12-28",
+   "due": "2026-12-31",
+   "ransomware": false,
+   "epss": 0.0739
+  },
+  {
+   "cve": "CVE-2026-139968",
+   "vendor": "Six Apart",
+   "product": "Movable Type",
+   "name": "Six Apart Movable Type Code Injection Vulnerability",
+   "added": "2026-12-28",
+   "due": "2026-12-31",
+   "ransomware": false,
+   "epss": 0.09362
+  },
+  {
+   "cve": "CVE-2026-52728",
+   "vendor": "pluginsGLPI",
+   "product": "GenericObject",
+   "name": "pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+   "added": "2026-12-29",
+   "due": "2027-01-01",
+   "ransomware": false,
+   "epss": 0.02113
+  },
+  {
+   "cve": "CVE-2026-161211",
+   "vendor": "Validator",
+   "product": "Nu.Validator",
+   "name": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+   "added": "2026-12-29",
+   "due": "2027-01-01",
+   "ransomware": false,
+   "epss": 0.06258
   }
  ],
  "history": [
-  {
-   "date": "2026-12-01",
-   "count": 0
-  },
   {
    "date": "2026-12-02",
    "count": 0
@@ -421,9 +347,13 @@
   {
    "date": "2026-12-30",
    "count": 8
+  },
+  {
+   "date": "2026-12-31",
+   "count": 1
   }
  ],
  "notes": [],
- "digestUrl": "https://github.com/WooShied/threat-feed/blob/main/digests/2026/12/2026-12-30.md",
+ "digestUrl": "https://github.com/WooShied/threat-feed/blob/main/digests/2026/12/2026-12-31.md",
  "repoUrl": "https://github.com/WooShied/threat-feed"
 }
