@@ -1,23 +1,12 @@
 {
  "schema": 1,
- "date": "2026-12-31",
- "generated": "2026-12-31T20:54:55+00:00",
+ "date": "2027-01-01",
+ "generated": "2027-01-01T21:18:58+00:00",
  "catalogVersion": "2026.12.31",
  "total": 1885,
  "ransomware": 366,
  "epssOk": true,
- "new": [
-  {
-   "cve": "CVE-2026-160777",
-   "vendor": "Halo Service Solutions",
-   "product": "HaloPSA",
-   "name": "Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-   "added": "2026-12-31",
-   "due": "2027-01-03",
-   "ransomware": false,
-   "epss": 0.01446
-  }
- ],
+ "new": [],
  "recent": [
   {
    "cve": "CVE-2026-160777",
@@ -27,7 +16,7 @@
    "added": "2026-12-31",
    "due": "2027-01-03",
    "ransomware": false,
-   "epss": 0.01446
+   "epss": 0.08548
   },
   {
    "cve": "CVE-2026-94182",
@@ -72,37 +61,15 @@
  ],
  "movers": [
   {
-   "cve": "CVE-2026-152654",
-   "vendor": "SonicWall",
-   "product": "SMA1000 Appliances",
-   "name": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-   "added": "2026-12-28",
-   "due": "2026-12-31",
+   "cve": "CVE-2026-160777",
+   "vendor": "Halo Service Solutions",
+   "product": "HaloPSA",
+   "name": "Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "added": "2026-12-31",
+   "due": "2027-01-03",
    "ransomware": false,
-   "epss": 0.0739,
-   "delta": 0.04688
-  },
-  {
-   "cve": "CVE-2026-160619",
-   "vendor": "PaperCut",
-   "product": "MF",
-   "name": "PaperCut MF Deserialization of Untrusted Data Vulnerability",
-   "added": "2026-12-30",
-   "due": "2027-01-02",
-   "ransomware": false,
-   "epss": 0.03891,
-   "delta": 0.02412
-  },
-  {
-   "cve": "CVE-2026-13403",
-   "vendor": "Trellix",
-   "product": "Trellix HX Console",
-   "name": "Trellix HX Console Server-Side Request Forgery Vulnerability",
-   "added": "2026-12-30",
-   "due": "2027-01-02",
-   "ransomware": false,
-   "epss": 0.0167,
-   "delta": 0.00991
+   "epss": 0.08548,
+   "delta": 0.07102
   },
   {
    "cve": "CVE-2026-149566",
@@ -112,19 +79,41 @@
    "added": "2026-12-30",
    "due": "2027-01-02",
    "ransomware": false,
-   "epss": 0.02206,
-   "delta": 0.00943
+   "epss": 0.04528,
+   "delta": 0.02322
   },
   {
-   "cve": "CVE-2026-94182",
-   "vendor": "PaperCut",
-   "product": "PaperCut NG/MF",
-   "name": "PaperCut NG/MF Weak Authentication Vulnerability",
-   "added": "2026-12-30",
-   "due": "2027-01-02",
+   "cve": "CVE-2026-61500",
+   "vendor": "Rejetto",
+   "product": "HTTP File Server (HFS)",
+   "name": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
+   "added": "2026-11-30",
+   "due": "2026-12-03",
    "ransomware": false,
-   "epss": 0.01693,
-   "delta": 0.00933
+   "epss": 0.66288,
+   "delta": 0.02013
+  },
+  {
+   "cve": "CVE-2026-94127",
+   "vendor": "F5",
+   "product": "BIG-IP APM",
+   "name": "F5 BIG-IP APM Heap-based Buffer Overflow Vulnerability",
+   "added": "2026-09-22",
+   "due": "2026-09-25",
+   "ransomware": false,
+   "epss": 0.66638,
+   "delta": 0.01996
+  },
+  {
+   "cve": "CVE-2025-14611",
+   "vendor": "Gladinet",
+   "product": "CentreStack and Triofox",
+   "name": "Gladinet CentreStack and Triofox Hard Coded Cryptographic Vulnerability",
+   "added": "2025-12-15",
+   "due": "2026-01-05",
+   "ransomware": false,
+   "epss": 0.57837,
+   "delta": 0.01617
   }
  ],
  "top": [
@@ -181,36 +170,6 @@
  ],
  "due": [
   {
-   "cve": "CVE-2026-155261",
-   "vendor": "Rocket Software",
-   "product": "Rocket Terminal Emulator",
-   "name": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
-   "added": "2026-12-28",
-   "due": "2026-12-31",
-   "ransomware": false,
-   "epss": 0.01601
-  },
-  {
-   "cve": "CVE-2026-152654",
-   "vendor": "SonicWall",
-   "product": "SMA1000 Appliances",
-   "name": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-   "added": "2026-12-28",
-   "due": "2026-12-31",
-   "ransomware": false,
-   "epss": 0.0739
-  },
-  {
-   "cve": "CVE-2026-139968",
-   "vendor": "Six Apart",
-   "product": "Movable Type",
-   "name": "Six Apart Movable Type Code Injection Vulnerability",
-   "added": "2026-12-28",
-   "due": "2026-12-31",
-   "ransomware": false,
-   "epss": 0.09362
-  },
-  {
    "cve": "CVE-2026-52728",
    "vendor": "pluginsGLPI",
    "product": "GenericObject",
@@ -229,13 +188,39 @@
    "due": "2027-01-01",
    "ransomware": false,
    "epss": 0.06258
+  },
+  {
+   "cve": "CVE-2026-149358",
+   "vendor": "CAREL",
+   "product": "boss Supervisors",
+   "name": "CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+   "added": "2026-12-29",
+   "due": "2027-01-01",
+   "ransomware": false,
+   "epss": null
+  },
+  {
+   "cve": "CVE-2020-15175",
+   "vendor": "GLPI Project / Teclib",
+   "product": "GLPI",
+   "name": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
+   "added": "2026-12-29",
+   "due": "2027-01-01",
+   "ransomware": false,
+   "epss": 0.69753
+  },
+  {
+   "cve": "CVE-2026-152079",
+   "vendor": "Acronis",
+   "product": "Acronis Backup",
+   "name": "Acronis Backup OS Command Injection Vulnerability",
+   "added": "2026-12-18",
+   "due": "2027-01-01",
+   "ransomware": false,
+   "epss": 0.03171
   }
  ],
  "history": [
-  {
-   "date": "2026-12-02",
-   "count": 0
-  },
   {
    "date": "2026-12-03",
    "count": 1
@@ -351,9 +336,13 @@
   {
    "date": "2026-12-31",
    "count": 1
+  },
+  {
+   "date": "2027-01-01",
+   "count": 0
   }
  ],
  "notes": [],
- "digestUrl": "https://github.com/WooShied/threat-feed/blob/main/digests/2026/12/2026-12-31.md",
+ "digestUrl": "https://github.com/WooShied/threat-feed/blob/main/digests/2027/01/2027-01-01.md",
  "repoUrl": "https://github.com/WooShied/threat-feed"
 }
